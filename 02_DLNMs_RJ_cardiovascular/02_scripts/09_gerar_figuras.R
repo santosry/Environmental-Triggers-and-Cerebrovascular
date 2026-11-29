@@ -323,7 +323,7 @@ p_forest <- ggplot2::ggplot(
   ) +
   ggplot2::scale_color_manual(values = c(P01 = "#2A6F97", P99 = "#C43E3E")) +
   ggplot2::labs(
-    title = "Achados cardiovasculares priorizados (FDR < 0,05)",
+    title = "Resultados cardiovasculares priorizados (FDR < 0,05)",
     subtitle = "RR em P01 e P99 (centrado no MMT); forma = categoria de robustez",
     x = "RR (IC95%)", y = NULL, color = "Percentil", shape = "Categoria"
   ) +
@@ -331,7 +331,7 @@ p_forest <- ggplot2::ggplot(
   ggplot2::theme(legend.position = "bottom")
 
 ggplot2::ggsave(
-  file.path(DIRS$figuras, "fig_forest_achados_priorizados_cardio.png"),
+  file.path(DIRS$figuras, "fig_forest_resultados_priorizados_cardio.png"),
   p_forest, width = 13, height = 9, dpi = 200, bg = "white"
 )
 

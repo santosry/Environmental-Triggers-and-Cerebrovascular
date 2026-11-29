@@ -354,6 +354,10 @@ Rscript 02_scripts/08_glmm_robustez.R         # 18 cenários (~40 min)
 
 ---
 
+## Princípios FAIR
+
+O repositório adota os princípios FAIR para dados, metadados, códigos e resultados. A documentação está em [`FAIR.md`](FAIR.md), o pacote de dados em [`datapackage.json`](datapackage.json) e a citação sugerida em [`CITATION.cff`](CITATION.cff). As bases derivadas usam formatos abertos, os metadados estão descritos no dicionário de variáveis, e a integridade é verificada por manifesto SHA-256 e validação computacional.
+
 ## Como citar
 
 O estudo está em fase de finalização. Sugere-se, provisoriamente:

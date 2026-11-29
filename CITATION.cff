@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Se você reutilizar este repositório, cite a versão e as fontes originais."
+title: "Environmental Triggers and Cardiovascular and Cerebrovascular Diseases in Rio de Janeiro"
+abstract: "Research compendium on climate exposures, air pollution, cardiovascular diseases and cerebrovascular diseases in Rio de Janeiro, Brazil."
+authors:
+  - family-names: "Santos"
+    given-names: "Ryan de Paulo"
+    email: "ryan.paulo@gsuite.iff.edu.br"
+    orcid: "https://orcid.org/0009-0005-6770-2001"
+    affiliation: "Instituto Federal Fluminense, Campos dos Goytacazes, Rio de Janeiro, Brazil"
+repository-code: "https://github.com/santosry/Environmental-Triggers-and-Cerebrovascular"
+license: MIT
+version: "1.0.0"
+date-released: "2026-11-29"
+keywords:
+  - cardiovascular diseases
+  - cerebrovascular diseases
+  - climate
+  - air pollution
+  - distributed lag non-linear models
+  - Rio de Janeiro

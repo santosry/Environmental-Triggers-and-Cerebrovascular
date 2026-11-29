@@ -1,0 +1,80 @@
+{
+  "name": "dlnm-rj-cardio-cerebro",
+  "title": "Environmental Triggers and Cardiovascular and Cerebrovascular Diseases in Rio de Janeiro",
+  "description": "Bases analíticas, scripts, tabelas e resultados da modelagem DLNM de exposições climáticas e doenças cardiovasculares e cerebrovasculares no Rio de Janeiro.",
+  "version": "1.0.0",
+  "licenses": [
+    {
+      "name": "MIT",
+      "path": "LICENSE"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Ryan de Paulo Santos",
+      "email": "ryan.paulo@gsuite.iff.edu.br",
+      "role": "author"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SIH-RD/SUS",
+      "path": "https://datasus.saude.gov.br/"
+    },
+    {
+      "title": "SIM-DO",
+      "path": "https://datasus.saude.gov.br/"
+    },
+    {
+      "title": "INMET",
+      "path": "https://portal.inmet.gov.br/"
+    },
+    {
+      "title": "IBGE/SIDRA",
+      "path": "https://sidra.ibge.gov.br/"
+    },
+    {
+      "title": "VIGIAR/MonitorAr",
+      "path": "https://www.inea.rj.gov.br/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "dataset_dlnm_cardio_macro",
+      "path": "02_DLNMs_RJ_cardiovascular/01_dados/processados/dataset_dlnm_cardio_macro.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "dataset_dlnm_cerebro_macro",
+      "path": "02_DLNMs_RJ_cardiovascular/01_dados/processados/dataset_dlnm_cerebro_macro.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "pm25_macro_mensal",
+      "path": "02_DLNMs_RJ_cardiovascular/01_dados/processados/pm25_macro_mensal.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "tabela_resumo_dlnm_cardio",
+      "path": "02_DLNMs_RJ_cardiovascular/03_resultados/tabelas/tabela_resumo_dlnm_cardio.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "tabela_resumo_dlnm_cerebro",
+      "path": "02_DLNMs_RJ_cardiovascular/03_resultados/tabelas/tabela_resumo_dlnm_cerebro.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv"
+    }
+  ],
+  "dataDictionary": "02_DLNMs_RJ_cardiovascular/05_documentacao/DICIONARIO_DADOS.md",
+  "provenance": "02_DLNMs_RJ_cardiovascular/04_auditoria/manifest_sha256.csv"
+}
