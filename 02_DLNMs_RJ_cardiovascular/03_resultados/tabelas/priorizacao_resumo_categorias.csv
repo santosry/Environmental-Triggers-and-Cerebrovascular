@@ -1,0 +1,9 @@
+dominio,categoria_final,n
+cardio,nao_prioritario,130
+cardio,exploratorio_magnitude_alta,105
+cardio,achado_principal_robusto,8
+cardio,achado_principal_com_cautela,7
+cerebro,exploratorio_magnitude_alta,50
+cerebro,nao_prioritario,31
+cerebro,achado_principal_robusto,6
+cerebro,achado_principal_com_cautela,3

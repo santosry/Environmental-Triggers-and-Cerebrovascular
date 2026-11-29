@@ -1,0 +1,84 @@
+2026-11-29 14:23:30 [INFO] Configuração carregada. 
+2026-11-29 14:23:30 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-29 14:23:30 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-29 14:23:30 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-29 14:23:31 [INFO] ETAPA 10: VALIDAÇÃO E BENCHMARK  
+2026-11-29 14:23:33 [INFO] Benchmark: refit do modelo Metropolitana I / internações totais / temperatura... 
+
+VALIDAÇÃO 
+                                      verificacao passou
+            arquivo:dataset_dlnm_cardio_macro.rds   TRUE
+           arquivo:dataset_dlnm_cerebro_macro.rds   TRUE
+        arquivo:dataset_dlnm_comparacao_macro.rds   TRUE
+                  arquivo:modelos_dlnm_cardio.rds   TRUE
+                 arquivo:modelos_dlnm_cerebro.rds   TRUE
+            arquivo:tabela_resumo_dlnm_cardio.csv   TRUE
+           arquivo:tabela_resumo_dlnm_cerebro.csv   TRUE
+           arquivo:priorizacao_modelos_cardio.csv   TRUE
+                   arquivo:comparacao_sintese.csv   TRUE
+       arquivo:comparacao_interacao_empilhada.csv   TRUE
+ arquivo:RELATORIO_TECNICO_DLNM_CARDIOVASCULAR.md   TRUE
+                               base_cardio_linhas   TRUE
+                              base_cerebro_linhas   TRUE
+                               base_macrorregioes   TRUE
+                              base_dias_por_macro   TRUE
+                                       base_datas   TRUE
+                           sem_na_clima_populacao   TRUE
+                          contagens_nao_negativas   TRUE
+                      sem_sobreposicao_estrutural   TRUE
+                                   modelos_cardio   TRUE
+                                  modelos_cerebro   TRUE
+                               modelos_ids_unicos   TRUE
+                                     rr_positivos   TRUE
+                               ic_ordenado_cardio   TRUE
+                                       fdr_cardio   TRUE
+                                      fdr_cerebro   TRUE
+                      priorizacao_robustos_cardio   TRUE
+                        comparacao_sintese_linhas   TRUE
+                                 interacao_linhas   TRUE
+                                    interacao_fdr   TRUE
+                            diferencas_relevantes   TRUE
+                        validacao_refit_cerebro_r   TRUE
+                           benchmark_refit_rr_p01   TRUE
+                           benchmark_refit_rr_p99   TRUE
+                                benchmark_refit_p   TRUE
+                                             detalhe
+                                     tamanho=1334686
+                                      tamanho=940819
+                                     tamanho=1464330
+                                    tamanho=10574402
+                                     tamanho=3828326
+                                      tamanho=145615
+                                       tamanho=53531
+                                      tamanho=219884
+                                      tamanho=173439
+                                       tamanho=26304
+                                       tamanho=30479
+                                               52596
+                                               52596
+                                                   9
+                                                5844
+                               2010-01-01 2025-12-31
+                  temp/ur/população/offset completos
+                             sem contagens negativas
+ cardio_total = I00–I59 + I70–I99; cerebro = I60–I69
+                                                 250
+                                                  90
+                                     modelo_id único
+                                              RR > 0
+                           low <= estimativa <= high
+                                                  35
+                                                  12
+                                                   8
+                                                 126
+                                                  90
+                                                  41
+                                                  33
+                                            r=0.9915
+                       refit=1.064082 salvo=1.064082
+                       refit=1.041913 salvo=1.041913
+                     refit=0.000e+00 salvo=0.000e+00
+
+Passaram:  35 / 35 
+2026-11-29 14:23:46 [INFO] Gerando manifesto SHA-256... 
+2026-11-29 14:23:49 [INFO] Validação e benchmark concluídos. 

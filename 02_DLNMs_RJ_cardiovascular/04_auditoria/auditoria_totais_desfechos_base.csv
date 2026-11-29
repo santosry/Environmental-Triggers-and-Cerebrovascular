@@ -1,0 +1,18 @@
+dominio,grupo,rotulo,internacoes,obitos
+cardiovascular,cardio_I00_I09,Febre reumática e valvopatias reumáticas (I00–I09),10119,2488
+cardiovascular,cardio_I10_I15,Doenças hipertensivas (I10–I15),78516,97755
+cardiovascular,cardio_I20_I25,Doenças isquêmicas do coração (I20–I25),291881,180027
+cardiovascular,cardio_I26_I28,Cor pulmonale e circulação pulmonar (I26–I28),8210,9649
+cardiovascular,cardio_I30_I33,Pericardite/endocardite aguda (I30–I33),4682,3438
+cardiovascular,cardio_I34_I37,Valvopatias não reumáticas (I34–I37),5083,4476
+cardiovascular,cardio_I38_I41,Endocardite/miocardite em outras doenças (I38–I41),1718,1369
+cardiovascular,cardio_I44_I49,Arritmias e distúrbios de condução (I44–I49),57908,22057
+cardiovascular,cardio_I50,Insuficiência cardíaca (I50),204821,45377
+cardiovascular,cardio_I51_I52,Complicações e outras doenças cardíacas (I51–I52),8085,11396
+cardiovascular,cardio_I70_I79,Doenças das artérias/arteríolas/capilares (I70–I79),109549,18049
+cardiovascular,cardio_I80_I89,Doenças das veias e linfáticos (I80–I89),137838,6512
+cardiovascular,cardio_I95_I99,Outras doenças do aparelho circulatório (I95–I99),711,649
+cardiovascular,cardio_total,"Cardiovascular total (I00–I59, I70–I99)",919121,403242
+cerebrovascular,cerebro_total,Cerebrovascular total (I60–I69),288395,151017
+cerebrovascular,cerebro_isquemico,Acidente vascular cerebral isquêmico (I63),18096,1482
+cerebrovascular,cerebro_hemorragico,Hemorragia intracraniana (I60–I62),38169,37677

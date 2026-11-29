@@ -1,28 +1,28 @@
-# Gatilhos Ambientais e Doenças Cerebrovasculares no Rio de Janeiro
+# Gatilhos Ambientais e Doenças Cardiovasculares e Cerebrovasculares no Rio de Janeiro
 
-**Environmental Triggers and Cerebrovascular Diseases in Rio de Janeiro, Brazil**
+**Environmental Triggers and Cardiovascular/Cerebrovascular Diseases in Rio de Janeiro, Brazil**
 
 [![Licença](https://img.shields.io/badge/licença-MIT-blue.svg)](LICENSE)
 [![Linguagens](https://img.shields.io/badge/linguagens-R%20%7C%20Python-276DC3.svg)](#)
 [![Dados](https://img.shields.io/badge/dados-fontes%20públicas%20(DATASUS%2FIBGE%2FINMET)-green.svg)](#fontes-de-dados)
 [![Status](https://img.shields.io/badge/status-em%20andamento-yellow.svg)](#estado-atual)
 
-> **Repositório de pesquisa** — compêndio analítico de um programa de estudo sobre a
-> associação entre exposições ambientais (temperatura, umidade, índice de calor e
-> material particulado fino — PM2,5) e a morbimortalidade por doenças
-> cerebrovasculares (DCV/AVC, CID-10 **I60–I69**, além dos blocos **G45–G46**) no
-> estado do Rio de Janeiro, Brasil.
+> **Repositório de pesquisa** — programa de estudo sobre a associação entre
+> exposições ambientais (temperatura, umidade, índice de calor e PM2,5) e a
+> morbimortalidade por doenças **cardiovasculares** e **cerebrovasculares** no
+> estado do Rio de Janeiro, Brasil. A pergunta central é se os dois grupos de
+> doenças apresentam **padrões distintos** de resposta às condições climáticas.
 
 ---
 
 ## Sumário
 
 - [O grande projeto](#o-grande-projeto)
-- [As três frentes](#as-três-frentes)
-  - [01 — Modelagem DLNM](#01--modelagem-dlnm-clima--dcv)
-  - [02 — Vulnerabilidade climática e RAS](#02--vulnerabilidade-climática-e-ras)
-  - [03 — Revisão sistemática e meta-análise](#03--revisão-sistemática-e-meta-análise)
-- [Anexo — exploração de variáveis com ML](#anexo--exploração-de-variáveis-com-ml)
+- [As frentes](#as-frentes)
+  - [01 — DLNM cerebrovascular](#01--dlnm-cerebrovascular)
+  - [02 — DLNM cardiovascular e comparação](#02--dlnm-cardiovascular-e-comparação)
+  - [03 — Vulnerabilidade climática e RAS](#03--vulnerabilidade-climática-e-ras)
+  - [Anexo — exploração de variáveis com ML](#anexo--exploração-de-variáveis-com-ml)
 - [Estrutura do repositório](#estrutura-do-repositório)
 - [Resultados principais](#resultados-principais)
 - [Fontes de dados](#fontes-de-dados)
@@ -37,101 +37,119 @@
 
 ## O grande projeto
 
-Este repositório reúne, em um único *monorepo*, **três frentes complementares** de um
-programa de pesquisa sobre determinantes ambientais das doenças cerebrovasculares no
-Rio de Janeiro. A pergunta central é:
+Este repositório reúne, em um único *monorepo*, frentes complementares de um
+programa de pesquisa sobre determinantes ambientais das doenças
+cardiovasculares e cerebrovasculares no Rio de Janeiro. A pergunta central é:
 
-> **Como exposições ambientais modificáveis — clima (temperatura, umidade, índice de
-> calor) e poluição do ar (PM2,5) — se associam à morbimortalidade por DCV, e o que
-> isso implica para a organização da Rede de Atenção à Saúde (RAS) do SUS no estado?**
+> **Como exposições ambientais modificáveis — clima (temperatura, umidade,
+> índice de calor) e poluição do ar (PM2,5) — se associam à morbimortalidade
+> por doenças cardiovasculares e cerebrovasculares, e o que isso implica para a
+> organização da Rede de Atenção à Saúde (RAS) do SUS no estado?**
 
-Cada frente ataca a pergunta com um desenho próprio: a Frente **01** quantifica a
-associação exposição–desfecho com **modelos de defasagem distribuída não-linear
-(DLNM)**; a Frente **02** descreve a **morbimortalidade e a rede assistencial**
-(estudo ecológico + modelo logístico multinível); a Frente **03** **sintetiza a
-evidência global** por revisão sistemática e meta-análise.
+Cada frente ataca a pergunta com um desenho próprio:
+
+- a Frente **01** quantifica a associação exposição–desfecho **cerebrovascular**
+  com **modelos de defasagem distribuída não-linear (DLNM)**;
+- a Frente **02** aplica a mesma estrutura DLNM às **doenças cardiovasculares
+  não cerebrovasculares** e realiza a **comparação formal** entre os dois grupos;
+- a Frente **03** descreve a **morbimortalidade cerebrovascular e a rede
+  assistencial** (estudo ecológico + modelo logístico multinível);
+- o **Anexo 04** explora a estrutura das variáveis com técnicas não
+  supervisionadas de aprendizado de máquina.
 
 ### English abstract
 
-*This monorepo hosts three complementary research fronts on environmental
-determinants of cerebrovascular diseases (ICD-10 I60–I69) in Rio de Janeiro, Brazil:
-(01) distributed lag non-linear models (DLNM) linking climate and PM2.5 to
-hospitalizations and deaths; (02) an ecological time-series study with multilevel
-modelling of in-hospital mortality and analysis of the health-care network (SUS/RAS);
-and (03) a global PRISMA 2020 systematic review and meta-analysis of environmental
-determinants of cerebrovascular diseases.*
+*This monorepo hosts complementary research fronts on environmental determinants
+of cardiovascular and cerebrovascular diseases in Rio de Janeiro, Brazil. Front
+01 applies distributed lag non-linear models (DLNM) to cerebrovascular outcomes
+(ICD-10 I60–I69); Front 02 applies the same DLNM framework to non-cerebrovascular
+cardiovascular outcomes (ICD-10 I00–I59 and I70–I99) and formally compares the
+exposure–lag–response surfaces between the two disease groups; Front 03 is an
+ecological time-series study with multilevel modelling of in-hospital mortality
+and analysis of the SUS health-care network; Annex 04 explores variable structure
+with unsupervised machine learning.*
 
 ---
 
-## As três frentes
+## As frentes
 
-### 01 — Modelagem DLNM (clima × DCV)
+### 01 — DLNM cerebrovascular
 
 📁 **[`01_DLNMs_RJ_cerebrovascular/`](01_DLNMs_RJ_cerebrovascular/README.md)**
 
-Quantifica a associação entre variáveis climáticas diárias (temperatura média, umidade
-relativa e índice de calor) e internações/óbitos cerebrovasculares, com defasagens de
-exposição, usando DLNM.
+Quantifica a associação entre variáveis climáticas diárias (temperatura média,
+umidade relativa e índice de calor) e internações/óbitos cerebrovasculares
+(CID-10 **I60–I69**, além de **G45–G46**), com defasagens de exposição.
 
 - **128 modelos** DLNM ajustados por macrorregião, desfecho (internações/óbitos),
   exposição e subtipo CID.
-- Priorização por **FDR**, magnitude de RR, AUC de excesso de RR, resíduos e robustez.
-- Validação por **modelos bayesianos hierárquicos** (normal-normal) e *case-crossover*.
-- Inclui a extração das séries de **PM2,5** (MonitorAr/VIGIAR) e toda a **auditoria de
-  qualidade de dados** (INMET, SIH, SIM).
-- Saídas: figuras 1–7 (+ suplementares), **superfícies 3D interativas** de RR, tabelas
-  de RR/AUC/sensibilidade e relatórios.
+- Priorização por **FDR**, magnitude de RR, AUC de excesso de RR, resíduos e
+  robustez; validação bayesiana hierárquica e *case-crossover*.
+- Inclui extração de **PM2,5** (MonitorAr/VIGIAR), auditoria de qualidade
+  (INMET, SIH, SIM) e superfícies 3D interativas de RR.
+- **Scripts de modelagem** em repositório próprio:
+  <https://github.com/santosry/dlnm-gam-cerebrovascular-rj>.
 
-> Os **scripts de modelagem DLNM** ficam em repositório próprio:
-> <https://github.com/santosry/dlnm-gam-cerebrovascular-rj>. Aqui permanecem os
-> **dados processados e os resultados**.
+### 02 — DLNM cardiovascular e comparação
 
-### 02 — Vulnerabilidade climática e RAS
+📁 **[`02_DLNMs_RJ_cardiovascular/`](02_DLNMs_RJ_cardiovascular/README.md)**
 
-📁 **[`02_estudo_RAS_RJ/`](02_estudo_RAS_RJ/README.md)**
+**Nova frente deste projeto.** Aplica a mesma estrutura DLNM às doenças
+cardiovasculares **não cerebrovasculares** no estado do Rio de Janeiro e compara
+formalmente os padrões de associação com os desfechos cerebrovasculares.
 
-Estudo ecológico de séries temporais (2010–2024) com modelagem logística multinível.
+- **Definição cardiovascular:** CID-10 **I00–I99 excluindo I60–I69** — sem
+  sobreposição com o desfecho cerebrovascular.
+- **7 grupos analisados:** total cardiovascular, isquemia cardíaca (I20–I25),
+  insuficiência cardíaca (I50), doenças hipertensivas (I10–I15), arritmias
+  (I44–I49), doenças arteriais (I70–I79) e doenças venosas/linfáticas (I80–I89).
+- **250 modelos DLNM** ajustados (7 grupos × 2 tipos de desfecho × 2 exposições
+  × 9 macrorregiões, com 2 falhas de convergência).
+- **Base:** 919.121 internações e 403.242 óbitos cardiovasculares (2010–2025;
+  óbitos de 2025 com *fallback* SIH).
+- **Comparação com o grupo cerebrovascular:** refit harmonizado dos dois grupos,
+  contrastes invariantes à centragem (P01/P50 e P99/P50), teste formal de
+  interação em modelo empilhado com *cross-basis* específico por grupo e vcov
+  clusterizada por data.
+- **Achados:** 35 modelos com FDR < 0,05; 8 achados robustos e 7 com cautela.
+  Na Metropolitana I, os achados robustos indicam risco aumentado nos dois
+  extremos de temperatura para mortalidade total, hipertensivas, isquemia
+  cardíaca e arritmias; para insuficiência cardíaca, o padrão é heterogêneo.
+  **41 de 90** testes formais de interação foram significativos; diferenças de
+  magnitude >20% com suporte formal ocorreram em **33 de 126** comparações,
+  com heterogeneidade regional e por subtipo — não há um padrão global único.
+
+### 03 — Vulnerabilidade climática e RAS
+
+📁 **[`03_estudo_RAS_RJ/`](03_estudo_RAS_RJ/README.md)**
+
+Estudo ecológico de séries temporais (2010–2024) com modelagem logística
+multinível da mortalidade intra-hospitalar cerebrovascular e análise territorial.
 
 - **Coorte:** 295.673 internações por DCV (I60–I69 + G45/G46) e 55.827 óbitos
   intra-hospitalares (18,88%), em 254 hospitais e 9 regiões de saúde.
-- **GLMM logístico de 3 níveis** (`glmmTMB`, conferido em `lme4`) da mortalidade
-  intra-hospitalar: VPC/ICC hospitalar = **14,95%**; MOR = **2,065**.
+- **GLMM logístico de 3 níveis** (`glmmTMB`, conferido em `lme4`): VPC/ICC
+  hospitalar = **14,95%**; MOR = **2,065**.
 - Correção de múltiplas comparações por **Benjamini-Hochberg (FDR)** — 14 de 19
   coeficientes significativos — e **18 cenários de robustez**.
-- Índice de **Swaroop-Uemura**, tendências de **Mann-Kendall**, custos deflacionados
-  pelo **IPCA** e concentração assistencial por **CNES**.
-- Manuscrito, matriz de literatura, auditorias e relatórios executivos.
+- Índice de **Swaroop-Uemura**, tendências de **Mann-Kendall**, custos
+  deflacionados pelo **IPCA** e concentração assistencial por **CNES**.
 
-### 03 — Revisão sistemática e meta-análise
+### Anexo — exploração de variáveis com ML
 
-📁 **[`03_revisão_impactos_à_saúde/`](03_revisão_impactos_à_saúde/README.md)**
+📁 **[`04_machine_learning/`](04_machine_learning/README.md)**
 
-*Environmental determinants of cerebrovascular diseases (ICD-10 I60–I69) across the
-lifespan: a global systematic review and meta-analysis.*
-
-- Protocolo no formato **PROSPERO**, conduzido e relatado conforme **PRISMA 2020**.
-- Bases: **PubMed/MEDLINE, Scopus e SciELO** (2020–2026).
-- **19.027 registros identificados → 14.978 únicos** após deduplicação (3.505
-  duplicatas removidas) prontos para triagem.
-- Pipeline único em R (**20 seções**), cobrindo busca, deduplicação, bibliometria,
-  triagem por tópicos (`revtools`), risco de viés (ROBINS-I/NOS/OHAT), meta-análise
-  (`metafor`) e diagrama PRISMA.
-- Status: buscas, deduplicação, bibliometria e diagrama concluídos; **triagem por
-  título/resumo em execução**.
-
----
-
-## Anexo — exploração de variáveis com ML
-
-📁 **[`04_machine_learning_exploratorio/`](04_machine_learning_exploratorio/README.md)**
-
-Anexo metodológico separado das três frentes. Explora a estrutura, os padrões e
-as associações entre as variáveis da coorte com técnicas **não supervisionadas**
-(FAMD/MCA, clustering, regras de associação e estabilidade).
+Anexo metodológico separado das frentes principais. Explora a estrutura, os
+padrões e as associações entre as variáveis da coorte com técnicas **não
+supervisionadas** (FAMD/MCA, clustering, regras de associação e estabilidade).
 
 **Não é um estudo de predição:** não há treino/teste, AUC, calibração, curva de
 decisão ou model card. O plano completo está em
-[`04_machine_learning_exploratorio/PLANO_EXPLORACAO_ML.md`](04_machine_learning_exploratorio/PLANO_EXPLORACAO_ML.md).
+[`04_machine_learning/PLANO_EXPLORACAO_ML.md`](04_machine_learning/PLANO_EXPLORACAO_ML.md).
+
+> **Revisão sistemática:** a antiga frente de revisão sistemática e meta-análise
+> não está presente neste checkout. O material histórico permanece no histórico
+> do Git; consulte o autor para o compêndio atualizado.
 
 ---
 
@@ -139,72 +157,92 @@ decisão ou model card. O plano completo está em
 
 ```
 DLNM/                                    # raiz do monorepo
-├── 01_DLNMs_RJ_cerebrovascular/         # Frente 1 — modelagem DLNM + PM2,5 + auditoria
-│   ├── README.md                        # visão da frente
-│   ├── data_raw/                         # INMET (estações/zip), SIH, SIM, população, malha
-│   ├── data_interim/                     # séries individuais intermediárias (.rds)
-│   ├── data_processed/                   # datasets analíticos DLNM (macrorregião/município)
-│   ├── 02_MP25_RJ_exposicao/             # extração e agregação de PM2,5 (MonitorAr/VIGIAR)
-│   │   ├── scripts/                      # extrair_mp25_rj.py
-│   │   ├── data_raw/ · data_processed/
-│   │   └── outputs/auditoria/
-│   ├── 03_AUDITORIA/                     # auditorias de qualidade de dados (INMET/SIH/SIM/DLNM)
-│   │   └── relatorios/                   # qualidade, reprodutibilidade, validação bayesiana
-│   └── outputs/
-│       ├── figures/                      # Fig01–Fig07 + suplementares + 3D interativos
-│       ├── tables/                       # RR, AUC, sensibilidade, priorização
-│       ├── reports/                      # sumários da priorização robusta
-│       ├── audits/                       # auditorias consolidadas
-│       └── logs/                         # logs de execução
+├── 01_DLNMs_RJ_cerebrovascular/         # Frente 1 — DLNM cerebrovascular
+│   ├── README.md
+│   ├── data_raw/                        # INMET, SIH, SIM, população, malha
+│   ├── data_interim/                    # séries individuais (.rds)
+│   ├── data_processed/                  # datasets analíticos DLNM
+│   ├── 02_MP25_RJ_exposicao/            # extração/agregação de PM2,5
+│   ├── 03_AUDITORIA/                    # auditorias INMET/SIH/SIM/DLNM
+│   └── outputs/                         # figuras, tabelas, relatórios, 3D
 │
-├── 02_estudo_RAS_RJ/                     # Frente 2 — estudo ecológico + GLMM + RAS
-│   ├── README.md                         # visão da frente (LEIA-ME.md = atalho)
-│   ├── 01_dados/                         # SIH/SIM brutos, processados, inventário, IPCA
-│   ├── 02_scripts/                       # pipeline R (00_glmm_utils … 10_figuras) + legado
-│   ├── 03_analises/                      # logs de aquisição/consolidação
-│   ├── 04_resultados/                    # resultados textuais por etapa
-│   ├── 05_tabelas/                       # tabelas numeradas (tab1…tab16, tendências, custos)
-│   ├── 06_figuras/                       # figuras do GLMM e séries
-│   ├── 07_literatura/                    # matriz de literatura verificada
-│   ├── 10_auditoria/                     # auditorias de dados e metodológica
-│   ├── 11_reprodutibilidade/             # benchmarks, manifesto SHA-256, Dockerfile
-│   ├── 12_relatorios/                    # relatórios executivo e final
-│   └── 13_documentos_referencia/         # edital e plano estadual de saúde (PDF)
+├── 02_DLNMs_RJ_cardiovascular/          # Frente 2 — DLNM cardiovascular + comparação
+│   ├── README.md
+│   ├── 01_dados/
+│   │   ├── intermediarios/              # eventos SIH/SIM extraídos
+│   │   └── processados/                 # bases DLNM cardio/cerebro/comparação
+│   ├── 02_scripts/                      # pipeline R + R/dlnm_core.R
+│   ├── 03_resultados/
+│   │   ├── modelos/                     # modelos compactados e curvas
+│   │   ├── tabelas/                     # estimativas, priorização, comparação
+│   │   ├── figuras/                     # curvas, heatmaps, 3D, forest
+│   │   ├── relatorios/                  # relatório técnico e sumário
+│   │   └── logs/
+│   ├── 04_auditoria/                    # auditoria, benchmark, manifesto SHA-256
+│   └── 05_documentacao/                 # notas metodológicas
 │
-├── 03_revisão_impactos_à_saúde/         # Frente 3 — revisão sistemática + meta-análise
-│   ├── README.md                         # visão da frente
-│   ├── 00_docs/                          # protocolo PROSPERO, PRISMA, critérios, busca
-│   ├── 01_scripts/                       # 00_pipeline_revisao_sistematica.R (pipeline único)
-│   ├── 02_dados/                         # brutos, processados, extraídos
-│   ├── 03_resultados/                    # figuras, tabelas, bibliometria, logs
-│   ├── 04_referencias/                   # referencias.bib, protocolo, session_info
-│   ├── HANDOFF.md                        # continuidade do projeto
-│   └── sumario_execucao.md               # o que foi executado e próximos passos
+├── 03_estudo_RAS_RJ/                    # Frente 3 — estudo ecológico + GLMM + RAS
+│   ├── README.md
+│   ├── 01_dados/
+│   ├── 02_scripts/
+│   ├── 03_analises/
+│   ├── 04_resultados/
+│   ├── 05_tabelas/
+│   ├── 06_figuras/
+│   ├── 07_literatura/
+│   ├── 10_auditoria/
+│   ├── 11_reprodutibilidade/
+│   ├── 12_relatorios/
+│   └── 13_documentos_referencia/
 │
-├── 04_machine_learning_exploratorio/     # Anexo — exploração de variáveis (sem previsão)
-│   ├── README.md                         # escopo do anexo
-│   ├── PLANO_EXPLORACAO_ML.md            # plano metodológico
-│   ├── 01_dados/                         # bases derivadas (dados pesados não versionados)
-│   ├── 02_scripts/                       # pipeline exploratório em R
-│   ├── 03_resultados/                    # logs e registro de análises
-│   ├── 04_tabelas/                       # associações, clusters e regras
-│   ├── 05_figuras/                       # componentes, mapas e perfis
-│   └── 06_relatorios/                    # relatório narrativo
+├── 04_machine_learning/                 # Anexo — exploração de variáveis
+│   ├── README.md
+│   ├── PLANO_EXPLORACAO_ML.md
+│   ├── 01_dados/
+│   ├── 02_scripts/
+│   ├── 03_resultados/
+│   ├── 04_tabelas/
+│   ├── 05_figuras/
+│   └── 06_relatorios/
 │
-├── .gitignore                            # exclusões (dados grandes/binários)
-├── LICENSE                               # licença MIT
-└── README.md                             # este documento (visão do grande projeto)
+├── .gitignore
+├── LICENSE
+└── README.md
 ```
 
-> **Nota:** a numeração das frentes é local a cada pasta; a antiga pasta
-> `04_publicacao_github` (scripts de DLNM) foi separada em repositório próprio:
-> **<https://github.com/santosry/dlnm-gam-cerebrovascular-rj>**.
+> **Nota:** os dados brutos volumosos (`.rds`, `.zip`, `.parquet`) não são
+> versionados por limitação de tamanho. Os dados são públicos e anonimizados
+> (DATASUS/IBGE/INMET); chaves de API são ignoradas.
 
 ---
 
 ## Resultados principais
 
-### Frente 01 — DLNM (clima × DCV)
+### Frente 02 — DLNM cardiovascular e comparação (2010–2025)
+
+| Indicador | Valor |
+|---|---|
+| Internações cardiovasculares (I00–I59 + I70–I99) | **919.121** |
+| Óbitos cardiovasculares | **403.242** |
+| Modelos DLNM ajustados | **250** |
+| Modelos com FDR < 0,05 | **35** |
+| Achados robustos / com cautela | **10 / 7** |
+| Internações cerebrovasculares (refit) | **288.395** |
+| Óbitos cerebrovasculares (refit) | **151.017** |
+| Testes formais de interação (FDR < 0,05) | **41 de 90** |
+| Diferenças de magnitude >20% com suporte formal | **33 de 126** |
+| Validação do refit cerebrovascular (recentrado) | **r = 0,9915** |
+
+**Destaques:** na Metropolitana I, os achados robustos indicam risco aumentado
+nos dois extremos de temperatura para mortalidade total, hipertensivas, isquemia
+cardíaca e arritmias; para insuficiência cardíaca, o padrão é heterogêneo. Para
+umidade, o padrão também é heterogêneo. No grupo
+cerebrovascular, os achados robustos também são dominados pelo frio (Norte,
+Metropolitana I). A comparação formal mostra que as superfícies
+exposição–defasagem diferem em muitas combinações (41/90), mas as diferenças de
+magnitude são, em geral, moderadas e heterogêneas por região e subtipo.
+
+### Frente 01 — DLNM cerebrovascular (original)
 
 | Indicador | Valor |
 |---|---|
@@ -212,12 +250,12 @@ DLNM/                                    # raiz do monorepo
 | Achados principais robustos | 2 |
 | Achados principais com cautela | 8 |
 | Exploratórios por magnitude | 9 |
-| Validação bayesiana (linhas) | 72 (posteriores para RR > 1,10) |
+| Validação bayesiana (linhas) | 72 |
 
 Saídas em `01_DLNMs_RJ_cerebrovascular/outputs/` (figuras 3D interativas de RR
 temperatura/umidade × defasagem).
 
-### Frente 02 — Vulnerabilidade climática e RAS (2010–2024)
+### Frente 03 — Vulnerabilidade climática e RAS (2010–2024)
 
 | Indicador | Valor |
 |---|---|
@@ -232,20 +270,10 @@ temperatura/umidade × defasagem).
 | Índice de Swaroop-Uemura estadual (DCV) | **92,38%** |
 | Concentração nos 10 maiores estabelecimentos | 31,3% |
 
-**Destaques:** ~15% da variação da letalidade cerebrovascular está **entre hospitais**
-(ao acomodar essa variabilidade, apenas 3 de 206 serviços permanecem atípicos); o
-modelo multinível é fortemente necessário (ΔAIC ≈ 7.851 vs. modelo agrupado); e há um
-gradiente regional favorável ao interior (ex.: OR ajustado 0,467 no Médio Paraíba).
-
-### Frente 03 — Revisão sistemática e meta-análise
-
-| Indicador | Valor |
-|---|---|
-| Identificados (PubMed 5.093 + Scopus 13.908 + SciELO 26) | **19.027** |
-| Após filtro de período (2020–2026) | 18.483 |
-| Duplicatas removidas | 3.505 |
-| **Únicos para triagem** | **14.978** |
-| Registros na bibliometria | 18.708 |
+**Destaques:** ~15% da variação da letalidade cerebrovascular está **entre
+hospitais**; o modelo multinível é fortemente necessário (ΔAIC ≈ 7.851 vs.
+modelo agrupado); há gradiente regional favorável ao interior (ex.: OR ajustado
+0,467 no Médio Paraíba).
 
 ---
 
@@ -253,19 +281,18 @@ gradiente regional favorável ao interior (ex.: OR ajustado 0,467 no Médio Para
 
 | Dado | Fonte | Período | Frentes |
 |---|---|---|---|
-| Internações por DCV (I60–I69; G45–G46) | **SIH-RD/SUS** (via `microdatasus`) | 2010–2024 | 01, 02 |
-| Óbitos por DCV (I60–I69) | **SIM-DO** (via `microdatasus`) | 2010–2024 | 01, 02 |
-| População residente | **IBGE/SIDRA** (tab. 6579 + Censo 2022) | 2010–2025 | 01, 02 |
-| Clima (temperatura, umidade) | **INMET** | 2010–2025 | 01 |
+| Internações por doenças do aparelho circulatório | **SIH-RD/SUS** (via `microdatasus`) | 2010–2025 | 01, 02 |
+| Óbitos por doenças do aparelho circulatório | **SIM-DO** (via `microdatasus`) | 2010–2024 | 01, 02 |
+| População residente | **IBGE/SIDRA** (tab. 6579 + Censo 2022) | 2010–2025 | 01, 02, 03 |
+| Clima (temperatura, umidade) | **INMET** (via `BrazilMet`) | 2010–2025 | 01, 02 |
 | PM2,5 | **MonitorAr/VIGIAR** (via Power BI API) | 2010–2025 | 01 |
-| Malha e centróides municipais | **geobr/IBGE** | — | 01, 02 |
-| Estabelecimentos de saúde | **CNES/DATASUS** | — | 02 |
-| Literatura científica | **PubMed, Scopus, SciELO** | 2020–2026 | 03 |
-| Custos hospitalares | SIH-RD + **IPCA/IBGE** (tab. 1737) | 2010–2024 | 02 |
+| Malha e centróides municipais | **geobr/IBGE** | — | 01, 02, 03 |
+| Estabelecimentos de saúde | **CNES/DATASUS** | — | 03 |
+| Custos hospitalares | SIH-RD + **IPCA/IBGE** (tab. 1737) | 2010–2024 | 03 |
+| Literatura científica | **PubMed, Scopus, SciELO** | 2020–2026 | histórico |
 
-> Os arquivos brutos volumosos (`.rds`, `.zip`, `.parquet`, planilhas grandes) **não**
-> são versionados por limitação de tamanho do GitHub — ver [`.gitignore`](.gitignore).
-> Os dados são **públicos e anonimizados** (DATASUS/IBGE/INMET); as chaves de API
+> Os arquivos brutos volumosos (`.rds`, `.zip`, `.parquet`) **não** são
+> versionados. Os dados são públicos e anonimizados; as chaves de API
 > (`api_keys.txt`) são ignoradas e não devem ser comitadas.
 
 ---
@@ -274,9 +301,10 @@ gradiente regional favorável ao interior (ex.: OR ajustado 0,467 no Médio Para
 
 | Frente | Desenho | Métodos-chave |
 |---|---|---|
-| 01 | Modelagem de séries temporais | **DLNM** (clima × DCV), defasagens, FDR, AUC de excesso de RR, validação bayesiana hierárquica, *case-crossover* |
-| 02 | Estudo ecológico (2010–2024) | **GLMM logístico de 3 níveis** (`glmmTMB`, conferido em `lme4`), VPC/ICC, MOR, **FDR (BH)**, 18 cenários de robustez, **Mann-Kendall**, **Cochran-Armitage**, **Kruskal-Wallis/Dunn**, **Swaroop-Uemura**, deflação por **IPCA**, concentração por CNES |
-| 03 | Revisão sistemática + meta-análise | **PRISMA 2020 / PRISMA-P**, PROSPERO, triagem por tópicos (`revtools`), **ROBINS-I/NOS/OHAT**, meta-análise **REML** (`metafor`), metarregressão, *leave-one-out*, viés de publicação (Egger/trim-and-fill) |
+| 01 | Modelagem de séries temporais | **DLNM** (clima × DCV cerebrovasculares), defasagens, FDR, AUC de excesso de RR, validação bayesiana hierárquica, *case-crossover* |
+| 02 | Modelagem de séries temporais + comparação | **DLNM** (clima × doenças cardiovasculares não cerebrovasculares), mesma especificação da Frente 01; **contrastes P50**, **teste formal de interação** em modelo empilhado com vcov clusterizada por data; FDR; sensibilidade de lag, pandemia, dow e df; **superfícies 3D** |
+| 03 | Estudo ecológico (2010–2024) | **GLMM logístico de 3 níveis** (`glmmTMB`, conferido em `lme4`), VPC/ICC, MOR, **FDR (BH)**, 18 cenários de robustez, **Mann-Kendall**, **Cochran-Armitage**, **Kruskal-Wallis/Dunn**, **Swaroop-Uemura**, deflação por **IPCA**, concentração por CNES |
+| Anexo 04 | Exploração não supervisionada | FAMD/MCA, clustering, regras de associação, estabilidade |
 
 **Ética:** dados secundários, agregados/anonimizados e de domínio público
 (Resolução CNS 510/2016 — dispensa de CEP), em conformidade com a LGPD.
@@ -285,30 +313,44 @@ gradiente regional favorável ao interior (ex.: OR ajustado 0,467 no Médio Para
 
 ## Reprodutibilidade
 
-Cada frente traz o seu próprio README com a cadeia de execução. Resumo:
+Cada frente traz o seu próprio README com a cadeia de execução.
 
-- **Python ≥ 3.10** — `pandas`, `numpy`, `scipy`, `rdata`, `pymannkendall`,
-  `matplotlib`, `requests`.
-- **R ≥ 4.2** (executado em **R 4.6.1**) — `glmmTMB`, `lme4`, `metafor`, `revtools`,
-  `bibliometrix`, `microdatasus`, `tidyverse`, `here`.
+- **R ≥ 4.4** (executado em **R 4.6.1**) — `dlnm`, `MASS`, `sandwich`, `mgcv`,
+  `glmmTMB`, `lme4`, `tidyverse`, `microdatasus`, `vigiar` (GitHub), `here`.
+- **Python ≥ 3.10** — `pandas`, `numpy`, `scipy`, `rdata`,
+  `pymannkendall`, `matplotlib`, `requests`.
 
 ```bash
 # Frente 01 — dados/resultados (scripts de modelagem no repo dlnm-gam-cerebrovascular-rj)
-# Frente 02 — pipeline GLMM (executar na raiz da frente)
-cd 02_estudo_RAS_RJ
+
+# Frente 02 — pipeline DLNM cardiovascular (executar na raiz da frente)
+cd 02_DLNMs_RJ_cardiovascular
+Rscript 02_scripts/02_auditar_dados.R
+Rscript 02_scripts/03_construir_base_analitica.R
+Rscript 02_scripts/04_ajustar_dlnm.R cardio
+Rscript 02_scripts/04_ajustar_dlnm.R cerebro
+Rscript 02_scripts/05_sensibilidade.R
+Rscript 02_scripts/05b_sensibilidade_fdr.R
+Rscript 02_scripts/06_priorizacao.R
+Rscript 02_scripts/07_comparar_cerebrovascular.R
+Rscript 02_scripts/08_comparacao_interacao.R
+Rscript 02_scripts/08b_sintese_comparacao.R
+Rscript 02_scripts/09_gerar_figuras.R
+Rscript 02_scripts/10_relatorio_tecnico.R
+Rscript 02_scripts/12_baixar_pm25_vigiar.R
+Rscript 02_scripts/13_sensibilidade_pm25.R
+Rscript 02_scripts/11_validar_benchmark.R
+
+# Frente 03 — pipeline GLMM
+cd ../03_estudo_RAS_RJ
 Rscript 02_scripts/01_baixar_microdatasus.R   # aquisição (~38 min)
 Rscript 02_scripts/02_montar_coorte.R         # coorte
 Rscript 02_scripts/05_glmm_principal.R        # GLMM + FDR (~3 min)
 Rscript 02_scripts/08_glmm_robustez.R         # 18 cenários (~40 min)
-
-# Frente 03 — pipeline único (painel EXEC no topo do script)
-cd ../03_revisão_impactos_à_saúde
-Rscript 01_scripts/00_pipeline_revisao_sistematica.R
 ```
 
 > **Nota de ambiente:** carregar `glmmTMB` e `lme4` na mesma sessão R encerra o
-> processo; a conferência entre motores roda em processo isolado (script
-> `09_conferencia_motores.R`).
+> processo; a conferência entre motores roda em processo isolado.
 
 ---
 
@@ -316,37 +358,41 @@ Rscript 01_scripts/00_pipeline_revisao_sistematica.R
 
 O estudo está em fase de finalização. Sugere-se, provisoriamente:
 
-> Santos, R. P. **Gatilhos ambientais e doenças cerebrovasculares no Rio de Janeiro e
-> suas implicações para a organização da Rede de Atenção à Saúde.** Repositório de
-> pesquisa, 2026. Disponível em:
+> Santos, R. P. **Gatilhos ambientais e doenças cardiovasculares e
+> cerebrovasculares no Rio de Janeiro e suas implicações para a organização da
+> Rede de Atenção à Saúde.** Repositório de pesquisa, 2026. Disponível em:
 > <https://github.com/santosry/Environmental-Triggers-and-Cerebrovascular>.
 
 ---
 
 ## Licença
 
-O código, a documentação e os resultados deste repositório estão licenciados sob a
-**Licença MIT** — ver [`LICENSE`](LICENSE).
+O código, a documentação e os resultados deste repositório estão licenciados sob
+a **Licença MIT** — ver [`LICENSE`](LICENSE).
 
-> Os **dados** subjacentes são públicos (DATASUS/IBGE/INMET) e não estão cobertos pela
-> licença; cite as fontes originais ao reutilizá-los.
+> Os **dados** subjacentes são públicos (DATASUS/IBGE/INMET) e não estão
+> cobertos pela licença; cite as fontes originais ao reutilizá-los.
 
 ---
 
 ## Limitações e ressalvas
 
-- ⚠️ Material de pesquisa **em andamento e ainda não revisado por pares**. Não usar
-  para decisão clínica ou assistencial sem validação independente.
+- ⚠️ Material de pesquisa **em andamento e ainda não revisado por pares**.
 - Delineamentos **ecológico/observacionais**: sem inferência causal individual.
-- Predomínio de **I64 (AVC não especificado)** — ~57% no SIH e ~38% no SIM — indicando
-  viés/baixo detalhamento de codificação diagnóstica.
+- Predomínio de **I64** (AVC não especificado) e de códigos cardiovasculares
+  inespecíficos, limitando a validade por subtipo.
+- O **MMT empírico** pode ocorrer na borda da distribuição; a referência primária
+  é o P50, e a comparação cardio × cerebro usa contrastes invariantes à centragem.
+- **PM2,5** com granularidade mensal/anual (VIGIAR) foi usado em sensibilidade,
+  incluindo as três formas de ajuste; não há estimativa de efeito agudo diário,
+  e confundimento residual por poluentes é possível.
+- **SIM 2025 indisponível**: óbitos de 2025 usam SIH hospitalar (MORTE=1),
+  subestimando óbitos fora do hospital.
 - Taxas **não padronizadas por idade** diretamente; escolaridade e raça/cor com
   preenchimento limitado no SIH.
-- Custos em **valores correntes** na fonte original; comparabilidade intertemporal
-  requer deflação por IPCA (já aplicada nos produtos da Frente 02).
-- PM2,5 com granularidade **mensal derivada** (não diária) na Frente 01.
-- Na Frente 03, a meta-análise/risco de viés atuais usam **dados de demonstração** até
-  a extração real.
+- Na Frente 02, o teste de interação tem alta potência (séries longas e
+  contagens grandes); significância estatística não equivale a relevância
+  clínica. As magnitudes e os ICs devem ser interpretados em conjunto.
 
 ---
 
@@ -354,4 +400,5 @@ O código, a documentação e os resultados deste repositório estão licenciado
 
 **Ryan de Paulo Santos** — <ryan.paulo@gsuite.iff.edu.br>
 
-Para dúvidas, sugestões ou colaboração, abra uma *issue* neste repositório ou mande um e-mail.
+Para dúvidas, sugestões ou colaboração, abra uma *issue* neste repositório ou
+mande um e-mail.

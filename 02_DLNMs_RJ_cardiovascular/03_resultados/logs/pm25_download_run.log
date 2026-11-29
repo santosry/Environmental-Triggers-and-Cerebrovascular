@@ -1,0 +1,26 @@
+2026-11-28 22:07:56 [INFO] Configuração carregada. 
+2026-11-28 22:07:56 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-28 22:07:56 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-28 22:07:56 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-28 22:07:57 [INFO] Etapa 11: aquisição de PM2.5 do VIGIAR 
+2026-11-28 22:07:57 [INFO] Pacote vigiar disponível:  0.7.2 
+Sessao VIGIAR estabelecida. Carregando esquema de dados...
+Sessao pronta! 32 tabelas disponiveis.
+Dashboard VIGIAR online. Esquema de dados consistente.
+Baixando primeiros anos (ASC)...
+ℹ Baixando tabela 'df_mensal'...
+ℹ Filtro UF='RJ' (UF): 0 linhas (de 30000).
+✔ Tabela 'df_mensal' baixada: 0 linhas x 5 colunas (16.5s)
+  Filtro RJ: 0 -> 0 linhas.
+  Nenhum municipio do RJ nesta consulta.
+Baixando ultimos anos (DESC)...
+ℹ Baixando tabela 'df_mensal'...
+ℹ Filtro UF='RJ' (UF): 0 linhas (de 30000).
+✔ Tabela 'df_mensal' baixada: 0 linhas x 5 colunas (16s)
+  Filtro RJ: 0 -> 0 linhas.
+  Nenhum municipio do RJ nesta consulta.
+Total RJ: 0 linhas (0 + 0).
+Sessao VIGIAR encerrada.
+2026-11-28 22:08:31 [WARN] Usando fallback mensal da Frente 01:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/01_DLNMs_RJ_cerebrovascular/02_MP25_RJ_exposicao/data_processed/mp25_macroregiao_mensal_2010_2025.csv 
+2026-11-28 22:08:31 [INFO] PM2.5 mensal salvo em 01_dados/processados/pm25_macro_mensal.csv 
+2026-11-28 22:08:31 [INFO] Fonte:  fallback Frente 01 (dashboard VIGIAR) 

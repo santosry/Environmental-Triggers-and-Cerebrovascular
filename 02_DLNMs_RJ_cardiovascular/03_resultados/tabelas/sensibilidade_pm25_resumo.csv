@@ -1,0 +1,9 @@
+dominio,desfecho,exposicao,n_modelos,n_mudanca_p01,n_mudanca_p99,n_direcao_p01,n_direcao_p99,n_muda_significancia,mediana_ratio_p01,mediana_ratio_p99
+cardio,internacoes_cardio_total,temp_med,9,0,0,0,0,0,1.0054310959800845,1.0022930718065826
+cardio,internacoes_cardio_total,ur_med,9,0,0,0,0,0,0.9986427264481759,1.000792539955153
+cardio,obitos_cardio_total,temp_med,9,0,0,0,0,0,0.9998001277037962,1.0018491059369823
+cardio,obitos_cardio_total,ur_med,9,0,0,0,0,0,1.0000205889574763,1.000185277045045
+cerebro,internacoes_cerebro_total,temp_med,9,0,0,0,0,0,1.0004280805095789,1.0004317583002709
+cerebro,internacoes_cerebro_total,ur_med,9,0,0,0,0,0,0.9989555149029548,0.9990845328934992
+cerebro,obitos_cerebro_total,temp_med,9,0,0,0,0,0,1.0004273315027732,1.0005101715601554
+cerebro,obitos_cerebro_total,ur_med,9,0,0,0,0,0,0.9983623915677897,0.9999384926902221

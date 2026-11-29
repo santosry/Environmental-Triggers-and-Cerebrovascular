@@ -1,0 +1,10 @@
+2026-11-28 19:57:52 [INFO] Configuração carregada. 
+2026-11-28 19:57:52 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-28 19:57:52 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-28 19:57:52 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-28 19:57:54 [INFO] === ETAPA 2: CONSTRUÇÃO DAS BASES ANALÍTICAS === 
+2026-11-28 19:58:16 [INFO] Base cardiovascular:  52596  linhas x  47  colunas 
+2026-11-28 19:58:16 [INFO] Base cerebrovascular:  52596  linhas x  25  colunas 
+2026-11-28 19:58:16 [INFO] Totais cardiovasculares (internações/óbitos):  919121  /  403242 
+2026-11-28 19:58:16 [INFO] Totais cerebrovasculares (internações/óbitos):  288395  /  151017 
+2026-11-28 19:58:17 [INFO] Bases salvas em:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular/01_dados/processados 

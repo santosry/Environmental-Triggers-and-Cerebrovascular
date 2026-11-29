@@ -1,0 +1,10 @@
+fonte,detalhe,versao_vigiar,macro_regiao,meses,ano_min,ano_max,pm25_medio,pm25_min,pm25_max,n_ausentes
+fallback Frente 01 (dashboard VIGIAR),API Power BI limitou df_mensal a 30 mil linhas; filtro client-side não alcançou o RJ.,0.7.2,Baia da Ilha Grande,192,2010,2025,20.3275421875,10.6584,66.2983,0
+fallback Frente 01 (dashboard VIGIAR),API Power BI limitou df_mensal a 30 mil linhas; filtro client-side não alcançou o RJ.,0.7.2,Baixada Litoranea,192,2010,2025,10.636730729166667,5.5772,34.6917,0
+fallback Frente 01 (dashboard VIGIAR),API Power BI limitou df_mensal a 30 mil linhas; filtro client-side não alcançou o RJ.,0.7.2,Centro-Sul,192,2010,2025,19.750586979166666,10.3559,64.4166,0
+fallback Frente 01 (dashboard VIGIAR),API Power BI limitou df_mensal a 30 mil linhas; filtro client-side não alcançou o RJ.,0.7.2,Medio Paraiba,192,2010,2025,20.889606770833332,10.9531,68.1315,0
+fallback Frente 01 (dashboard VIGIAR),API Power BI limitou df_mensal a 30 mil linhas; filtro client-side não alcançou o RJ.,0.7.2,Metropolitana I,192,2010,2025,23.730325520833333,12.4426,77.3965,0
+fallback Frente 01 (dashboard VIGIAR),API Power BI limitou df_mensal a 30 mil linhas; filtro client-side não alcançou o RJ.,0.7.2,Metropolitana II,192,2010,2025,17.2911125,9.0663,56.395,0
+fallback Frente 01 (dashboard VIGIAR),API Power BI limitou df_mensal a 30 mil linhas; filtro client-side não alcançou o RJ.,0.7.2,Noroeste,192,2010,2025,11.429611979166667,5.9929,37.2777,0
+fallback Frente 01 (dashboard VIGIAR),API Power BI limitou df_mensal a 30 mil linhas; filtro client-side não alcançou o RJ.,0.7.2,Norte,192,2010,2025,9.653485416666667,5.0616,31.4849,0
+fallback Frente 01 (dashboard VIGIAR),API Power BI limitou df_mensal a 30 mil linhas; filtro client-side não alcançou o RJ.,0.7.2,Serrana,192,2010,2025,14.127055729166667,7.4073,46.0754,0

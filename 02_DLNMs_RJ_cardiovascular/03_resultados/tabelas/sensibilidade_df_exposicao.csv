@@ -1,0 +1,21 @@
+cenario,macro_regiao,desfecho,exposicao,df_exposicao,p_associacao,rr_p01,rr_p99,rr_max,alerta_convergencia
+df_exposicao,Metropolitana I,internacoes_cardio_total,temp_med,3,0,1.0538262557253344,1.0413204418705326,1.0729669799772785,FALSE
+df_exposicao,Metropolitana I,internacoes_cardio_total,temp_med,5,0,1.1012142843389447,0.9937774301471591,1.2217339575523631,FALSE
+df_exposicao,Metropolitana I,internacoes_cardio_total,ur_med,3,0,0.9642068559010618,0.8504517493808085,1.001026451848684,FALSE
+df_exposicao,Metropolitana I,internacoes_cardio_total,ur_med,5,0,1.0026382275761747,0.8092036998674746,1.1296692531664914,FALSE
+df_exposicao,Metropolitana I,internacoes_cardio_I70_I79,temp_med,3,0,0.943239045469085,1.2225155995953334,1.2922198338798403,FALSE
+df_exposicao,Metropolitana I,internacoes_cardio_I70_I79,temp_med,5,0,1.0463730374635547,1.025694233178505,1.233490857512593,FALSE
+df_exposicao,Metropolitana I,internacoes_cardio_I70_I79,ur_med,3,0,0.8889797299099937,0.6290934980240055,1.0064951164516036,FALSE
+df_exposicao,Metropolitana I,internacoes_cardio_I70_I79,ur_med,5,0,0.973421806402871,0.5518469087361099,1.3174813540910595,FALSE
+df_exposicao,Metropolitana I,obitos_cardio_total,temp_med,3,1.061001995680033e-37,1.2270327407411965,1.3547240220043493,1.5287304657916165,FALSE
+df_exposicao,Metropolitana I,obitos_cardio_total,temp_med,5,1.93404494021338e-38,1.2382540750238835,1.392990612543457,1.6657394289482685,FALSE
+df_exposicao,Metropolitana I,obitos_cardio_I10_I15,temp_med,3,2.307718414218523e-22,1.2100111112716734,1.6033166130720975,1.936329767135751,FALSE
+df_exposicao,Metropolitana I,obitos_cardio_I10_I15,temp_med,5,5.772677373153866e-22,1.229289723069084,1.6334375622386332,2.089615244632175,FALSE
+df_exposicao,Metropolitana I,internacoes_cardio_I50,temp_med,3,1.4309015092246957e-18,1.0916662874217309,0.7276754323966366,1.1002010966382807,FALSE
+df_exposicao,Metropolitana I,internacoes_cardio_I50,temp_med,5,7.180226271019512e-17,1.1190616832809124,0.6841751053625486,1.176050297358586,FALSE
+df_exposicao,Noroeste,internacoes_cardio_total,temp_med,3,1.5543122344752192e-15,1.0578146481360415,1.061351033769793,1.281923170728322,FALSE
+df_exposicao,Noroeste,internacoes_cardio_total,temp_med,5,2.220446049250313e-16,0.9820041135648915,1.08427861724365,1.295154658559456,FALSE
+df_exposicao,Noroeste,internacoes_cardio_total,ur_med,3,5.6288307348495437e-14,0.9942632548785654,0.9399671138267944,1.0122260540087864,FALSE
+df_exposicao,Noroeste,internacoes_cardio_total,ur_med,5,2.0194956817931597e-13,1.0038591505692562,0.9516191114850653,1.0599896739462664,FALSE
+df_exposicao,Metropolitana I,obitos_cardio_I20_I25,temp_med,3,9.902992191591583e-14,1.2365635788536071,1.2544860468487082,1.3787830377074455,FALSE
+df_exposicao,Metropolitana I,obitos_cardio_I20_I25,temp_med,5,2.356916380746813e-13,1.2489140579700597,1.2997614077349242,1.5320930515009534,FALSE

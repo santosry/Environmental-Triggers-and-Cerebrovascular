@@ -1,0 +1,217 @@
+forma,variante,dominio,macro_regiao,desfecho,kappa_modelo,kappa_crossbasis,cor_temp_pm25,aliased
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cardio,Baia da Ilha Grande,internacoes_cardio_total,2920.061664366167,,-0.28608361688985184,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cardio,Baia da Ilha Grande,internacoes_cardio_total,220565.11442279784,,-0.28608361688985184,FALSE
+forma3_lags_fixos,pm25_lag0,cardio,Baia da Ilha Grande,internacoes_cardio_total,,,-0.28608361688985184,FALSE
+forma3_lags_fixos,pm25_ma0_3,cardio,Baia da Ilha Grande,internacoes_cardio_total,,,-0.28608361688985184,FALSE
+forma3_lags_fixos,pm25_ma0_7,cardio,Baia da Ilha Grande,internacoes_cardio_total,,,-0.28608361688985184,FALSE
+forma3_lags_fixos,pm25_ma0_14,cardio,Baia da Ilha Grande,internacoes_cardio_total,,,-0.28608361688985184,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cardio,Baia da Ilha Grande,obitos_cardio_total,2920.061664366167,,-0.28608361688985184,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cardio,Baia da Ilha Grande,obitos_cardio_total,220565.11442279784,,-0.28608361688985184,FALSE
+forma3_lags_fixos,pm25_lag0,cardio,Baia da Ilha Grande,obitos_cardio_total,,,-0.28608361688985184,FALSE
+forma3_lags_fixos,pm25_ma0_3,cardio,Baia da Ilha Grande,obitos_cardio_total,,,-0.28608361688985184,FALSE
+forma3_lags_fixos,pm25_ma0_7,cardio,Baia da Ilha Grande,obitos_cardio_total,,,-0.28608361688985184,FALSE
+forma3_lags_fixos,pm25_ma0_14,cardio,Baia da Ilha Grande,obitos_cardio_total,,,-0.28608361688985184,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cardio,Baixada Litoranea,internacoes_cardio_total,1102.229884971936,,-0.3235846331455883,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cardio,Baixada Litoranea,internacoes_cardio_total,147094.3248517029,,-0.3235846331455883,FALSE
+forma3_lags_fixos,pm25_lag0,cardio,Baixada Litoranea,internacoes_cardio_total,,,-0.3235846331455883,FALSE
+forma3_lags_fixos,pm25_ma0_3,cardio,Baixada Litoranea,internacoes_cardio_total,,,-0.3235846331455883,FALSE
+forma3_lags_fixos,pm25_ma0_7,cardio,Baixada Litoranea,internacoes_cardio_total,,,-0.3235846331455883,FALSE
+forma3_lags_fixos,pm25_ma0_14,cardio,Baixada Litoranea,internacoes_cardio_total,,,-0.3235846331455883,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cardio,Baixada Litoranea,obitos_cardio_total,1102.229884971936,,-0.3235846331455883,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cardio,Baixada Litoranea,obitos_cardio_total,147094.3248517029,,-0.3235846331455883,FALSE
+forma3_lags_fixos,pm25_lag0,cardio,Baixada Litoranea,obitos_cardio_total,,,-0.3235846331455883,FALSE
+forma3_lags_fixos,pm25_ma0_3,cardio,Baixada Litoranea,obitos_cardio_total,,,-0.3235846331455883,FALSE
+forma3_lags_fixos,pm25_ma0_7,cardio,Baixada Litoranea,obitos_cardio_total,,,-0.3235846331455883,FALSE
+forma3_lags_fixos,pm25_ma0_14,cardio,Baixada Litoranea,obitos_cardio_total,,,-0.3235846331455883,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cardio,Centro-Sul,internacoes_cardio_total,5349.920377391076,,-0.04724271240203345,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cardio,Centro-Sul,internacoes_cardio_total,61862.46948337236,,-0.04724271240203345,FALSE
+forma3_lags_fixos,pm25_lag0,cardio,Centro-Sul,internacoes_cardio_total,,,-0.04724271240203345,FALSE
+forma3_lags_fixos,pm25_ma0_3,cardio,Centro-Sul,internacoes_cardio_total,,,-0.04724271240203345,FALSE
+forma3_lags_fixos,pm25_ma0_7,cardio,Centro-Sul,internacoes_cardio_total,,,-0.04724271240203345,FALSE
+forma3_lags_fixos,pm25_ma0_14,cardio,Centro-Sul,internacoes_cardio_total,,,-0.04724271240203345,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cardio,Centro-Sul,obitos_cardio_total,5349.920377391076,,-0.04724271240203345,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cardio,Centro-Sul,obitos_cardio_total,61862.46948337236,,-0.04724271240203345,FALSE
+forma3_lags_fixos,pm25_lag0,cardio,Centro-Sul,obitos_cardio_total,,,-0.04724271240203345,FALSE
+forma3_lags_fixos,pm25_ma0_3,cardio,Centro-Sul,obitos_cardio_total,,,-0.04724271240203345,FALSE
+forma3_lags_fixos,pm25_ma0_7,cardio,Centro-Sul,obitos_cardio_total,,,-0.04724271240203345,FALSE
+forma3_lags_fixos,pm25_ma0_14,cardio,Centro-Sul,obitos_cardio_total,,,-0.04724271240203345,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cardio,Medio Paraiba,internacoes_cardio_total,4127.279527484481,,-0.16576114084728508,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cardio,Medio Paraiba,internacoes_cardio_total,212256.10215122628,,-0.16576114084728508,FALSE
+forma3_lags_fixos,pm25_lag0,cardio,Medio Paraiba,internacoes_cardio_total,,,-0.16576114084728508,FALSE
+forma3_lags_fixos,pm25_ma0_3,cardio,Medio Paraiba,internacoes_cardio_total,,,-0.16576114084728508,FALSE
+forma3_lags_fixos,pm25_ma0_7,cardio,Medio Paraiba,internacoes_cardio_total,,,-0.16576114084728508,FALSE
+forma3_lags_fixos,pm25_ma0_14,cardio,Medio Paraiba,internacoes_cardio_total,,,-0.16576114084728508,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cardio,Medio Paraiba,obitos_cardio_total,4127.279527484481,,-0.16576114084728508,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cardio,Medio Paraiba,obitos_cardio_total,212256.10215122628,,-0.16576114084728508,FALSE
+forma3_lags_fixos,pm25_lag0,cardio,Medio Paraiba,obitos_cardio_total,,,-0.16576114084728508,FALSE
+forma3_lags_fixos,pm25_ma0_3,cardio,Medio Paraiba,obitos_cardio_total,,,-0.16576114084728508,FALSE
+forma3_lags_fixos,pm25_ma0_7,cardio,Medio Paraiba,obitos_cardio_total,,,-0.16576114084728508,FALSE
+forma3_lags_fixos,pm25_ma0_14,cardio,Medio Paraiba,obitos_cardio_total,,,-0.16576114084728508,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cardio,Metropolitana I,internacoes_cardio_total,4366.050872376514,,-0.25911387536367464,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cardio,Metropolitana I,internacoes_cardio_total,361078.9342041106,,-0.25911387536367464,FALSE
+forma3_lags_fixos,pm25_lag0,cardio,Metropolitana I,internacoes_cardio_total,,,-0.25911387536367464,FALSE
+forma3_lags_fixos,pm25_ma0_3,cardio,Metropolitana I,internacoes_cardio_total,,,-0.25911387536367464,FALSE
+forma3_lags_fixos,pm25_ma0_7,cardio,Metropolitana I,internacoes_cardio_total,,,-0.25911387536367464,FALSE
+forma3_lags_fixos,pm25_ma0_14,cardio,Metropolitana I,internacoes_cardio_total,,,-0.25911387536367464,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cardio,Metropolitana I,obitos_cardio_total,4366.050872376514,,-0.25911387536367464,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cardio,Metropolitana I,obitos_cardio_total,361078.9342041106,,-0.25911387536367464,FALSE
+forma3_lags_fixos,pm25_lag0,cardio,Metropolitana I,obitos_cardio_total,,,-0.25911387536367464,FALSE
+forma3_lags_fixos,pm25_ma0_3,cardio,Metropolitana I,obitos_cardio_total,,,-0.25911387536367464,FALSE
+forma3_lags_fixos,pm25_ma0_7,cardio,Metropolitana I,obitos_cardio_total,,,-0.25911387536367464,FALSE
+forma3_lags_fixos,pm25_ma0_14,cardio,Metropolitana I,obitos_cardio_total,,,-0.25911387536367464,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cardio,Metropolitana II,internacoes_cardio_total,3189.283515604736,,-0.099533994841285,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cardio,Metropolitana II,internacoes_cardio_total,163902.47224388245,,-0.099533994841285,FALSE
+forma3_lags_fixos,pm25_lag0,cardio,Metropolitana II,internacoes_cardio_total,,,-0.099533994841285,FALSE
+forma3_lags_fixos,pm25_ma0_3,cardio,Metropolitana II,internacoes_cardio_total,,,-0.099533994841285,FALSE
+forma3_lags_fixos,pm25_ma0_7,cardio,Metropolitana II,internacoes_cardio_total,,,-0.099533994841285,FALSE
+forma3_lags_fixos,pm25_ma0_14,cardio,Metropolitana II,internacoes_cardio_total,,,-0.099533994841285,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cardio,Metropolitana II,obitos_cardio_total,3189.283515604736,,-0.099533994841285,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cardio,Metropolitana II,obitos_cardio_total,163902.47224388245,,-0.099533994841285,FALSE
+forma3_lags_fixos,pm25_lag0,cardio,Metropolitana II,obitos_cardio_total,,,-0.099533994841285,FALSE
+forma3_lags_fixos,pm25_ma0_3,cardio,Metropolitana II,obitos_cardio_total,,,-0.099533994841285,FALSE
+forma3_lags_fixos,pm25_ma0_7,cardio,Metropolitana II,obitos_cardio_total,,,-0.099533994841285,FALSE
+forma3_lags_fixos,pm25_ma0_14,cardio,Metropolitana II,obitos_cardio_total,,,-0.099533994841285,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cardio,Noroeste,internacoes_cardio_total,3306.6972265054947,,-0.19388654158301283,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cardio,Noroeste,internacoes_cardio_total,67362.4307824275,,-0.19388654158301283,FALSE
+forma3_lags_fixos,pm25_lag0,cardio,Noroeste,internacoes_cardio_total,,,-0.19388654158301283,FALSE
+forma3_lags_fixos,pm25_ma0_3,cardio,Noroeste,internacoes_cardio_total,,,-0.19388654158301283,FALSE
+forma3_lags_fixos,pm25_ma0_7,cardio,Noroeste,internacoes_cardio_total,,,-0.19388654158301283,FALSE
+forma3_lags_fixos,pm25_ma0_14,cardio,Noroeste,internacoes_cardio_total,,,-0.19388654158301283,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cardio,Noroeste,obitos_cardio_total,3306.6972265054947,,-0.19388654158301283,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cardio,Noroeste,obitos_cardio_total,67362.4307824275,,-0.19388654158301283,FALSE
+forma3_lags_fixos,pm25_lag0,cardio,Noroeste,obitos_cardio_total,,,-0.19388654158301283,FALSE
+forma3_lags_fixos,pm25_ma0_3,cardio,Noroeste,obitos_cardio_total,,,-0.19388654158301283,FALSE
+forma3_lags_fixos,pm25_ma0_7,cardio,Noroeste,obitos_cardio_total,,,-0.19388654158301283,FALSE
+forma3_lags_fixos,pm25_ma0_14,cardio,Noroeste,obitos_cardio_total,,,-0.19388654158301283,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cardio,Norte,internacoes_cardio_total,4797.376928396081,,-0.30623454550239854,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cardio,Norte,internacoes_cardio_total,102183.040723577,,-0.30623454550239854,FALSE
+forma3_lags_fixos,pm25_lag0,cardio,Norte,internacoes_cardio_total,,,-0.30623454550239854,FALSE
+forma3_lags_fixos,pm25_ma0_3,cardio,Norte,internacoes_cardio_total,,,-0.30623454550239854,FALSE
+forma3_lags_fixos,pm25_ma0_7,cardio,Norte,internacoes_cardio_total,,,-0.30623454550239854,FALSE
+forma3_lags_fixos,pm25_ma0_14,cardio,Norte,internacoes_cardio_total,,,-0.30623454550239854,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cardio,Norte,obitos_cardio_total,4797.376928396081,,-0.30623454550239854,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cardio,Norte,obitos_cardio_total,102183.040723577,,-0.30623454550239854,FALSE
+forma3_lags_fixos,pm25_lag0,cardio,Norte,obitos_cardio_total,,,-0.30623454550239854,FALSE
+forma3_lags_fixos,pm25_ma0_3,cardio,Norte,obitos_cardio_total,,,-0.30623454550239854,FALSE
+forma3_lags_fixos,pm25_ma0_7,cardio,Norte,obitos_cardio_total,,,-0.30623454550239854,FALSE
+forma3_lags_fixos,pm25_ma0_14,cardio,Norte,obitos_cardio_total,,,-0.30623454550239854,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cardio,Serrana,internacoes_cardio_total,2662.1663454159066,,-0.13260416323924828,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cardio,Serrana,internacoes_cardio_total,19779.80483359652,,-0.13260416323924828,FALSE
+forma3_lags_fixos,pm25_lag0,cardio,Serrana,internacoes_cardio_total,,,-0.13260416323924828,FALSE
+forma3_lags_fixos,pm25_ma0_3,cardio,Serrana,internacoes_cardio_total,,,-0.13260416323924828,FALSE
+forma3_lags_fixos,pm25_ma0_7,cardio,Serrana,internacoes_cardio_total,,,-0.13260416323924828,FALSE
+forma3_lags_fixos,pm25_ma0_14,cardio,Serrana,internacoes_cardio_total,,,-0.13260416323924828,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cardio,Serrana,obitos_cardio_total,2662.1663454159066,,-0.13260416323924828,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cardio,Serrana,obitos_cardio_total,19779.80483359652,,-0.13260416323924828,FALSE
+forma3_lags_fixos,pm25_lag0,cardio,Serrana,obitos_cardio_total,,,-0.13260416323924828,FALSE
+forma3_lags_fixos,pm25_ma0_3,cardio,Serrana,obitos_cardio_total,,,-0.13260416323924828,FALSE
+forma3_lags_fixos,pm25_ma0_7,cardio,Serrana,obitos_cardio_total,,,-0.13260416323924828,FALSE
+forma3_lags_fixos,pm25_ma0_14,cardio,Serrana,obitos_cardio_total,,,-0.13260416323924828,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cerebro,Baia da Ilha Grande,internacoes_cerebro_total,2920.061664366167,,-0.28608361688985184,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cerebro,Baia da Ilha Grande,internacoes_cerebro_total,220565.11442279784,,-0.28608361688985184,FALSE
+forma3_lags_fixos,pm25_lag0,cerebro,Baia da Ilha Grande,internacoes_cerebro_total,,,-0.28608361688985184,FALSE
+forma3_lags_fixos,pm25_ma0_3,cerebro,Baia da Ilha Grande,internacoes_cerebro_total,,,-0.28608361688985184,FALSE
+forma3_lags_fixos,pm25_ma0_7,cerebro,Baia da Ilha Grande,internacoes_cerebro_total,,,-0.28608361688985184,FALSE
+forma3_lags_fixos,pm25_ma0_14,cerebro,Baia da Ilha Grande,internacoes_cerebro_total,,,-0.28608361688985184,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cerebro,Baia da Ilha Grande,obitos_cerebro_total,2920.061664366167,,-0.28608361688985184,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cerebro,Baia da Ilha Grande,obitos_cerebro_total,220565.11442279784,,-0.28608361688985184,FALSE
+forma3_lags_fixos,pm25_lag0,cerebro,Baia da Ilha Grande,obitos_cerebro_total,,,-0.28608361688985184,FALSE
+forma3_lags_fixos,pm25_ma0_3,cerebro,Baia da Ilha Grande,obitos_cerebro_total,,,-0.28608361688985184,FALSE
+forma3_lags_fixos,pm25_ma0_7,cerebro,Baia da Ilha Grande,obitos_cerebro_total,,,-0.28608361688985184,FALSE
+forma3_lags_fixos,pm25_ma0_14,cerebro,Baia da Ilha Grande,obitos_cerebro_total,,,-0.28608361688985184,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cerebro,Baixada Litoranea,internacoes_cerebro_total,1102.229884971936,,-0.3235846331455883,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cerebro,Baixada Litoranea,internacoes_cerebro_total,147094.3248517029,,-0.3235846331455883,FALSE
+forma3_lags_fixos,pm25_lag0,cerebro,Baixada Litoranea,internacoes_cerebro_total,,,-0.3235846331455883,FALSE
+forma3_lags_fixos,pm25_ma0_3,cerebro,Baixada Litoranea,internacoes_cerebro_total,,,-0.3235846331455883,FALSE
+forma3_lags_fixos,pm25_ma0_7,cerebro,Baixada Litoranea,internacoes_cerebro_total,,,-0.3235846331455883,FALSE
+forma3_lags_fixos,pm25_ma0_14,cerebro,Baixada Litoranea,internacoes_cerebro_total,,,-0.3235846331455883,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cerebro,Baixada Litoranea,obitos_cerebro_total,1102.229884971936,,-0.3235846331455883,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cerebro,Baixada Litoranea,obitos_cerebro_total,147094.3248517029,,-0.3235846331455883,FALSE
+forma3_lags_fixos,pm25_lag0,cerebro,Baixada Litoranea,obitos_cerebro_total,,,-0.3235846331455883,FALSE
+forma3_lags_fixos,pm25_ma0_3,cerebro,Baixada Litoranea,obitos_cerebro_total,,,-0.3235846331455883,FALSE
+forma3_lags_fixos,pm25_ma0_7,cerebro,Baixada Litoranea,obitos_cerebro_total,,,-0.3235846331455883,FALSE
+forma3_lags_fixos,pm25_ma0_14,cerebro,Baixada Litoranea,obitos_cerebro_total,,,-0.3235846331455883,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cerebro,Centro-Sul,internacoes_cerebro_total,5349.920377391076,,-0.04724271240203345,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cerebro,Centro-Sul,internacoes_cerebro_total,61862.46948337236,,-0.04724271240203345,FALSE
+forma3_lags_fixos,pm25_lag0,cerebro,Centro-Sul,internacoes_cerebro_total,,,-0.04724271240203345,FALSE
+forma3_lags_fixos,pm25_ma0_3,cerebro,Centro-Sul,internacoes_cerebro_total,,,-0.04724271240203345,FALSE
+forma3_lags_fixos,pm25_ma0_7,cerebro,Centro-Sul,internacoes_cerebro_total,,,-0.04724271240203345,FALSE
+forma3_lags_fixos,pm25_ma0_14,cerebro,Centro-Sul,internacoes_cerebro_total,,,-0.04724271240203345,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cerebro,Centro-Sul,obitos_cerebro_total,5349.920377391076,,-0.04724271240203345,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cerebro,Centro-Sul,obitos_cerebro_total,61862.46948337236,,-0.04724271240203345,FALSE
+forma3_lags_fixos,pm25_lag0,cerebro,Centro-Sul,obitos_cerebro_total,,,-0.04724271240203345,FALSE
+forma3_lags_fixos,pm25_ma0_3,cerebro,Centro-Sul,obitos_cerebro_total,,,-0.04724271240203345,FALSE
+forma3_lags_fixos,pm25_ma0_7,cerebro,Centro-Sul,obitos_cerebro_total,,,-0.04724271240203345,FALSE
+forma3_lags_fixos,pm25_ma0_14,cerebro,Centro-Sul,obitos_cerebro_total,,,-0.04724271240203345,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cerebro,Medio Paraiba,internacoes_cerebro_total,4127.279527484481,,-0.16576114084728508,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cerebro,Medio Paraiba,internacoes_cerebro_total,212256.10215122628,,-0.16576114084728508,FALSE
+forma3_lags_fixos,pm25_lag0,cerebro,Medio Paraiba,internacoes_cerebro_total,,,-0.16576114084728508,FALSE
+forma3_lags_fixos,pm25_ma0_3,cerebro,Medio Paraiba,internacoes_cerebro_total,,,-0.16576114084728508,FALSE
+forma3_lags_fixos,pm25_ma0_7,cerebro,Medio Paraiba,internacoes_cerebro_total,,,-0.16576114084728508,FALSE
+forma3_lags_fixos,pm25_ma0_14,cerebro,Medio Paraiba,internacoes_cerebro_total,,,-0.16576114084728508,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cerebro,Medio Paraiba,obitos_cerebro_total,4127.279527484481,,-0.16576114084728508,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cerebro,Medio Paraiba,obitos_cerebro_total,212256.10215122628,,-0.16576114084728508,FALSE
+forma3_lags_fixos,pm25_lag0,cerebro,Medio Paraiba,obitos_cerebro_total,,,-0.16576114084728508,FALSE
+forma3_lags_fixos,pm25_ma0_3,cerebro,Medio Paraiba,obitos_cerebro_total,,,-0.16576114084728508,FALSE
+forma3_lags_fixos,pm25_ma0_7,cerebro,Medio Paraiba,obitos_cerebro_total,,,-0.16576114084728508,FALSE
+forma3_lags_fixos,pm25_ma0_14,cerebro,Medio Paraiba,obitos_cerebro_total,,,-0.16576114084728508,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cerebro,Metropolitana I,internacoes_cerebro_total,4366.050872376514,,-0.25911387536367464,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cerebro,Metropolitana I,internacoes_cerebro_total,361078.9342041106,,-0.25911387536367464,FALSE
+forma3_lags_fixos,pm25_lag0,cerebro,Metropolitana I,internacoes_cerebro_total,,,-0.25911387536367464,FALSE
+forma3_lags_fixos,pm25_ma0_3,cerebro,Metropolitana I,internacoes_cerebro_total,,,-0.25911387536367464,FALSE
+forma3_lags_fixos,pm25_ma0_7,cerebro,Metropolitana I,internacoes_cerebro_total,,,-0.25911387536367464,FALSE
+forma3_lags_fixos,pm25_ma0_14,cerebro,Metropolitana I,internacoes_cerebro_total,,,-0.25911387536367464,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cerebro,Metropolitana I,obitos_cerebro_total,4366.050872376514,,-0.25911387536367464,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cerebro,Metropolitana I,obitos_cerebro_total,361078.9342041106,,-0.25911387536367464,FALSE
+forma3_lags_fixos,pm25_lag0,cerebro,Metropolitana I,obitos_cerebro_total,,,-0.25911387536367464,FALSE
+forma3_lags_fixos,pm25_ma0_3,cerebro,Metropolitana I,obitos_cerebro_total,,,-0.25911387536367464,FALSE
+forma3_lags_fixos,pm25_ma0_7,cerebro,Metropolitana I,obitos_cerebro_total,,,-0.25911387536367464,FALSE
+forma3_lags_fixos,pm25_ma0_14,cerebro,Metropolitana I,obitos_cerebro_total,,,-0.25911387536367464,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cerebro,Metropolitana II,internacoes_cerebro_total,3189.283515604736,,-0.099533994841285,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cerebro,Metropolitana II,internacoes_cerebro_total,163902.47224388245,,-0.099533994841285,FALSE
+forma3_lags_fixos,pm25_lag0,cerebro,Metropolitana II,internacoes_cerebro_total,,,-0.099533994841285,FALSE
+forma3_lags_fixos,pm25_ma0_3,cerebro,Metropolitana II,internacoes_cerebro_total,,,-0.099533994841285,FALSE
+forma3_lags_fixos,pm25_ma0_7,cerebro,Metropolitana II,internacoes_cerebro_total,,,-0.099533994841285,FALSE
+forma3_lags_fixos,pm25_ma0_14,cerebro,Metropolitana II,internacoes_cerebro_total,,,-0.099533994841285,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cerebro,Metropolitana II,obitos_cerebro_total,3189.283515604736,,-0.099533994841285,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cerebro,Metropolitana II,obitos_cerebro_total,163902.47224388245,,-0.099533994841285,FALSE
+forma3_lags_fixos,pm25_lag0,cerebro,Metropolitana II,obitos_cerebro_total,,,-0.099533994841285,FALSE
+forma3_lags_fixos,pm25_ma0_3,cerebro,Metropolitana II,obitos_cerebro_total,,,-0.099533994841285,FALSE
+forma3_lags_fixos,pm25_ma0_7,cerebro,Metropolitana II,obitos_cerebro_total,,,-0.099533994841285,FALSE
+forma3_lags_fixos,pm25_ma0_14,cerebro,Metropolitana II,obitos_cerebro_total,,,-0.099533994841285,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cerebro,Noroeste,internacoes_cerebro_total,3306.6972265054947,,-0.19388654158301283,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cerebro,Noroeste,internacoes_cerebro_total,67362.4307824275,,-0.19388654158301283,FALSE
+forma3_lags_fixos,pm25_lag0,cerebro,Noroeste,internacoes_cerebro_total,,,-0.19388654158301283,FALSE
+forma3_lags_fixos,pm25_ma0_3,cerebro,Noroeste,internacoes_cerebro_total,,,-0.19388654158301283,FALSE
+forma3_lags_fixos,pm25_ma0_7,cerebro,Noroeste,internacoes_cerebro_total,,,-0.19388654158301283,FALSE
+forma3_lags_fixos,pm25_ma0_14,cerebro,Noroeste,internacoes_cerebro_total,,,-0.19388654158301283,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cerebro,Noroeste,obitos_cerebro_total,3306.6972265054947,,-0.19388654158301283,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cerebro,Noroeste,obitos_cerebro_total,67362.4307824275,,-0.19388654158301283,FALSE
+forma3_lags_fixos,pm25_lag0,cerebro,Noroeste,obitos_cerebro_total,,,-0.19388654158301283,FALSE
+forma3_lags_fixos,pm25_ma0_3,cerebro,Noroeste,obitos_cerebro_total,,,-0.19388654158301283,FALSE
+forma3_lags_fixos,pm25_ma0_7,cerebro,Noroeste,obitos_cerebro_total,,,-0.19388654158301283,FALSE
+forma3_lags_fixos,pm25_ma0_14,cerebro,Noroeste,obitos_cerebro_total,,,-0.19388654158301283,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cerebro,Norte,internacoes_cerebro_total,4797.376928396081,,-0.30623454550239854,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cerebro,Norte,internacoes_cerebro_total,102183.040723577,,-0.30623454550239854,FALSE
+forma3_lags_fixos,pm25_lag0,cerebro,Norte,internacoes_cerebro_total,,,-0.30623454550239854,FALSE
+forma3_lags_fixos,pm25_ma0_3,cerebro,Norte,internacoes_cerebro_total,,,-0.30623454550239854,FALSE
+forma3_lags_fixos,pm25_ma0_7,cerebro,Norte,internacoes_cerebro_total,,,-0.30623454550239854,FALSE
+forma3_lags_fixos,pm25_ma0_14,cerebro,Norte,internacoes_cerebro_total,,,-0.30623454550239854,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cerebro,Norte,obitos_cerebro_total,4797.376928396081,,-0.30623454550239854,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cerebro,Norte,obitos_cerebro_total,102183.040723577,,-0.30623454550239854,FALSE
+forma3_lags_fixos,pm25_lag0,cerebro,Norte,obitos_cerebro_total,,,-0.30623454550239854,FALSE
+forma3_lags_fixos,pm25_ma0_3,cerebro,Norte,obitos_cerebro_total,,,-0.30623454550239854,FALSE
+forma3_lags_fixos,pm25_ma0_7,cerebro,Norte,obitos_cerebro_total,,,-0.30623454550239854,FALSE
+forma3_lags_fixos,pm25_ma0_14,cerebro,Norte,obitos_cerebro_total,,,-0.30623454550239854,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cerebro,Serrana,internacoes_cerebro_total,2662.1663454159066,,-0.13260416323924828,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cerebro,Serrana,internacoes_cerebro_total,19779.80483359652,,-0.13260416323924828,FALSE
+forma3_lags_fixos,pm25_lag0,cerebro,Serrana,internacoes_cerebro_total,,,-0.13260416323924828,FALSE
+forma3_lags_fixos,pm25_ma0_3,cerebro,Serrana,internacoes_cerebro_total,,,-0.13260416323924828,FALSE
+forma3_lags_fixos,pm25_ma0_7,cerebro,Serrana,internacoes_cerebro_total,,,-0.13260416323924828,FALSE
+forma3_lags_fixos,pm25_ma0_14,cerebro,Serrana,internacoes_cerebro_total,,,-0.13260416323924828,FALSE
+forma1_dois_poluentes,"PM2.5 ns(df=3), lag spline",cerebro,Serrana,obitos_cerebro_total,2662.1663454159066,,-0.13260416323924828,FALSE
+forma2_lag_linear,"PM2.5 linear, lag spline",cerebro,Serrana,obitos_cerebro_total,19779.80483359652,,-0.13260416323924828,FALSE
+forma3_lags_fixos,pm25_lag0,cerebro,Serrana,obitos_cerebro_total,,,-0.13260416323924828,FALSE
+forma3_lags_fixos,pm25_ma0_3,cerebro,Serrana,obitos_cerebro_total,,,-0.13260416323924828,FALSE
+forma3_lags_fixos,pm25_ma0_7,cerebro,Serrana,obitos_cerebro_total,,,-0.13260416323924828,FALSE
+forma3_lags_fixos,pm25_ma0_14,cerebro,Serrana,obitos_cerebro_total,,,-0.13260416323924828,FALSE

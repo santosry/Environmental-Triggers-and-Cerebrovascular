@@ -1,0 +1,145 @@
+macro_regiao,ano,populacao_macrorregiao_ano,n_municipios
+Baia da Ilha Grande,2010,248860,3
+Baia da Ilha Grande,2011,248860,3
+Baia da Ilha Grande,2012,254042,3
+Baia da Ilha Grande,2013,260130,3
+Baia da Ilha Grande,2014,264913,3
+Baia da Ilha Grande,2015,269533,3
+Baia da Ilha Grande,2016,274036,3
+Baia da Ilha Grande,2017,278488,3
+Baia da Ilha Grande,2018,286726,3
+Baia da Ilha Grande,2019,291418,3
+Baia da Ilha Grande,2020,295944,3
+Baia da Ilha Grande,2021,300287,3
+Baia da Ilha Grande,2022,253897,3
+Baia da Ilha Grande,2023,262127.5,3
+Baia da Ilha Grande,2024,270358,3
+Baia da Ilha Grande,2025,270470,3
+Baixada Litoranea,2010,697798,9
+Baixada Litoranea,2011,697798,9
+Baixada Litoranea,2012,715500,9
+Baixada Litoranea,2013,736317,9
+Baixada Litoranea,2014,752911,9
+Baixada Litoranea,2015,768941,9
+Baixada Litoranea,2016,784423,9
+Baixada Litoranea,2017,799469,9
+Baixada Litoranea,2018,823899,9
+Baixada Litoranea,2019,839958,9
+Baixada Litoranea,2020,855444,9
+Baixada Litoranea,2021,870304,9
+Baixada Litoranea,2022,846933,9
+Baixada Litoranea,2023,875052,9
+Baixada Litoranea,2024,903171,9
+Baixada Litoranea,2025,904392,9
+Centro-Sul,2010,321258,11
+Centro-Sul,2011,321258,11
+Centro-Sul,2012,323097,11
+Centro-Sul,2013,325218,11
+Centro-Sul,2014,326523,11
+Centro-Sul,2015,327784,11
+Centro-Sul,2016,329003,11
+Centro-Sul,2017,330344,11
+Centro-Sul,2018,338913,11
+Centro-Sul,2019,340526,11
+Centro-Sul,2020,342078,11
+Centro-Sul,2021,343570,11
+Centro-Sul,2022,320003,11
+Centro-Sul,2023,328032,11
+Centro-Sul,2024,336061,11
+Centro-Sul,2025,336114,11
+Medio Paraiba,2010,860572,12
+Medio Paraiba,2011,860572,12
+Medio Paraiba,2012,865769,12
+Medio Paraiba,2013,871775,12
+Medio Paraiba,2014,875542,12
+Medio Paraiba,2015,879181,12
+Medio Paraiba,2016,882668,12
+Medio Paraiba,2017,886065,12
+Medio Paraiba,2018,909136,12
+Medio Paraiba,2019,913698,12
+Medio Paraiba,2020,918097,12
+Medio Paraiba,2021,922318,12
+Medio Paraiba,2022,865130,12
+Medio Paraiba,2023,891780,12
+Medio Paraiba,2024,918430,12
+Medio Paraiba,2025,918649,12
+Metropolitana I,2010,9929157,12
+Metropolitana I,2011,9929157,12
+Metropolitana I,2012,9982883,12
+Metropolitana I,2013,10044881,12
+Metropolitana I,2014,10082078,12
+Metropolitana I,2015,10118003,12
+Metropolitana I,2016,10153138,12
+Metropolitana I,2017,10186591,12
+Metropolitana I,2018,10450114,12
+Metropolitana I,2019,10497016,12
+Metropolitana I,2020,10542254,12
+Metropolitana I,2021,10585667,12
+Metropolitana I,2022,9705577,12
+Metropolitana I,2023,10084030.5,12
+Metropolitana I,2024,10462484,12
+Metropolitana I,2025,10463654,12
+Metropolitana II,2010,1957940,7
+Metropolitana II,2011,1957940,7
+Metropolitana II,2012,1974910,7
+Metropolitana II,2013,1994674,7
+Metropolitana II,2014,2008412,7
+Metropolitana II,2015,2021681,7
+Metropolitana II,2016,2034548,7
+Metropolitana II,2017,2046751,7
+Metropolitana II,2018,2101414,7
+Metropolitana II,2019,2116506,7
+Metropolitana II,2020,2131058,7
+Metropolitana II,2021,2145025,7
+Metropolitana II,2022,1908751,7
+Metropolitana II,2023,1976073,7
+Metropolitana II,2024,2043395,7
+Metropolitana II,2025,2043599,7
+Noroeste,2010,331621,14
+Noroeste,2011,331621,14
+Noroeste,2012,333091,14
+Noroeste,2013,334768,14
+Noroeste,2014,335686,14
+Noroeste,2015,336571,14
+Noroeste,2016,337428,14
+Noroeste,2017,338255,14
+Noroeste,2018,346923,14
+Noroeste,2019,348191,14
+Noroeste,2020,349417,14
+Noroeste,2021,350591,14
+Noroeste,2022,336995,14
+Noroeste,2023,345201.5,14
+Noroeste,2024,353408,14
+Noroeste,2025,353499,14
+Norte,2010,848488,8
+Norte,2011,848488,8
+Norte,2012,859677,8
+Norte,2013,872773,8
+Norte,2014,882578,8
+Norte,2015,892046,8
+Norte,2016,901210,8
+Norte,2017,910045,8
+Norte,2018,935369,8
+Norte,2019,945425,8
+Norte,2020,955122,8
+Norte,2021,964428,8
+Norte,2022,907868,8
+Norte,2023,938755,8
+Norte,2024,969642,8
+Norte,2025,970288,8
+Serrana,2010,916984,16
+Serrana,2011,916984,16
+Serrana,2012,922396,16
+Serrana,2013,928643,16
+Serrana,2014,932530,16
+Serrana,2015,936284,16
+Serrana,2016,939542,16
+Serrana,2017,942948,16
+Serrana,2018,967466,16
+Serrana,2019,972205,16
+Serrana,2020,976775,16
+Serrana,2021,981159,16
+Serrana,2022,910020,16
+Serrana,2023,936375,16
+Serrana,2024,962730,16
+Serrana,2025,962882,16

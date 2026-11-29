@@ -1,0 +1,18 @@
+2026-11-29 11:42:30 [INFO] Configuração carregada. 
+2026-11-29 11:42:30 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-29 11:42:30 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-29 11:42:30 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-29 11:42:36 [INFO] ETAPA 4: SENSIBILIDADE E ROBUSTEZ  
+2026-11-29 11:42:36 [INFO] Sensibilidade de defasagem (7/14/21)... 
+2026-11-29 11:42:36 [INFO]   lag_max =  7 
+2026-11-29 11:48:03 [INFO]   lag_max =  14 
+2026-11-29 11:53:02 [INFO]   lag_max =  21 
+2026-11-29 11:57:38 [INFO]   concluído em  15  min 
+2026-11-29 11:57:38 [INFO] Sensibilidade: exclusão da pandemia... 
+2026-11-29 12:00:47 [INFO]   concluído em  3.2  min 
+2026-11-29 12:00:47 [INFO] Modelos secundários com índice de calor... 
+2026-11-29 12:03:40 [INFO]   concluído em  2.9  min 
+2026-11-29 12:03:40 [INFO] Sensibilidade de df do spline de exposição... 
+2026-11-29 12:06:16 [INFO] Consolidando estabilidade... 
+2026-11-29 12:06:16 [INFO] Sensibilidade concluída. 
+2026-11-29 12:06:16 [INFO] Tabelas salvas em  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular/03_resultados/tabelas 

@@ -1,0 +1,8 @@
+item,valor
+CIDs_cardio_total,I00–I59 + I70–I99
+CIDs_cerebro_total,I60–I69
+sobreposicao_estrutural,zero (por construção)
+periodo,2010-2025
+macrorregioes,9
+dias_por_macrorregiao,5844
+fonte_obitos_2025,SIH hospitalar (MORTE=1)

@@ -1,0 +1,17 @@
+par_id,rotulo_par,exposicao,n_regioes,n_interacao_fdr,n_dif_relevante_p01,n_dif_relevante_p99,mediana_ratio_rel_p01,mediana_ratio_rel_p99,faixa_ratio_rel_p01,faixa_ratio_rel_p99
+hipertensao_hemorragia_morbidade,Hipertensão vs. hemorragia: internações,temp_med,9,6,4,4,0.932613436799994,1.1512488453086716,0.47–1.83,0.67–2.07
+hipertensao_hemorragia_morbidade,Hipertensão vs. hemorragia: internações,ur_med,9,6,4,5,1.1225515842991671,1.051805847674542,0.54–1.90,0.67–1.58
+hipertensao_hemorragia_mortalidade,Hipertensão vs. hemorragia: óbitos,temp_med,9,0,0,0,0.9189551413402371,1.2820703079777964,0.36–2.12,0.38–2.10
+hipertensao_hemorragia_mortalidade,Hipertensão vs. hemorragia: óbitos,ur_med,9,0,0,0,1.1070899213362857,0.874775760172972,0.49–2.59,0.26–2.16
+insuficiencia_vs_cerebro_morbidade,Insuficiência cardíaca vs. cerebrovascular: internações,temp_med,9,5,1,3,0.9833556955063456,0.8539709252105246,0.75–1.69,0.48–1.64
+insuficiencia_vs_cerebro_morbidade,Insuficiência cardíaca vs. cerebrovascular: internações,ur_med,9,8,6,5,0.92426050986658,1.2088769864641182,0.62–1.69,0.50–1.49
+insuficiencia_vs_cerebro_mortalidade,Insuficiência cardíaca vs. cerebrovascular: óbitos,temp_med,9,0,0,0,0.784594281394118,1.00624168751616,0.59–1.84,0.82–2.11
+insuficiencia_vs_cerebro_mortalidade,Insuficiência cardíaca vs. cerebrovascular: óbitos,ur_med,9,0,0,0,1.0423351420436853,1.4012885284724153,0.50–2.14,0.41–2.43
+isquemia_morbidade,Isquemia: internações,temp_med,7,2,1,2,0.858926436140884,1.0012120897357577,0.36–2.06,0.22–3.38
+isquemia_morbidade,Isquemia: internações,ur_med,7,2,0,1,0.9922498936454552,1.7345761801302677,0.58–4.96,0.44–2.96
+isquemia_mortalidade,Isquemia: óbitos,temp_med,2,0,0,0,1.2154929786903315,0.7634276400484183,0.27–2.16,0.75–0.78
+isquemia_mortalidade,Isquemia: óbitos,ur_med,2,0,0,0,0.9029484789679643,1.6831534404879724,0.26–1.55,0.44–2.93
+total_morbidade,Total: internações,temp_med,9,3,0,1,0.974142470591639,0.9692885651683868,0.66–1.12,0.69–1.67
+total_morbidade,Total: internações,ur_med,9,6,5,2,0.9310263486616864,1.011447222042608,0.67–1.65,0.65–1.39
+total_mortalidade,Total: óbitos,temp_med,9,0,0,0,0.9952481792790892,1.0845014499894077,0.75–1.26,0.67–1.24
+total_mortalidade,Total: óbitos,ur_med,9,2,0,0,0.954855385000554,1.096194829845692,0.65–1.45,0.51–1.72

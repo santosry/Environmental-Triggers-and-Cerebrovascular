@@ -19,3 +19,6 @@ __pycache__/
 # Temporários / caches locais
 .chrome_scielo/
 *.tmp
+
+# Manuscrito local, não versionar
+Revista Brasileira de Epidemiologia/

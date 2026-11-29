@@ -1,0 +1,37 @@
+2026-11-29 13:20:16 [INFO] Configuração carregada. 
+2026-11-29 13:20:16 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-29 13:20:16 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-29 13:20:16 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-29 13:20:18 [INFO] Etapa 12: sensibilidade com PM2.5 mensal 
+Modelos com PM2.5 ajustados: 72 
+
+SENSIBILIDADE PM2.5 (mensal, termo linear) 
+ dominio                  desfecho exposicao n_modelos n_mudanca_p01
+  cardio  internacoes_cardio_total  temp_med         9             0
+  cardio  internacoes_cardio_total    ur_med         9             0
+  cardio       obitos_cardio_total  temp_med         9             0
+  cardio       obitos_cardio_total    ur_med         9             0
+ cerebro internacoes_cerebro_total  temp_med         9             0
+ cerebro internacoes_cerebro_total    ur_med         9             0
+ cerebro      obitos_cerebro_total  temp_med         9             0
+ cerebro      obitos_cerebro_total    ur_med         9             0
+ n_mudanca_p99 n_direcao_p01 n_direcao_p99 n_muda_significancia
+             0             0             0                    0
+             0             0             0                    0
+             0             0             0                    0
+             0             0             0                    0
+             0             0             0                    0
+             0             0             0                    0
+             0             0             0                    0
+             0             0             0                    0
+ mediana_ratio_p01 mediana_ratio_p99
+         1.0054311         1.0022931
+         0.9986427         1.0007925
+         0.9998001         1.0018491
+         1.0000206         1.0001853
+         1.0004281         1.0004318
+         0.9989555         0.9990845
+         1.0004273         1.0005102
+         0.9983624         0.9999385
+2026-11-29 13:24:46 [INFO] Modelos ajustados com PM2.5:  72 
+2026-11-29 13:24:46 [INFO] Concluído. 

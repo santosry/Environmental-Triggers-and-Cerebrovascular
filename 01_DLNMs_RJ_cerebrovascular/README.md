@@ -1,6 +1,6 @@
 # Frente 01 — Modelagem DLNM: clima, PM2,5 e doenças cerebrovasculares no Rio de Janeiro
 
-📁 **Parte do monorepo** [Gatilhos Ambientais e Doenças Cerebrovasculares](../README.md)
+📁 **Parte do monorepo** [Gatilhos Ambientais e Doenças Cardiovasculares e Cerebrovasculares](../README.md)
 
 Esta pasta reúne **dados processados, resultados e auditorias** da frente de
 **modelagem de defasagem distribuída não-linear (DLNM)** que quantifica a associação
@@ -11,6 +11,8 @@ além dos blocos **G45–G46**) no estado do Rio de Janeiro.
 > **[santosry/dlnm-gam-cerebrovascular-rj](https://github.com/santosry/dlnm-gam-cerebrovascular-rj)**.
 > Aqui permanecem os **dados processados e os resultados** daquela fase, além da
 > extração de PM2,5 e das auditorias de qualidade.
+
+Contributor Role Taxonomy (CRediT)
 
 ---
 

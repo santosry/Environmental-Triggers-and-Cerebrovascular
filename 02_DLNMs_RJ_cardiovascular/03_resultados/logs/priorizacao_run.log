@@ -1,0 +1,69 @@
+2026-11-29 12:35:32 [INFO] Configuração carregada. 
+2026-11-29 12:35:32 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-29 12:35:32 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-29 12:35:32 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-29 12:35:38 [INFO] ETAPA 5: PRIORIZAÇÃO DOS ACHADOS  
+
+CATEGORIAS 
+  dominio              categoria_final   n
+1  cardio              nao_prioritario 130
+2  cardio  exploratorio_magnitude_alta 105
+3  cardio     achado_principal_robusto   8
+4  cardio achado_principal_com_cautela   7
+5 cerebro  exploratorio_magnitude_alta  50
+6 cerebro              nao_prioritario  31
+7 cerebro     achado_principal_robusto   6
+8 cerebro achado_principal_com_cautela   3
+
+ACHADOS PRINCIPAIS ROBUSTOS (CARDIO) 
+               desfecho exposicao    macro_regiao
+    obitos_cardio_total  temp_med Metropolitana I
+  obitos_cardio_I10_I15  temp_med Metropolitana I
+ internacoes_cardio_I50  temp_med Metropolitana I
+  obitos_cardio_I20_I25  temp_med Metropolitana I
+ internacoes_cardio_I50  temp_med         Serrana
+ internacoes_cardio_I50    ur_med Metropolitana I
+    obitos_cardio_total  temp_med   Medio Paraiba
+  obitos_cardio_I44_I49  temp_med Metropolitana I
+                                        p_fdr    rr_p01 rr_p01_low rr_p01_high
+ 0.000000000000000000000000000000000001220553 1.2366532  1.1615105    1.316657
+ 0.000000000000000000003618108317331210250622 1.2222646  1.0830859    1.379328
+ 0.000000000000000463539248698472958372385211 1.0872912  0.9675820    1.221811
+ 0.000000000002324345916534083864111309702949 1.2468572  1.1380101    1.366115
+ 0.000073736397647319667451176750105901192001 1.1382706  0.9336933    1.387672
+ 0.000610605973526111137951455365424635601812 0.7189418  0.6039923    0.855768
+ 0.028404913743299498724015350603622209746391 1.4306293  1.1791304    1.735771
+ 0.047612556559114609100458181956128100864589 1.4575393  1.1301326    1.879798
+    rr_p99 rr_p99_low rr_p99_high          categoria_final
+ 1.3808557  1.2928673   1.4748324 achado_principal_robusto
+ 1.6274615  1.4307865   1.8511713 achado_principal_robusto
+ 0.7183195  0.6302442   0.8187031 achado_principal_robusto
+ 1.2860356  1.1700273   1.4135461 achado_principal_robusto
+ 0.7733247  0.6024116   0.9927285 achado_principal_robusto
+ 0.9059948  0.7788003   1.0539627 achado_principal_robusto
+ 0.9726643  0.8270767   1.1438792 achado_principal_robusto
+ 1.4728061  1.1365031   1.9086246 achado_principal_robusto
+
+ACHADOS PRINCIPAIS ROBUSTOS (CEREBRO) 
+                        desfecho exposicao    macro_regiao              p_fdr
+            obitos_cerebro_total  temp_med Metropolitana I 0.0000000001969242
+      obitos_cerebro_hemorragico  temp_med Metropolitana I 0.0000898935830588
+       internacoes_cerebro_total  temp_med Metropolitana I 0.0050110751373158
+       internacoes_cerebro_total    ur_med           Norte 0.0050110751373158
+ internacoes_cerebro_hemorragico  temp_med Metropolitana I 0.0255697521165956
+       internacoes_cerebro_total  temp_med        Noroeste 0.0293067967157270
+    rr_p01 rr_p01_low rr_p01_high    rr_p99 rr_p99_low rr_p99_high
+ 1.2434170  1.1283417   1.3702283 1.2686717  1.1460248   1.4044443
+ 1.3322668  1.1042519   1.6073640 0.9094776  0.7387837   1.1196099
+ 1.1061270  0.7552242   1.6200711 1.5115492  1.0434648   2.1896101
+ 0.6742153  0.4712983   0.9644978 0.9493171  0.6277097   1.4357002
+ 1.0889731  0.8706723   1.3620077 0.7333024  0.5758440   0.9338161
+ 1.6029412  1.0363140   2.4793842 0.8562711  0.5510149   1.3306360
+          categoria_final
+ achado_principal_robusto
+ achado_principal_robusto
+ achado_principal_robusto
+ achado_principal_robusto
+ achado_principal_robusto
+ achado_principal_robusto
+2026-11-29 12:35:43 [INFO] Priorização concluída. 

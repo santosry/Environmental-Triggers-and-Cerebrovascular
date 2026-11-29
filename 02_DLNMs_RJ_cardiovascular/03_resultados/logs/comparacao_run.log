@@ -1,0 +1,15 @@
+2026-11-29 12:35:52 [INFO] Configuração carregada. 
+2026-11-29 12:35:52 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-29 12:35:52 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-29 12:35:52 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-29 12:35:57 [INFO] ETAPA 6: COMPARAÇÃO CARDIOVASCULAR × CEREBROVASCULAR  
+2026-11-29 12:36:03 [INFO] Gerando figuras comparativas (curvas recentradas no P50)... 
+2026-11-29 12:36:21 [INFO] Validando refit cerebrovascular contra a tabela original... 
+
+VALIDAÇÃO DO REFIT CEREBROVASCULAR 
+RR bruto (MMT) vs original — correlação:  0.657 
+RR recentrado no cen original vs original — correlação:  0.9915 
+Diferença absoluta mediana (recentrado - original):  0.0061 
+N pares validados:  420 
+Correlação RR P99 (dow numérico, MMT) vs original:  0.409 
+2026-11-29 12:36:46 [INFO] Comparação concluída. Tabelas e figuras em  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular/03_resultados/tabelas  e  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular/03_resultados/figuras 

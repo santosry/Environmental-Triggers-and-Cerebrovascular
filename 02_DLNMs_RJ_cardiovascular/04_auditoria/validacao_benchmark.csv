@@ -1,0 +1,36 @@
+verificacao,passou,detalhe
+arquivo:dataset_dlnm_cardio_macro.rds,TRUE,tamanho=1334686
+arquivo:dataset_dlnm_cerebro_macro.rds,TRUE,tamanho=940819
+arquivo:dataset_dlnm_comparacao_macro.rds,TRUE,tamanho=1464330
+arquivo:modelos_dlnm_cardio.rds,TRUE,tamanho=10574402
+arquivo:modelos_dlnm_cerebro.rds,TRUE,tamanho=3828326
+arquivo:tabela_resumo_dlnm_cardio.csv,TRUE,tamanho=145615
+arquivo:tabela_resumo_dlnm_cerebro.csv,TRUE,tamanho=53531
+arquivo:priorizacao_modelos_cardio.csv,TRUE,tamanho=219884
+arquivo:comparacao_sintese.csv,TRUE,tamanho=173439
+arquivo:comparacao_interacao_empilhada.csv,TRUE,tamanho=26304
+arquivo:RELATORIO_TECNICO_DLNM_CARDIOVASCULAR.md,TRUE,tamanho=30479
+base_cardio_linhas,TRUE,52596
+base_cerebro_linhas,TRUE,52596
+base_macrorregioes,TRUE,9
+base_dias_por_macro,TRUE,5844
+base_datas,TRUE,2010-01-01 2025-12-31
+sem_na_clima_populacao,TRUE,temp/ur/população/offset completos
+contagens_nao_negativas,TRUE,sem contagens negativas
+sem_sobreposicao_estrutural,TRUE,cardio_total = I00–I59 + I70–I99; cerebro = I60–I69
+modelos_cardio,TRUE,250
+modelos_cerebro,TRUE,90
+modelos_ids_unicos,TRUE,modelo_id único
+rr_positivos,TRUE,RR > 0
+ic_ordenado_cardio,TRUE,low <= estimativa <= high
+fdr_cardio,TRUE,35
+fdr_cerebro,TRUE,12
+priorizacao_robustos_cardio,TRUE,8
+comparacao_sintese_linhas,TRUE,126
+interacao_linhas,TRUE,90
+interacao_fdr,TRUE,41
+diferencas_relevantes,TRUE,33
+validacao_refit_cerebro_r,TRUE,r=0.9915
+benchmark_refit_rr_p01,TRUE,refit=1.064082 salvo=1.064082
+benchmark_refit_rr_p99,TRUE,refit=1.041913 salvo=1.041913
+benchmark_refit_p,TRUE,refit=0.000e+00 salvo=0.000e+00

@@ -1,0 +1,11 @@
+par_id,rotulo_par,exposicao,n_modelos,n_p_interacao_005,n_p_interacao_fdr_005,p_interacao_min,p_interacao_mediana,wald_mediana,df
+hipertensao_hemorragia_morbidade,Hipertensão vs. hemorragia: internações,temp_med,9,6,6,2.704441710776941e-116,0.011355481134892955,25.82692720976762,12
+hipertensao_hemorragia_morbidade,Hipertensão vs. hemorragia: internações,ur_med,9,6,6,4.033506021033043e-93,0.0010356497606539643,32.811852217556826,12
+insuficiencia_vs_cerebro_morbidade,Insuficiência cardíaca vs. cerebrovascular: internações,temp_med,9,6,5,0,4.930446209240983e-6,46.85935369200746,12
+insuficiencia_vs_cerebro_morbidade,Insuficiência cardíaca vs. cerebrovascular: internações,ur_med,9,8,8,0,3.343396986280385e-5,41.990046826957474,12
+isquemia_morbidade,Isquemia: internações,temp_med,9,3,2,7.481041436043235e-4,0.16688620921084663,16.560614306763924,12
+isquemia_morbidade,Isquemia: internações,ur_med,9,3,3,7.057950861387548e-18,0.25705255435141694,14.720953906585871,12
+total_morbidade,Total: internações,temp_med,9,3,3,2.477814480164291e-245,0.06536409073335256,20.092077512126114,12
+total_morbidade,Total: internações,ur_med,9,6,6,7.81560512525975e-232,0.006471301023894935,27.532739120648927,12
+total_mortalidade,Total: óbitos,temp_med,9,0,0,0.05120912432185631,0.2898875117189531,14.171555641539884,12
+total_mortalidade,Total: óbitos,ur_med,9,4,2,9.29625253263874e-8,0.06980041810314615,19.859012468618754,12

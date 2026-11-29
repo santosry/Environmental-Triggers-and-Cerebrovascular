@@ -1,0 +1,130 @@
+2026-11-28 22:28:42 [INFO] Configuração carregada. 
+2026-11-28 22:28:42 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-28 22:28:42 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-28 22:28:42 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-28 22:28:47 [INFO] ETAPA 3: AJUSTE DOS MODELOS DLNM ( cerebro )  
+2026-11-28 22:28:47 [INFO] Domínio:  cerebro  | desfechos:  6  | exposições:  temp_med, ur_med  | macrorregiões:  9 
+2026-11-28 22:28:51 [INFO] Ajustado:  baia_da_ilha_grande_internacoes_cerebro_total_temp_med  [ quasipoisson ] 
+2026-11-28 22:28:54 [INFO] Ajustado:  baia_da_ilha_grande_internacoes_cerebro_total_ur_med  [ quasipoisson ] 
+2026-11-28 22:28:58 [INFO] Ajustado:  baia_da_ilha_grande_obitos_cerebro_total_temp_med  [ quasipoisson ] 
+2026-11-28 22:29:01 [INFO] Ajustado:  baia_da_ilha_grande_obitos_cerebro_total_ur_med  [ quasipoisson ] 
+2026-11-28 22:29:08 [INFO] Ajustado:  baia_da_ilha_grande_internacoes_cerebro_isquemico_temp_med  [ quasipoisson ] 
+2026-11-28 22:29:16 [INFO] Ajustado:  baia_da_ilha_grande_internacoes_cerebro_isquemico_ur_med  [ quasipoisson ] 
+2026-11-28 22:29:16 [WARN] Modelo não elegível/estimável:  Baia da Ilha Grande  /  obitos_cerebro_isquemico  /  temp_med 
+2026-11-28 22:29:16 [WARN] Modelo não elegível/estimável:  Baia da Ilha Grande  /  obitos_cerebro_isquemico  /  ur_med 
+2026-11-28 22:29:19 [INFO] Ajustado:  baia_da_ilha_grande_internacoes_cerebro_hemorragico_temp_med  [ quasipoisson ] 
+2026-11-28 22:29:22 [INFO] Ajustado:  baia_da_ilha_grande_internacoes_cerebro_hemorragico_ur_med  [ quasipoisson ] 
+2026-11-28 22:29:25 [INFO] Ajustado:  baia_da_ilha_grande_obitos_cerebro_hemorragico_temp_med  [ quasipoisson ] 
+2026-11-28 22:29:29 [INFO] Ajustado:  baia_da_ilha_grande_obitos_cerebro_hemorragico_ur_med  [ quasipoisson ] 
+2026-11-28 22:29:32 [INFO] Ajustado:  baixada_litoranea_internacoes_cerebro_total_temp_med  [ quasipoisson ] 
+2026-11-28 22:29:35 [INFO] Ajustado:  baixada_litoranea_internacoes_cerebro_total_ur_med  [ quasipoisson ] 
+2026-11-28 22:29:38 [INFO] Ajustado:  baixada_litoranea_obitos_cerebro_total_temp_med  [ quasipoisson ] 
+2026-11-28 22:29:41 [INFO] Ajustado:  baixada_litoranea_obitos_cerebro_total_ur_med  [ quasipoisson ] 
+2026-11-28 22:29:42 [ERROR] Quasi-Poisson não convergiu:  internacoes_cerebro_isquemico  /  temp_med  —  NA/NaN/Inf in 'x' 
+2026-11-28 22:29:42 [WARN] Modelo não elegível/estimável:  Baixada Litoranea  /  internacoes_cerebro_isquemico  /  temp_med 
+2026-11-28 22:29:44 [ERROR] Quasi-Poisson não convergiu:  internacoes_cerebro_isquemico  /  ur_med  —  inner loop 1; cannot correct step size 
+2026-11-28 22:29:44 [WARN] Modelo não elegível/estimável:  Baixada Litoranea  /  internacoes_cerebro_isquemico  /  ur_med 
+2026-11-28 22:29:46 [ERROR] Quasi-Poisson não convergiu:  obitos_cerebro_isquemico  /  temp_med  —  NA/NaN/Inf in 'x' 
+2026-11-28 22:29:46 [WARN] Modelo não elegível/estimável:  Baixada Litoranea  /  obitos_cerebro_isquemico  /  temp_med 
+2026-11-28 22:29:48 [ERROR] Quasi-Poisson não convergiu:  obitos_cerebro_isquemico  /  ur_med  —  NA/NaN/Inf in 'x' 
+2026-11-28 22:29:48 [WARN] Modelo não elegível/estimável:  Baixada Litoranea  /  obitos_cerebro_isquemico  /  ur_med 
+2026-11-28 22:29:50 [INFO] Ajustado:  baixada_litoranea_internacoes_cerebro_hemorragico_temp_med  [ quasipoisson ] 
+2026-11-28 22:29:53 [INFO] Ajustado:  baixada_litoranea_internacoes_cerebro_hemorragico_ur_med  [ quasipoisson ] 
+2026-11-28 22:29:56 [INFO] Ajustado:  baixada_litoranea_obitos_cerebro_hemorragico_temp_med  [ quasipoisson ] 
+2026-11-28 22:29:59 [INFO] Ajustado:  baixada_litoranea_obitos_cerebro_hemorragico_ur_med  [ quasipoisson ] 
+2026-11-28 22:30:02 [INFO] Ajustado:  centro_sul_internacoes_cerebro_total_temp_med  [ quasipoisson ] 
+2026-11-28 22:30:05 [INFO] Ajustado:  centro_sul_internacoes_cerebro_total_ur_med  [ quasipoisson ] 
+2026-11-28 22:30:08 [INFO] Ajustado:  centro_sul_obitos_cerebro_total_temp_med  [ quasipoisson ] 
+2026-11-28 22:30:11 [INFO] Ajustado:  centro_sul_obitos_cerebro_total_ur_med  [ quasipoisson ] 
+2026-11-28 22:30:15 [INFO] Ajustado:  centro_sul_internacoes_cerebro_isquemico_temp_med  [ quasipoisson ] 
+2026-11-28 22:30:20 [INFO] Ajustado:  centro_sul_internacoes_cerebro_isquemico_ur_med  [ quasipoisson ] 
+2026-11-28 22:30:20 [WARN] Modelo não elegível/estimável:  Centro-Sul  /  obitos_cerebro_isquemico  /  temp_med 
+2026-11-28 22:30:20 [WARN] Modelo não elegível/estimável:  Centro-Sul  /  obitos_cerebro_isquemico  /  ur_med 
+2026-11-28 22:30:23 [INFO] Ajustado:  centro_sul_internacoes_cerebro_hemorragico_temp_med  [ quasipoisson ] 
+2026-11-28 22:30:26 [INFO] Ajustado:  centro_sul_internacoes_cerebro_hemorragico_ur_med  [ quasipoisson ] 
+2026-11-28 22:30:29 [INFO] Ajustado:  centro_sul_obitos_cerebro_hemorragico_temp_med  [ quasipoisson ] 
+2026-11-28 22:30:32 [INFO] Ajustado:  centro_sul_obitos_cerebro_hemorragico_ur_med  [ quasipoisson ] 
+2026-11-28 22:30:38 [INFO] Ajustado:  medio_paraiba_internacoes_cerebro_total_temp_med  [ negative_binomial ] 
+2026-11-28 22:30:43 [INFO] Ajustado:  medio_paraiba_internacoes_cerebro_total_ur_med  [ negative_binomial ] 
+2026-11-28 22:30:46 [INFO] Ajustado:  medio_paraiba_obitos_cerebro_total_temp_med  [ quasipoisson ] 
+2026-11-28 22:30:49 [INFO] Ajustado:  medio_paraiba_obitos_cerebro_total_ur_med  [ quasipoisson ] 
+2026-11-28 22:30:52 [INFO] Ajustado:  medio_paraiba_internacoes_cerebro_isquemico_temp_med  [ quasipoisson ] 
+2026-11-28 22:30:55 [INFO] Ajustado:  medio_paraiba_internacoes_cerebro_isquemico_ur_med  [ quasipoisson ] 
+2026-11-28 22:30:57 [ERROR] Quasi-Poisson não convergiu:  obitos_cerebro_isquemico  /  temp_med  —  NA/NaN/Inf in 'x' 
+2026-11-28 22:30:57 [WARN] Modelo não elegível/estimável:  Medio Paraiba  /  obitos_cerebro_isquemico  /  temp_med 
+2026-11-28 22:30:59 [ERROR] Quasi-Poisson não convergiu:  obitos_cerebro_isquemico  /  ur_med  —  inner loop 1; cannot correct step size 
+2026-11-28 22:30:59 [WARN] Modelo não elegível/estimável:  Medio Paraiba  /  obitos_cerebro_isquemico  /  ur_med 
+2026-11-28 22:31:03 [INFO] Ajustado:  medio_paraiba_internacoes_cerebro_hemorragico_temp_med  [ quasipoisson ] 
+2026-11-28 22:31:06 [INFO] Ajustado:  medio_paraiba_internacoes_cerebro_hemorragico_ur_med  [ quasipoisson ] 
+2026-11-28 22:31:09 [INFO] Ajustado:  medio_paraiba_obitos_cerebro_hemorragico_temp_med  [ quasipoisson ] 
+2026-11-28 22:31:12 [INFO] Ajustado:  medio_paraiba_obitos_cerebro_hemorragico_ur_med  [ quasipoisson ] 
+2026-11-28 22:31:20 [INFO] Ajustado:  metropolitana_i_internacoes_cerebro_total_temp_med  [ quasipoisson ] 
+2026-11-28 22:31:27 [INFO] Ajustado:  metropolitana_i_internacoes_cerebro_total_ur_med  [ quasipoisson ] 
+2026-11-28 22:31:30 [INFO] Ajustado:  metropolitana_i_obitos_cerebro_total_temp_med  [ quasipoisson ] 
+2026-11-28 22:31:33 [INFO] Ajustado:  metropolitana_i_obitos_cerebro_total_ur_med  [ quasipoisson ] 
+2026-11-28 22:31:36 [INFO] Ajustado:  metropolitana_i_internacoes_cerebro_isquemico_temp_med  [ quasipoisson ] 
+2026-11-28 22:31:38 [INFO] Ajustado:  metropolitana_i_internacoes_cerebro_isquemico_ur_med  [ quasipoisson ] 
+2026-11-28 22:31:41 [INFO] Ajustado:  metropolitana_i_obitos_cerebro_isquemico_temp_med  [ quasipoisson ] 
+2026-11-28 22:31:45 [INFO] Ajustado:  metropolitana_i_obitos_cerebro_isquemico_ur_med  [ quasipoisson ] 
+2026-11-28 22:31:48 [INFO] Ajustado:  metropolitana_i_internacoes_cerebro_hemorragico_temp_med  [ quasipoisson ] 
+2026-11-28 22:31:51 [INFO] Ajustado:  metropolitana_i_internacoes_cerebro_hemorragico_ur_med  [ quasipoisson ] 
+2026-11-28 22:31:54 [INFO] Ajustado:  metropolitana_i_obitos_cerebro_hemorragico_temp_med  [ quasipoisson ] 
+2026-11-28 22:31:57 [INFO] Ajustado:  metropolitana_i_obitos_cerebro_hemorragico_ur_med  [ quasipoisson ] 
+2026-11-28 22:31:59 [INFO] Ajustado:  metropolitana_ii_internacoes_cerebro_total_temp_med  [ quasipoisson ] 
+2026-11-28 22:32:02 [INFO] Ajustado:  metropolitana_ii_internacoes_cerebro_total_ur_med  [ quasipoisson ] 
+2026-11-28 22:32:05 [INFO] Ajustado:  metropolitana_ii_obitos_cerebro_total_temp_med  [ quasipoisson ] 
+2026-11-28 22:32:08 [INFO] Ajustado:  metropolitana_ii_obitos_cerebro_total_ur_med  [ quasipoisson ] 
+2026-11-28 22:32:11 [INFO] Ajustado:  metropolitana_ii_internacoes_cerebro_isquemico_temp_med  [ quasipoisson ] 
+2026-11-28 22:32:14 [INFO] Ajustado:  metropolitana_ii_internacoes_cerebro_isquemico_ur_med  [ quasipoisson ] 
+2026-11-28 22:32:18 [INFO] Ajustado:  metropolitana_ii_obitos_cerebro_isquemico_temp_med  [ quasipoisson ] 
+2026-11-28 22:32:21 [INFO] Ajustado:  metropolitana_ii_obitos_cerebro_isquemico_ur_med  [ quasipoisson ] 
+2026-11-28 22:32:24 [INFO] Ajustado:  metropolitana_ii_internacoes_cerebro_hemorragico_temp_med  [ quasipoisson ] 
+2026-11-28 22:32:27 [INFO] Ajustado:  metropolitana_ii_internacoes_cerebro_hemorragico_ur_med  [ quasipoisson ] 
+2026-11-28 22:32:30 [INFO] Ajustado:  metropolitana_ii_obitos_cerebro_hemorragico_temp_med  [ quasipoisson ] 
+2026-11-28 22:32:33 [INFO] Ajustado:  metropolitana_ii_obitos_cerebro_hemorragico_ur_med  [ quasipoisson ] 
+2026-11-28 22:32:36 [INFO] Ajustado:  noroeste_internacoes_cerebro_total_temp_med  [ quasipoisson ] 
+2026-11-28 22:32:39 [INFO] Ajustado:  noroeste_internacoes_cerebro_total_ur_med  [ quasipoisson ] 
+2026-11-28 22:32:42 [INFO] Ajustado:  noroeste_obitos_cerebro_total_temp_med  [ quasipoisson ] 
+2026-11-28 22:32:45 [INFO] Ajustado:  noroeste_obitos_cerebro_total_ur_med  [ quasipoisson ] 
+2026-11-28 22:32:48 [ERROR] Quasi-Poisson não convergiu:  internacoes_cerebro_isquemico  /  temp_med  —  NA/NaN/Inf in 'x' 
+2026-11-28 22:32:48 [WARN] Modelo não elegível/estimável:  Noroeste  /  internacoes_cerebro_isquemico  /  temp_med 
+2026-11-28 22:32:50 [ERROR] Quasi-Poisson não convergiu:  internacoes_cerebro_isquemico  /  ur_med  —  NA/NaN/Inf in 'x' 
+2026-11-28 22:32:50 [WARN] Modelo não elegível/estimável:  Noroeste  /  internacoes_cerebro_isquemico  /  ur_med 
+2026-11-28 22:32:50 [WARN] Modelo não elegível/estimável:  Noroeste  /  obitos_cerebro_isquemico  /  temp_med 
+2026-11-28 22:32:50 [WARN] Modelo não elegível/estimável:  Noroeste  /  obitos_cerebro_isquemico  /  ur_med 
+2026-11-28 22:32:53 [INFO] Ajustado:  noroeste_internacoes_cerebro_hemorragico_temp_med  [ quasipoisson ] 
+2026-11-28 22:32:56 [INFO] Ajustado:  noroeste_internacoes_cerebro_hemorragico_ur_med  [ quasipoisson ] 
+2026-11-28 22:32:59 [INFO] Ajustado:  noroeste_obitos_cerebro_hemorragico_temp_med  [ quasipoisson ] 
+2026-11-28 22:33:03 [INFO] Ajustado:  noroeste_obitos_cerebro_hemorragico_ur_med  [ quasipoisson ] 
+2026-11-28 22:33:06 [INFO] Ajustado:  norte_internacoes_cerebro_total_temp_med  [ quasipoisson ] 
+2026-11-28 22:33:09 [INFO] Ajustado:  norte_internacoes_cerebro_total_ur_med  [ quasipoisson ] 
+2026-11-28 22:33:12 [INFO] Ajustado:  norte_obitos_cerebro_total_temp_med  [ quasipoisson ] 
+2026-11-28 22:33:15 [INFO] Ajustado:  norte_obitos_cerebro_total_ur_med  [ quasipoisson ] 
+2026-11-28 22:33:18 [INFO] Ajustado:  norte_internacoes_cerebro_isquemico_temp_med  [ quasipoisson ] 
+2026-11-28 22:33:21 [INFO] Ajustado:  norte_internacoes_cerebro_isquemico_ur_med  [ quasipoisson ] 
+2026-11-28 22:33:22 [ERROR] Quasi-Poisson não convergiu:  obitos_cerebro_isquemico  /  temp_med  —  inner loop 1; cannot correct step size 
+2026-11-28 22:33:22 [WARN] Modelo não elegível/estimável:  Norte  /  obitos_cerebro_isquemico  /  temp_med 
+2026-11-28 22:33:23 [ERROR] Quasi-Poisson não convergiu:  obitos_cerebro_isquemico  /  ur_med  —  inner loop 1; cannot correct step size 
+2026-11-28 22:33:23 [WARN] Modelo não elegível/estimável:  Norte  /  obitos_cerebro_isquemico  /  ur_med 
+2026-11-28 22:33:26 [INFO] Ajustado:  norte_internacoes_cerebro_hemorragico_temp_med  [ quasipoisson ] 
+2026-11-28 22:33:29 [INFO] Ajustado:  norte_internacoes_cerebro_hemorragico_ur_med  [ quasipoisson ] 
+2026-11-28 22:33:32 [INFO] Ajustado:  norte_obitos_cerebro_hemorragico_temp_med  [ quasipoisson ] 
+2026-11-28 22:33:35 [INFO] Ajustado:  norte_obitos_cerebro_hemorragico_ur_med  [ quasipoisson ] 
+2026-11-28 22:33:44 [INFO] Ajustado:  serrana_internacoes_cerebro_total_temp_med  [ negative_binomial ] 
+2026-11-28 22:33:52 [INFO] Ajustado:  serrana_internacoes_cerebro_total_ur_med  [ negative_binomial ] 
+2026-11-28 22:33:55 [INFO] Ajustado:  serrana_obitos_cerebro_total_temp_med  [ quasipoisson ] 
+2026-11-28 22:33:58 [INFO] Ajustado:  serrana_obitos_cerebro_total_ur_med  [ quasipoisson ] 
+2026-11-28 22:34:01 [INFO] Ajustado:  serrana_internacoes_cerebro_isquemico_temp_med  [ quasipoisson ] 
+2026-11-28 22:34:05 [INFO] Ajustado:  serrana_internacoes_cerebro_isquemico_ur_med  [ quasipoisson ] 
+2026-11-28 22:34:05 [WARN] Modelo não elegível/estimável:  Serrana  /  obitos_cerebro_isquemico  /  temp_med 
+2026-11-28 22:34:05 [WARN] Modelo não elegível/estimável:  Serrana  /  obitos_cerebro_isquemico  /  ur_med 
+2026-11-28 22:34:08 [INFO] Ajustado:  serrana_internacoes_cerebro_hemorragico_temp_med  [ quasipoisson ] 
+2026-11-28 22:34:11 [INFO] Ajustado:  serrana_internacoes_cerebro_hemorragico_ur_med  [ quasipoisson ] 
+2026-11-28 22:34:14 [INFO] Ajustado:  serrana_obitos_cerebro_hemorragico_temp_med  [ quasipoisson ] 
+2026-11-28 22:34:17 [INFO] Ajustado:  serrana_obitos_cerebro_hemorragico_ur_med  [ quasipoisson ] 
+2026-11-28 22:34:17 [INFO] Modelos ajustados:  90  em  5.5  min 
+2026-11-28 22:34:18 [INFO] Produtos salvos para  cerebro  em  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular/03_resultados/tabelas 
+            used   (Mb) gc trigger   (Mb)  max used   (Mb)
+Ncells   2071204  110.7    3703204  197.8   3573923  190.9
+Vcells 307502110 2346.1  484784991 3698.7 403867895 3081.3
+2026-11-28 22:34:19 [INFO] FIM DO AJUSTE DLNM  

@@ -1,0 +1,116 @@
+2026-11-29 14:04:29 [INFO] Configuração carregada. 
+2026-11-29 14:04:29 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-29 14:04:29 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-29 14:04:29 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-29 14:04:30 [INFO] Etapa 13: PM2.5 em três formas 
+Warning: There were 40 warnings in `dplyr::summarise()`.
+The first warning was:
+ℹ In argument: `max_ratio_p01 = max(ratio_p01, na.rm = TRUE)`.
+ℹ In group 5: `forma = "forma2_lag_linear"`, `variante = "PM2.5 linear, lag
+  spline"`, `dominio = "cardio"`, `desfecho = "internacoes_cardio_total"`.
+Caused by warning in `max()`:
+! no non-missing arguments to max; returning -Inf
+ℹ Run `dplyr::last_dplyr_warnings()` to see the 39 remaining warnings.
+
+Resumo PM2.5 em três formas
+                 forma                   variante dominio
+ forma1_dois_poluentes PM2.5 ns(df=3), lag spline  cardio
+ forma1_dois_poluentes PM2.5 ns(df=3), lag spline  cardio
+ forma1_dois_poluentes PM2.5 ns(df=3), lag spline cerebro
+ forma1_dois_poluentes PM2.5 ns(df=3), lag spline cerebro
+     forma2_lag_linear   PM2.5 linear, lag spline  cardio
+     forma2_lag_linear   PM2.5 linear, lag spline  cardio
+     forma2_lag_linear   PM2.5 linear, lag spline cerebro
+     forma2_lag_linear   PM2.5 linear, lag spline cerebro
+     forma3_lags_fixos                  pm25_lag0  cardio
+     forma3_lags_fixos                pm25_ma0_14  cardio
+     forma3_lags_fixos                 pm25_ma0_3  cardio
+     forma3_lags_fixos                 pm25_ma0_7  cardio
+     forma3_lags_fixos                  pm25_lag0  cardio
+     forma3_lags_fixos                pm25_ma0_14  cardio
+     forma3_lags_fixos                 pm25_ma0_3  cardio
+     forma3_lags_fixos                 pm25_ma0_7  cardio
+     forma3_lags_fixos                  pm25_lag0 cerebro
+     forma3_lags_fixos                pm25_ma0_14 cerebro
+     forma3_lags_fixos                 pm25_ma0_3 cerebro
+     forma3_lags_fixos                 pm25_ma0_7 cerebro
+     forma3_lags_fixos                  pm25_lag0 cerebro
+     forma3_lags_fixos                pm25_ma0_14 cerebro
+     forma3_lags_fixos                 pm25_ma0_3 cerebro
+     forma3_lags_fixos                 pm25_ma0_7 cerebro
+                  desfecho n_modelos n_mudanca_p01 n_mudanca_p99
+  internacoes_cardio_total         9             0             0
+       obitos_cardio_total         9             0             0
+ internacoes_cerebro_total         9             0             1
+      obitos_cerebro_total         9             0             0
+  internacoes_cardio_total         9             0             0
+       obitos_cardio_total         9             0             0
+ internacoes_cerebro_total         9             0             0
+      obitos_cerebro_total         9             0             0
+  internacoes_cardio_total         9             0             0
+  internacoes_cardio_total         9             0             0
+  internacoes_cardio_total         9             0             0
+  internacoes_cardio_total         9             0             0
+       obitos_cardio_total         9             0             0
+       obitos_cardio_total         9             0             0
+       obitos_cardio_total         9             0             0
+       obitos_cardio_total         9             0             0
+ internacoes_cerebro_total         9             0             0
+ internacoes_cerebro_total         9             0             0
+ internacoes_cerebro_total         9             0             0
+ internacoes_cerebro_total         9             0             0
+      obitos_cerebro_total         9             0             0
+      obitos_cerebro_total         9             0             0
+      obitos_cerebro_total         9             0             0
+      obitos_cerebro_total         9             0             0
+ mediana_ratio_p01 mediana_ratio_p99 max_ratio_p01 min_ratio_p01 kappa_mediana
+         0.9965625          1.004854      1.038678     0.9527105            NA
+         1.0021694          1.005474      1.024542     0.9772208            NA
+         1.0174011          1.021681      1.050124     0.9627155            NA
+         1.0214227          1.005691      1.064003     0.9887359            NA
+                NA                NA          -Inf           Inf            NA
+                NA                NA          -Inf           Inf            NA
+                NA                NA          -Inf           Inf            NA
+                NA                NA          -Inf           Inf            NA
+                NA                NA          -Inf           Inf            NA
+                NA                NA          -Inf           Inf            NA
+                NA                NA          -Inf           Inf            NA
+                NA                NA          -Inf           Inf            NA
+                NA                NA          -Inf           Inf            NA
+                NA                NA          -Inf           Inf            NA
+                NA                NA          -Inf           Inf            NA
+                NA                NA          -Inf           Inf            NA
+                NA                NA          -Inf           Inf            NA
+                NA                NA          -Inf           Inf            NA
+                NA                NA          -Inf           Inf            NA
+                NA                NA          -Inf           Inf            NA
+                NA                NA          -Inf           Inf            NA
+                NA                NA          -Inf           Inf            NA
+                NA                NA          -Inf           Inf            NA
+                NA                NA          -Inf           Inf            NA
+ cor_mediana n_aliased
+  -0.1938865         0
+  -0.1938865         0
+  -0.1938865         0
+  -0.1938865         0
+  -0.1938865         0
+  -0.1938865         0
+  -0.1938865         0
+  -0.1938865         0
+  -0.1938865         0
+  -0.1938865         0
+  -0.1938865         0
+  -0.1938865         0
+  -0.1938865         0
+  -0.1938865         0
+  -0.1938865         0
+  -0.1938865         0
+  -0.1938865         0
+  -0.1938865         0
+  -0.1938865         0
+  -0.1938865         0
+  -0.1938865         0
+  -0.1938865         0
+  -0.1938865         0
+  -0.1938865         0
+2026-11-29 14:14:24 [INFO] Concluído. Modelos:  216 

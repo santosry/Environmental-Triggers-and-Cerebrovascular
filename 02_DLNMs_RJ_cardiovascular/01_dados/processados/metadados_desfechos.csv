@@ -1,0 +1,18 @@
+dominio,grupo,rotulo,cids,coluna_internacoes,coluna_obitos
+cardiovascular,cardio_I00_I09,Febre reumática e valvopatias reumáticas (I00–I09),I00–I09,internacoes_cardio_I00_I09,obitos_cardio_I00_I09
+cardiovascular,cardio_I10_I15,Doenças hipertensivas (I10–I15),I10–I15,internacoes_cardio_I10_I15,obitos_cardio_I10_I15
+cardiovascular,cardio_I20_I25,Doenças isquêmicas do coração (I20–I25),I20–I25,internacoes_cardio_I20_I25,obitos_cardio_I20_I25
+cardiovascular,cardio_I26_I28,Cor pulmonale e circulação pulmonar (I26–I28),I26–I28,internacoes_cardio_I26_I28,obitos_cardio_I26_I28
+cardiovascular,cardio_I30_I33,Pericardite/endocardite aguda (I30–I33),I30–I33,internacoes_cardio_I30_I33,obitos_cardio_I30_I33
+cardiovascular,cardio_I34_I37,Valvopatias não reumáticas (I34–I37),I34–I37,internacoes_cardio_I34_I37,obitos_cardio_I34_I37
+cardiovascular,cardio_I38_I41,Endocardite/miocardite em outras doenças (I38–I41),I38–I41,internacoes_cardio_I38_I41,obitos_cardio_I38_I41
+cardiovascular,cardio_I44_I49,Arritmias e distúrbios de condução (I44–I49),I44–I49,internacoes_cardio_I44_I49,obitos_cardio_I44_I49
+cardiovascular,cardio_I50,Insuficiência cardíaca (I50),I50–I50,internacoes_cardio_I50,obitos_cardio_I50
+cardiovascular,cardio_I51_I52,Complicações e outras doenças cardíacas (I51–I52),I51–I52,internacoes_cardio_I51_I52,obitos_cardio_I51_I52
+cardiovascular,cardio_I70_I79,Doenças das artérias/arteríolas/capilares (I70–I79),I70–I79,internacoes_cardio_I70_I79,obitos_cardio_I70_I79
+cardiovascular,cardio_I80_I89,Doenças das veias e linfáticos (I80–I89),I80–I89,internacoes_cardio_I80_I89,obitos_cardio_I80_I89
+cardiovascular,cardio_I95_I99,Outras doenças do aparelho circulatório (I95–I99),I95–I99,internacoes_cardio_I95_I99,obitos_cardio_I95_I99
+cardiovascular,cardio_total,"Cardiovascular total (I00–I59, I70–I99)",I00–I59 + I70–I99,internacoes_cardio_total,obitos_cardio_total
+cerebrovascular,cerebro_total,Cerebrovascular total (I60–I69),I60–I69,internacoes_cerebro_total,obitos_cerebro_total
+cerebrovascular,cerebro_isquemico,Acidente vascular cerebral isquêmico (I63),I63,internacoes_cerebro_isquemico,obitos_cerebro_isquemico
+cerebrovascular,cerebro_hemorragico,Hemorragia intracraniana (I60–I62),I60–I62,internacoes_cerebro_hemorragico,obitos_cerebro_hemorragico

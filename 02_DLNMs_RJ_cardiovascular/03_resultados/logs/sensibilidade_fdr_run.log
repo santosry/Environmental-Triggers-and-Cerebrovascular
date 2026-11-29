@@ -1,0 +1,8 @@
+2026-11-29 12:06:23 [INFO] Configuração carregada. 
+2026-11-29 12:06:23 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-29 12:06:23 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-29 12:06:23 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-29 12:06:25 [INFO] ETAPA 4b: SENSIBILIDADE DIRECIONADA (FDR < 0,05)  
+2026-11-29 12:06:27 [INFO] Modelos FDR significativos: cardio= 35  cerebro= 12 
+2026-11-29 12:35:22 [INFO] Sensibilidade direcionada concluída em  28.9  min 
+2026-11-29 12:35:23 [INFO] Estabilidade dos modelos FDR salva. Modelos:  47 
