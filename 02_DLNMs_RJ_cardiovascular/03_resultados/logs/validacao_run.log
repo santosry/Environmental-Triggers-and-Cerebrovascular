@@ -1,9 +1,9 @@
-2026-11-29 14:23:30 [INFO] Configuração carregada. 
-2026-11-29 14:23:30 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
-2026-11-29 14:23:30 [INFO] Período:  2010-2025  | Semente:  20260619 
-2026-11-29 14:23:30 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
-2026-11-29 14:23:31 [INFO] ETAPA 10: VALIDAÇÃO E BENCHMARK  
-2026-11-29 14:23:33 [INFO] Benchmark: refit do modelo Metropolitana I / internações totais / temperatura... 
+2026-11-29 14:35:07 [INFO] Configuração carregada. 
+2026-11-29 14:35:07 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-29 14:35:07 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-29 14:35:07 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-29 14:35:08 [INFO] ETAPA 10: VALIDAÇÃO E BENCHMARK  
+2026-11-29 14:35:11 [INFO] Benchmark: refit do modelo Metropolitana I / internações totais / temperatura... 
 
 VALIDAÇÃO 
                                       verificacao passou
@@ -80,5 +80,5 @@ VALIDAÇÃO
                      refit=0.000e+00 salvo=0.000e+00
 
 Passaram:  35 / 35 
-2026-11-29 14:23:46 [INFO] Gerando manifesto SHA-256... 
-2026-11-29 14:23:49 [INFO] Validação e benchmark concluídos. 
+2026-11-29 14:35:22 [INFO] Gerando manifesto SHA-256... 
+2026-11-29 14:35:28 [INFO] Validação e benchmark concluídos. 
