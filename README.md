@@ -362,7 +362,7 @@ Rscript 02_scripts/08_glmm_robustez.R         # 18 cenários (~40 min)
 
 O repositório adota os princípios FAIR para dados, metadados, códigos e resultados, com lacunas declaradas. A documentação está em [`FAIR.md`](FAIR.md), o pacote de dados em [`datapackage.json`](datapackage.json), a citação sugerida em [`CITATION.cff`](CITATION.cff) e a cadeia de proveniência em [`PROVENIENCIA_E_AUDITABILIDADE.md`](02_DLNMs_RJ_cardiovascular/05_documentacao/PROVENIENCIA_E_AUDITABILIDADE.md). As bases derivadas usam formatos abertos, os metadados estão descritos no dicionário de variáveis, e a integridade é verificada por manifesto SHA-256 e validação computacional (35/35 verificações).
 
-**Lacunas declaradas:** não há DOI persistente nesta versão; o identificador é o commit `ef1aebaaadfc0649970717463b23dbf01c8c2587`. Não há contêiner reprodutível nem revisão independente de código. Os dados brutos não são redistribuídos e podem ser atualizados pelas fontes.
+**Lacunas declaradas:** não há DOI persistente nesta versão; o identificador versionado é a tag `v1.0.0` (commit `fdd2c42046a38f08058705328b93816e136bcd3b`). Não há contêiner reprodutível nem revisão independente de código. Os dados brutos não são redistribuídos e podem ser atualizados pelas fontes.
 
 ## Como citar
 
@@ -372,7 +372,7 @@ Sugere-se citar a versão do repositório e, quando disponível, o artigo:
 > doenças cardiovasculares e cerebrovasculares no Rio de Janeiro e suas
 > implicações para a organização da Rede de Atenção à Saúde.** Repositório de
 > pesquisa, versão 1.0.0, 2026.
-> Commit `ef1aeba`. Disponível em:
+> Versão 1.0.0, tag `v1.0.0`, commit `fdd2c42`. Disponível em:
 > <https://github.com/santosry/Environmental-Triggers-and-Cerebrovascular>.
 
 > **Nota:** o repositório ainda não possui DOI persistente. Ao reutilizar os

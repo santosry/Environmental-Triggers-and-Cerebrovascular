@@ -125,5 +125,6 @@
   "fair": "FAIR.md",
   "integrity_relative": "02_DLNMs_RJ_cardiovascular/04_auditoria/manifest_sha256_relativo.csv",
   "manuscript_manifest": "Revista Brasileira de Epidemiologia/manifest_artefatos_sha256.csv",
-  "softwareMetadata": "codemeta.json"
+  "softwareMetadata": "codemeta.json",
+  "identifier": "https://github.com/santosry/Environmental-Triggers-and-Cerebrovascular/tree/v1.0.0"
 }

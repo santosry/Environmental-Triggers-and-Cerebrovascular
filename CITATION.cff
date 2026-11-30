@@ -18,8 +18,8 @@ repository-code: "https://github.com/santosry/Environmental-Triggers-and-Cerebro
 url: "https://github.com/santosry/Environmental-Triggers-and-Cerebrovascular"
 identifiers:
   - type: url
-    value: "https://github.com/santosry/Environmental-Triggers-and-Cerebrovascular/tree/ef1aebaaadfc0649970717463b23dbf01c8c2587"
-    description: "Versão identificada pelo commit ef1aeba (sem DOI persistente nesta versão)"
+    value: "https://github.com/santosry/Environmental-Triggers-and-Cerebrovascular/tree/v1.0.0"
+    description: "Versão 1.0.0 (tag v1.0.0; commit fdd2c42; sem DOI persistente nesta versão)"
 license: MIT
 version: "1.0.0"
 date-released: "2026-11-30"

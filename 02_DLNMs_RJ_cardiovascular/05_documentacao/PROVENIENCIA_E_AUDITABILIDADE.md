@@ -4,7 +4,7 @@
 **Frente:** 02_DLNMs_RJ_cardiovascular  
 **Versão:** 1.0.0  
 **Data de referência:** 30/11/2026  
-**Pipeline de modelagem:** commit `ef1aebaaadfc0649970717463b23dbf01c8c2587`  
+**Pipeline de modelagem:** commit `fdd2c42046a38f08058705328b93816e136bcd3b`  
 **Documentação e relatório:** versão de 30/11/2026, com hashes no manifesto  
 **Semente:** 20260619
 
