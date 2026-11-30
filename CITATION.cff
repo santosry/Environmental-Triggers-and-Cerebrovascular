@@ -8,10 +8,21 @@ authors:
     email: "ryan.paulo@gsuite.iff.edu.br"
     orcid: "https://orcid.org/0009-0005-6770-2001"
     affiliation: "Instituto Federal Fluminense, Campos dos Goytacazes, Rio de Janeiro, Brazil"
+  - family-names: "Nunes"
+    given-names: "Camila Henriques"
+  - family-names: "Sales"
+    given-names: "Diego da Silva"
+  - family-names: "Medina-Acosta"
+    given-names: "Enrique"
 repository-code: "https://github.com/santosry/Environmental-Triggers-and-Cerebrovascular"
+url: "https://github.com/santosry/Environmental-Triggers-and-Cerebrovascular"
+identifiers:
+  - type: url
+    value: "https://github.com/santosry/Environmental-Triggers-and-Cerebrovascular/tree/ef1aebaaadfc0649970717463b23dbf01c8c2587"
+    description: "Versão identificada pelo commit ef1aeba (sem DOI persistente nesta versão)"
 license: MIT
 version: "1.0.0"
-date-released: "2026-11-29"
+date-released: "2026-11-30"
 keywords:
   - cardiovascular diseases
   - cerebrovascular diseases
@@ -19,3 +30,5 @@ keywords:
   - air pollution
   - distributed lag non-linear models
   - Rio de Janeiro
+  - FAIR data
+  - reproducibility

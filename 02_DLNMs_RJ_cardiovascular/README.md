@@ -39,22 +39,24 @@ Esta frente aplica **Distributed Lag Non-linear Models (DLNM)** às doenças
 Essa definição evita sobreposição com o desfecho cerebrovascular da Frente 01.
 Os subgrupos analisados são mutuamente exclusivos:
 
-| Grupo | CID-10 | Internações | Óbitos (SIM, 2010–2024) |
+| Grupo | CID-10 | Internações (SIH, 2010–2025) | Óbitos (SIM 2010–2024 + SIH 2025) |
 |---|---|---:|---:|
-| Total cardiovascular | I00–I59 + I70–I99 | **919.121** (com fallback 2025) | **403.242** (com fallback 2025) |
-| Isquemia cardíaca | I20–I25 | 291.881 | 178.509 |
-| Insuficiência cardíaca | I50 | 204.821 | 43.375 |
-| Doenças hipertensivas | I10–I15 | 78.516 | 97.634 |
-| Arritmias e condução | I44–I49 | 57.908 | 21.247 |
-| Doenças arteriais | I70–I79 | 109.549 | 17.573 |
-| Doenças venosas/linfáticas | I80–I89 | 137.838 | 6.339 |
+| Total cardiovascular | I00–I59 + I70–I99 | **919.121** | **403.242** |
+| Isquemia cardíaca | I20–I25 | 291.881 | 180.027 |
+| Insuficiência cardíaca | I50 | 204.821 | 45.377 |
+| Doenças hipertensivas | I10–I15 | 78.516 | 97.755 |
+| Arritmias e condução | I44–I49 | 57.908 | 22.057 |
+| Doenças arteriais | I70–I79 | 109.549 | 18.049 |
+| Doenças venosas/linfáticas | I80–I89 | 137.838 | 6.512 |
 
 **Cerebrovascular (referência):** I60–I69 (total), I63 (isquêmico) e I60–I62
 (hemorrágico). A base cerebrovascular foi **reconstruída** com o mesmo pipeline,
 período, clima, população e especificação, para garantir comparabilidade.
 
 > Óbitos de 2025: o SIM não está disponível; usa-se o SIH hospitalar
-> (`MORTE = 1`) como *fallback*, conforme a Frente 01.
+> (`MORTE = 1`) como *fallback*, conforme a Frente 01. Em 2025 foram 5.454
+> óbitos cardiovasculares e 3.758 cerebrovasculares. As contagens de subgrupos
+> somam o total de cada domínio.
 
 ---
 
@@ -159,8 +161,8 @@ Y_t ~ crossbasis(X_t, lag = 0–14,
   2 exposições × 9 macrorregiões = 252 combinações; **250 ajustadas** (2 falhas
   de convergência em óbitos por I80–I89 na Baia da Ilha Grande).
 - **Cerebrovascular (refit):** 3 grupos × 2 tipos × 2 exposições × 9 = 108
-  combinações; **90 ajustadas** (subgrupos raros em algumas macrorregiões não
-  convergiram).
+  combinações; **90 ajustadas**. Dezoito modelos não convergiram, todos em
+  desfechos isquêmicos; as falhas estão nos logs.
 
 ### Priorização
 
@@ -316,6 +318,10 @@ instabilidade; as flags concentraram-se em mudanças de defasagem. Não houve
 flag de dependência da pandemia ou da codificação do dia da semana.
 
 ---
+
+## Proveniência e auditabilidade
+
+A cadeia de proveniência, os controles de integridade e os limites de auditabilidade estão em [`05_documentacao/PROVENIENCIA_E_AUDITABILIDADE.md`](05_documentacao/PROVENIENCIA_E_AUDITABILIDADE.md). A validação computacional registra 35/35 verificações aprovadas em `04_auditoria/validacao_benchmark.csv`.
 
 ## Reprodutibilidade
 

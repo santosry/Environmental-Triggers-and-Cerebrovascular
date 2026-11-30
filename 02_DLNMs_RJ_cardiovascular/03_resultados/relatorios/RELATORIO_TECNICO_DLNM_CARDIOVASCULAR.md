@@ -10,11 +10,11 @@
 
 ## 1. Sumário executivo
 
-Foram ajustados **250 modelos DLNM cardiovasculares** (7 grupos × 2 tipos de desfecho [internações/óbitos] × 2 exposições × 9 macrorregiões = 252 combinações, com 2 falhas de convergência) e **90 modelos cerebrovasculares de referência**, reconstruídos com o mesmo pipeline, período, clima, população e especificação. A base cardiovascular reuniu **919 121 internações** e **403 242 óbitos**; a base cerebrovascular, **288 395 internações** e **151 017 óbitos**.
+Foram ajustados **250 modelos DLNM cardiovasculares** (7 grupos × 2 tipos de desfecho [internações/óbitos] × 2 exposições × 9 macrorregiões = 252 combinações, com 2 falhas de convergência) e **90 modelos cerebrovasculares de referência** (3 grupos × 2 tipos × 2 exposições × 9 = 108 combinações, com 18 falhas em desfechos isquêmicos), reconstruídos com o mesmo pipeline, período, clima, população e especificação. A base cardiovascular reuniu **919 121 internações** e **403 242 óbitos**; a base cerebrovascular, **288 395 internações** e **151 017 óbitos**.
 
 Após correção de múltiplas comparações (Benjamini-Hochberg), **35 modelos cardiovasculares** e **12 modelos cerebrovasculares** apresentaram associação global com FDR < 0,05. A priorização conservadora classificou **8 achados cardiovasculares como robustos** e **7 como principais com cautela**; no grupo cerebrovascular, **6 robustos** e **3 com cautela**.
 
-A comparação direta por modelo empilhado (cross-basis específico por grupo, vcov clusterizada por data) foi realizada em **90 combinações**; **41 (46%)** apresentaram interação grupo × exposição-defasagem com FDR < 0,05. Entretanto, a maioria das razões de contraste ficou entre 0,8 e 1,2; diferenças de magnitude >20% com suporte formal ocorreram em **33 de 126** comparações, concentradas em algumas regiões (sobretudo Metropolitana I e II) e no contraste de umidade. Não há um padrão único de diferença: o sentido e a magnitude variam por desfecho, exposição e macrorregião.
+A comparação direta por modelo empilhado (cross-basis específico por grupo, vcov clusterizada por data) foi realizada em **90 combinações**; **41 (46%)** apresentaram interação grupo × exposição-defasagem com FDR < 0,05. Entretanto, 42% das razões de contraste no P01 e 40% no P99 ficaram entre 0,8 e 1,2; diferenças de magnitude >20% com suporte formal ocorreram em **33 de 126** comparações, concentradas em algumas regiões (sobretudo Metropolitana I e II) e no contraste de umidade. Não há um padrão único de diferença: o sentido e a magnitude variam por desfecho, exposição e macrorregião.
 
 ---
 
@@ -33,16 +33,16 @@ A comparação direta por modelo empilhado (cross-basis específico por grupo, v
 
 Table: Tabela 1. Contagens dos grupos cardiovasculares não cerebrovasculares (2010–2025).
 
-|Grupo                                               | Internações (SIH)| Óbitos (SIM, 2010–2024)|
-|:---------------------------------------------------|-----------------:|-----------------------:|
-|Doenças isquêmicas do coração (I20–I25)             |           291 881|                 178 509|
-|Insuficiência cardíaca (I50)                        |           204 821|                  43 375|
-|Doenças hipertensivas (I10–I15)                     |            78 516|                  97 634|
-|Arritmias e distúrbios de condução (I44–I49)        |            57 908|                  21 247|
-|Doenças das artérias/arteríolas/capilares (I70–I79) |           109 549|                  17 573|
-|Doenças das veias e linfáticos (I80–I89)            |           137 838|                   6 339|
+|Grupo                                               | Internações (SIH, 2010–2025)| Óbitos (SIM 2010–2024 + SIH 2025)|
+|:---------------------------------------------------|----------------------------:|---------------------------------:|
+|Doenças isquêmicas do coração (I20–I25)             |                      291 881|                           180 027|
+|Insuficiência cardíaca (I50)                        |                      204 821|                            45 377|
+|Doenças hipertensivas (I10–I15)                     |                       78 516|                            97 755|
+|Arritmias e distúrbios de condução (I44–I49)        |                       57 908|                            22 057|
+|Doenças das artérias/arteríolas/capilares (I70–I79) |                      109 549|                            18 049|
+|Doenças das veias e linfáticos (I80–I89)            |                      137 838|                             6 512|
 
-> O total cardiovascular é a soma dos grupos I00–I09, I10–I15, I20–I25, I26–I28, I30–I33, I34–I37, I38–I41, I44–I49, I50, I51–I52, I70–I79, I80–I89 e I95–I99. O bloco I60–I69 é mantido exclusivamente na base cerebrovascular.
+> O total cardiovascular é a soma dos grupos I00–I09, I10–I15, I20–I25, I26–I28, I30–I33, I34–I37, I38–I41, I44–I49, I50, I51–I52, I70–I79, I80–I89 e I95–I99. O bloco I60–I69 é mantido exclusivamente na base cerebrovascular. Os óbitos de 2025 usam o SIH hospitalar (MORTE=1) porque o SIM 2025 não estava disponível; em 2025 foram 5.454 óbitos cardiovasculares e 3.758 cerebrovasculares.
 
 ---
 
@@ -58,7 +58,7 @@ Table: Tabela 1. Contagens dos grupos cardiovasculares não cerebrovasculares (2
 | INMET | Temperatura e umidade diárias | 2010–2025 | Exposições |
 | SIDRA/IBGE | População residente municipal | 2010–2025 | Offset |
 
-A auditoria identificou **250** modelos cardiovasculares elegíveis e **2 falhas** de convergência (óbitos por I80–I89 na Baia da Ilha Grande, temperatura e umidade), documentadas em `04_auditoria/ajustes_cardio.csv` e no log. A base final tem 9 macrorregiões × 5.844 dias = 52.596 linhas, sem valores ausentes em temperatura, umidade, população ou offset.
+A auditoria identificou **250** modelos cardiovasculares elegíveis e **2 falhas** de convergência (óbitos por I80–I89 na Baia da Ilha Grande, temperatura e umidade), documentadas em `04_auditoria/ajustes_cardio.csv` e no log. No grupo cerebrovascular, 18 dos 108 modelos planejados não convergiram, todos em desfechos isquêmicos, resultando em 90 modelos retidos; as falhas estão em `04_auditoria/ajustes_cerebro.csv` e nos logs. A base final tem 9 macrorregiões × 5.844 dias = 52.596 linhas, sem valores ausentes em temperatura, umidade, população ou offset.
 
 ### 3.2 Completude
 
@@ -338,7 +338,7 @@ O script `11_validar_benchmark.R` verifica existência de arquivos, número de m
 
 1. **Há associação entre clima e doenças cardiovasculares** no RJ. Na Metropolitana I, os achados robustos indicam **aumento de risco nos dois extremos de temperatura** para mortalidade total, hipertensivas, isquemia cardíaca e arritmias; para insuficiência cardíaca, o padrão é heterogêneo e inclui associação inversa no calor.
 2. **O padrão cerebrovascular** também ocorre nos dois extremos, com achados robustos para óbitos totais/hemorrágicos na Metropolitana I, internações totais na Metropolitana I e no Noroeste, e um achado inverso para umidade no Norte.
-3. **As diferenças entre grupos existem, mas não são universais:** 41/90 testes formais de interação foram significativos, porém a maioria das razões de contraste ficou entre 0,8 e 1,2. Diferenças >20% com suporte formal ocorreram em 33/126 comparações, concentradas em Metropolitana I/II, Centro-Sul e Médio Paraíba, e mais frequentemente para umidade.
+3. **As diferenças entre grupos existem, mas não são universais:** 41/90 testes formais de interação foram significativos, porém 42% das razões de contraste no P01 e 40% no P99 ficaram entre 0,8 e 1,2. Diferenças >20% com suporte formal ocorreram em 33/126 comparações, concentradas em Metropolitana I/II, Centro-Sul e Médio Paraíba, e mais frequentemente para umidade.
 4. **A comparação é sensível à referência:** RR absolutos centrados no MMT não são diretamente comparáveis quando o MMT difere. A referência primária adotada foi o P50, e a comparação usa contrastes invariantes à centragem.
 5. **Não se deve concluir diferença apenas porque um grupo foi significativo e o outro não.** O teste formal de interação e os contrastes P50 são as ferramentas apropriadas; os resultados mostram heterogeneidade regional e por subtipo, não uma diferença global uniforme.
 

@@ -1,13 +1,19 @@
 # Princípios FAIR no repositório e nos dados
 
-Este repositório adota os princípios FAIR para os dados derivados, os metadados, os códigos e os resultados. A tabela abaixo resume o que foi implementado e onde está a evidência.
+Este repositório adota os princípios FAIR para os dados derivados, os metadados, os códigos e os resultados. A tabela abaixo resume o que foi implementado, onde está a evidência e quais lacunas permanecem.
 
-| Princípio | Implementação | Evidência |
-|---|---|---|
-| Findable | Título, descrição, palavras-chave, autoria, versão e fontes originais documentados. Arquivos com nomes descritivos e identificação por data e macrorregião. | `README.md`, `CITATION.cff`, `datapackage.json`, `02_DLNMs_RJ_cardiovascular/05_documentacao/DICIONARIO_DADOS.md` |
-| Accessible | Repositório público no GitHub. Dados brutos provenientes de fontes públicas. Condições de acesso e limitações documentadas. | `README.md`, `02_DLNMs_RJ_cardiovascular/README.md`, `02_DLNMs_RJ_cardiovascular/05_documentacao/PM25_DLNM_METODOLOGIA.md` |
-| Interoperable | Formatos abertos CSV e RDS, codificação UTF-8, datas ISO 8601, códigos CID-10, códigos IBGE e unidades explícitas. Dicionário de variáveis disponível. | `02_DLNMs_RJ_cardiovascular/01_dados/processados/`, `02_DLNMs_RJ_cardiovascular/05_documentacao/DICIONARIO_DADOS.md`, `datapackage.json` |
-| Reusable | Licença MIT, scripts reproduzíveis, sementes, manifestos SHA-256, validação computacional, relatórios técnicos, controle de versão e proveniência. | `LICENSE`, `02_DLNMs_RJ_cardiovascular/02_scripts/`, `02_DLNMs_RJ_cardiovascular/04_auditoria/manifest_sha256.csv`, `02_DLNMs_RJ_cardiovascular/04_auditoria/validacao_benchmark.csv` |
+**Versão de referência:** 1.0.0
+
+**Pipeline de modelagem:** commit `ef1aebaaadfc0649970717463b23dbf01c8c2587`
+
+**Data de referência:** 30/11/2026
+
+| Princípio | Implementação | Evidência | Lacuna declarada |
+|---|---|---|---|
+| **Findable** | Título, descrição, palavras-chave, autoria, ORCID, versão, fontes originais e citação do conjunto de dados. Arquivos com nomes descritivos e identificação por data e macrorregião. | `README.md`, `CITATION.cff`, `datapackage.json`, `02_DLNMs_RJ_cardiovascular/05_documentacao/DICIONARIO_DADOS.md` | Não há DOI persistente nesta versão; o identificador é o commit. O depósito com DOI será feito na submissão. |
+| **Accessible** | Repositório público no GitHub. Dados brutos provenientes de fontes públicas. Condições de acesso, ética e limitações documentadas. | `README.md`, `02_DLNMs_RJ_cardiovascular/README.md`, `02_DLNMs_RJ_cardiovascular/05_documentacao/PM25_DLNM_METODOLOGIA.md` | A disponibilidade depende da plataforma GitHub. Dados brutos volumosos não são redistribuídos. |
+| **Interoperable** | CSV (aberto) e RDS, codificação UTF-8, datas ISO 8601, códigos CID-10, códigos IBGE e unidades explícitas. Dicionário de variáveis disponível. | `02_DLNMs_RJ_cardiovascular/01_dados/processados/`, `02_DLNMs_RJ_cardiovascular/05_documentacao/DICIONARIO_DADOS.md`, `datapackage.json` | RDS exige R; as versões CSV cobrem leitura por outras linguagens. |
+| **Reusable** | Licença MIT, scripts reproduzíveis, semente, manifestos SHA-256, validação computacional, relatórios técnicos, controle de versão e proveniência. | `LICENSE`, `02_DLNMs_RJ_cardiovascular/02_scripts/`, `02_DLNMs_RJ_cardiovascular/04_auditoria/manifest_sha256.csv`, `02_DLNMs_RJ_cardiovascular/04_auditoria/validacao_benchmark.csv` | Não há contêiner reprodutível nem revisão independente de código. |
 
 ## Dados derivados
 
@@ -15,11 +21,13 @@ As bases analíticas estão em `02_DLNMs_RJ_cardiovascular/01_dados/processados/
 
 ## Metadados
 
-O arquivo `datapackage.json` descreve o pacote de dados, as fontes, os recursos, os formatos e os esquemas. O arquivo `CITATION.cff` permite a citação do repositório. O arquivo `02_DLNMs_RJ_cardiovascular/05_documentacao/DICIONARIO_DADOS.md` detalha as variáveis.
+O arquivo `datapackage.json` descreve o pacote de dados, as fontes, os recursos, os formatos, os esquemas e a proveniência. O arquivo `codemeta.json` descreve o software, os autores, a licença, o financiamento, o ambiente de execução e os requisitos. O arquivo `CITATION.cff` permite a citação do repositório. O arquivo `02_DLNMs_RJ_cardiovascular/05_documentacao/DICIONARIO_DADOS.md` detalha as variáveis.
 
 ## Proveniência e integridade
 
-O manifesto `02_DLNMs_RJ_cardiovascular/04_auditoria/manifest_sha256.csv` registra os arquivos e seus hashes SHA-256. A validação `02_DLNMs_RJ_cardiovascular/04_auditoria/validacao_benchmark.csv` registra 35 verificações, incluindo refit de modelo, contagens, intervalos de confiança e consistência das bases. O script `02_DLNMs_RJ_cardiovascular/02_scripts/11_validar_benchmark.R` reproduz a validação.
+O documento `02_DLNMs_RJ_cardiovascular/05_documentacao/PROVENIENCIA_E_AUDITABILIDADE.md` descreve a cadeia completa, os controles e os limites. O manifesto `02_DLNMs_RJ_cardiovascular/04_auditoria/manifest_sha256.csv` registra 70 arquivos e seus hashes SHA-256; a versão `manifest_sha256_relativo.csv` usa caminhos relativos e foi conferida integralmente. A validação `02_DLNMs_RJ_cardiovascular/04_auditoria/validacao_benchmark.csv` registra 35 verificações, incluindo refit de modelo, contagens, intervalos de confiança e consistência das bases. O script `02_DLNMs_RJ_cardiovascular/02_scripts/11_validar_benchmark.R` reproduz a validação.
+
+O manifesto do manuscrito, com caminhos relativos, está em `Revista Brasileira de Epidemiologia/manifest_artefatos_sha256.csv`, acompanhado do script `verificar_manifest_sha256.py`.
 
 ## Acesso e ética
 
@@ -27,4 +35,8 @@ Os dados são secundários, públicos e anonimizados. Não há dados individuais
 
 ## Citação
 
-Consulte `CITATION.cff` para a citação sugerida. Ao reutilizar dados ou códigos, cite o repositório e as fontes originais.
+Consulte `CITATION.cff` para a citação sugerida. Ao reutilizar dados ou códigos, cite o repositório, a versão e as fontes originais.
+
+## Limites
+
+Este repositório não reivindica conformidade FAIR absoluta. As lacunas conhecidas são: ausência de DOI persistente nesta versão, ausência de contêiner reprodutível, ausência de revisão independente de código e dependência de fontes públicas que podem ser atualizadas. Essas lacunas são registradas para que a avaliação por terceiros seja honesta e auditável.

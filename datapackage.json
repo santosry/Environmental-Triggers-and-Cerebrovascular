@@ -3,6 +3,19 @@
   "title": "Environmental Triggers and Cardiovascular and Cerebrovascular Diseases in Rio de Janeiro",
   "description": "Bases analíticas, scripts, tabelas e resultados da modelagem DLNM de exposições climáticas e doenças cardiovasculares e cerebrovasculares no Rio de Janeiro.",
   "version": "1.0.0",
+  "created": "2026-11-30",
+  "homepage": "https://github.com/santosry/Environmental-Triggers-and-Cerebrovascular",
+  "repository": "https://github.com/santosry/Environmental-Triggers-and-Cerebrovascular",
+  "keywords": [
+    "cardiovascular diseases",
+    "cerebrovascular diseases",
+    "climate",
+    "air pollution",
+    "distributed lag non-linear models",
+    "Rio de Janeiro",
+    "FAIR data",
+    "reproducibility"
+  ],
   "licenses": [
     {
       "name": "MIT",
@@ -13,29 +26,48 @@
     {
       "title": "Ryan de Paulo Santos",
       "email": "ryan.paulo@gsuite.iff.edu.br",
+      "role": "author",
+      "orcid": "https://orcid.org/0009-0005-6770-2001",
+      "organization": "Instituto Federal Fluminense, Campos dos Goytacazes, Rio de Janeiro, Brazil"
+    },
+    {
+      "title": "Camila Henriques Nunes",
+      "role": "author"
+    },
+    {
+      "title": "Diego da Silva Sales",
+      "role": "author"
+    },
+    {
+      "title": "Enrique Medina-Acosta",
       "role": "author"
     }
   ],
   "sources": [
     {
       "title": "SIH-RD/SUS",
-      "path": "https://datasus.saude.gov.br/"
+      "path": "https://datasus.saude.gov.br/",
+      "accessed": "2026-11-28"
     },
     {
       "title": "SIM-DO",
-      "path": "https://datasus.saude.gov.br/"
+      "path": "https://datasus.saude.gov.br/",
+      "accessed": "2026-11-28"
     },
     {
       "title": "INMET",
-      "path": "https://portal.inmet.gov.br/"
+      "path": "https://portal.inmet.gov.br/",
+      "accessed": "2026-11-28"
     },
     {
       "title": "IBGE/SIDRA",
-      "path": "https://sidra.ibge.gov.br/"
+      "path": "https://sidra.ibge.gov.br/",
+      "accessed": "2026-11-28"
     },
     {
       "title": "VIGIAR/MonitorAr",
-      "path": "https://www.inea.rj.gov.br/"
+      "path": "https://www.inea.rj.gov.br/",
+      "accessed": "2026-11-28"
     }
   ],
   "resources": [
@@ -44,37 +76,54 @@
       "path": "02_DLNMs_RJ_cardiovascular/01_dados/processados/dataset_dlnm_cardio_macro.csv",
       "format": "csv",
       "encoding": "utf-8",
-      "mediatype": "text/csv"
+      "mediatype": "text/csv",
+      "bytes": 11872368,
+      "hash": "sha256:75576edc4200a4de110f1e70b8776d442f1df7ffc36c0b43293f0aaa4729d8b1"
     },
     {
       "name": "dataset_dlnm_cerebro_macro",
       "path": "02_DLNMs_RJ_cardiovascular/01_dados/processados/dataset_dlnm_cerebro_macro.csv",
       "format": "csv",
       "encoding": "utf-8",
-      "mediatype": "text/csv"
+      "mediatype": "text/csv",
+      "bytes": 9503870,
+      "hash": "sha256:54271c49a44c79b26fe36a56f0c620021451e4bf976067a8d628cc322b0532ef"
     },
     {
       "name": "pm25_macro_mensal",
       "path": "02_DLNMs_RJ_cardiovascular/01_dados/processados/pm25_macro_mensal.csv",
       "format": "csv",
       "encoding": "utf-8",
-      "mediatype": "text/csv"
+      "mediatype": "text/csv",
+      "bytes": 52994,
+      "hash": "sha256:79b6a94b6868cff84f4ab89e8356bdeef395e1addf8d73e793d79a81e9538bf6"
     },
     {
       "name": "tabela_resumo_dlnm_cardio",
       "path": "02_DLNMs_RJ_cardiovascular/03_resultados/tabelas/tabela_resumo_dlnm_cardio.csv",
       "format": "csv",
       "encoding": "utf-8",
-      "mediatype": "text/csv"
+      "mediatype": "text/csv",
+      "bytes": 145615,
+      "hash": "sha256:c9fc09df919f6a124736e3819f52642601600249bf070664617306790e027f0a"
     },
     {
       "name": "tabela_resumo_dlnm_cerebro",
       "path": "02_DLNMs_RJ_cardiovascular/03_resultados/tabelas/tabela_resumo_dlnm_cerebro.csv",
       "format": "csv",
       "encoding": "utf-8",
-      "mediatype": "text/csv"
+      "mediatype": "text/csv",
+      "bytes": 53531,
+      "hash": "sha256:6c77894fdba36a9b40a2589f0a9492aa23eec7a50b207696a44632635aa470e3"
     }
   ],
   "dataDictionary": "02_DLNMs_RJ_cardiovascular/05_documentacao/DICIONARIO_DADOS.md",
-  "provenance": "02_DLNMs_RJ_cardiovascular/04_auditoria/manifest_sha256.csv"
+  "provenance": "02_DLNMs_RJ_cardiovascular/05_documentacao/PROVENIENCIA_E_AUDITABILIDADE.md",
+  "integrity": "02_DLNMs_RJ_cardiovascular/04_auditoria/manifest_sha256.csv",
+  "validation": "02_DLNMs_RJ_cardiovascular/04_auditoria/validacao_benchmark.csv",
+  "citation": "CITATION.cff",
+  "fair": "FAIR.md",
+  "integrity_relative": "02_DLNMs_RJ_cardiovascular/04_auditoria/manifest_sha256_relativo.csv",
+  "manuscript_manifest": "Revista Brasileira de Epidemiologia/manifest_artefatos_sha256.csv",
+  "softwareMetadata": "codemeta.json"
 }
