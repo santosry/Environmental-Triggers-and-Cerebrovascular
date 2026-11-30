@@ -64,7 +64,8 @@
   },
   "funder": {
     "@type": "Organization",
-    "name": "Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq)"
+    "name": "Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq)",
+    "identifier": "170192/2026-1"
   },
   "citation": "https://github.com/santosry/Environmental-Triggers-and-Cerebrovascular/blob/main/CITATION.cff",
   "softwareRequirements": [

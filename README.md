@@ -383,7 +383,7 @@ Sugere-se citar a versão do repositório e, quando disponível, o artigo:
 
 ## Financiamento
 
-Este trabalho recebeu apoio do Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq). O número do processo será informado na plataforma de submissão.
+Este trabalho recebeu apoio do Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq), processo 170192/2026-1.
 
 ## Licença
 
