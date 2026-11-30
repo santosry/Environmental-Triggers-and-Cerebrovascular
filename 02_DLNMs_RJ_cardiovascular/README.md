@@ -323,6 +323,19 @@ flag de dependência da pandemia ou da codificação do dia da semana.
 
 A cadeia de proveniência, os controles de integridade e os limites de auditabilidade estão em [`05_documentacao/PROVENIENCIA_E_AUDITABILIDADE.md`](05_documentacao/PROVENIENCIA_E_AUDITABILIDADE.md). A validação computacional registra 35/35 verificações aprovadas em `04_auditoria/validacao_benchmark.csv`.
 
+## Análise estratificada por sexo, idade e raça/cor
+
+A estratificação é uma análise de sensibilidade restrita à Metropolitana I:
+
+- `02_scripts/15_extrair_estratificado.R` extrai contagens diárias do SIH e SIM por sexo, faixa etária e raça/cor diretamente dos microdados brutos.
+- `02_scripts/16_dlnm_estratificado.R sexo_idade` ajusta 48 modelos DLNM de sexo e faixa etária.
+- `02_scripts/16_dlnm_estratificado.R raca` ajusta 16 modelos DLNM de raça/cor para óbitos.
+- Resultados: `03_resultados/tabelas/tabela_dlnm_estratificado_metropolitana_sexo_idade.csv` e `..._raca.csv`.
+- Completude: `04_auditoria/auditoria_estratificacao.csv`; validação das contagens: `04_auditoria/validacao_estratificacao.csv`.
+- Manifesto específico: `04_auditoria/manifest_estratificacao_sha256.csv`.
+
+As bases completas `estratificado_sih.csv` (~61 MB) e `estratificado_sim.csv` (~20 MB) são regeneráveis pelos scripts e não são versionadas. A análise usa IC do modelo, sem Newey-West HAC, por viabilidade computacional; os modelos principais usam HAC.
+
 ## Reprodutibilidade
 
 Executar a partir da raiz desta frente:

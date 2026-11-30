@@ -32,15 +32,24 @@
     },
     {
       "title": "Camila Henriques Nunes",
-      "role": "author"
+      "role": "author",
+      "email": "camila.n@gsuite.iff.edu.br",
+      "orcid": "https://orcid.org/0000-0002-1663-9445",
+      "organization": "Instituto Federal Fluminense, Campos dos Goytacazes, Rio de Janeiro, Brazil"
     },
     {
       "title": "Diego da Silva Sales",
-      "role": "author"
+      "role": "author",
+      "email": "dsales@iff.edu.br",
+      "orcid": "https://orcid.org/0000-0002-4462-7150",
+      "organization": "Instituto Federal Fluminense, Campos dos Goytacazes, Rio de Janeiro, Brazil"
     },
     {
       "title": "Enrique Medina-Acosta",
-      "role": "author"
+      "role": "author",
+      "email": "quique@uenf.br",
+      "orcid": "https://orcid.org/0000-0002-2529-0548",
+      "organization": "Universidade Estadual do Norte Fluminense Darcy Ribeiro, Campos dos Goytacazes, Rio de Janeiro, Brazil"
     }
   ],
   "sources": [

@@ -42,17 +42,35 @@
     {
       "@type": "Person",
       "givenName": "Camila Henriques",
-      "familyName": "Nunes"
+      "familyName": "Nunes",
+      "email": "camila.n@gsuite.iff.edu.br",
+      "identifier": "https://orcid.org/0000-0002-1663-9445",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Instituto Federal Fluminense, Campos dos Goytacazes, Rio de Janeiro, Brazil"
+      }
     },
     {
       "@type": "Person",
       "givenName": "Diego da Silva",
-      "familyName": "Sales"
+      "familyName": "Sales",
+      "email": "dsales@iff.edu.br",
+      "identifier": "https://orcid.org/0000-0002-4462-7150",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Instituto Federal Fluminense, Campos dos Goytacazes, Rio de Janeiro, Brazil"
+      }
     },
     {
       "@type": "Person",
       "givenName": "Enrique",
-      "familyName": "Medina-Acosta"
+      "familyName": "Medina-Acosta",
+      "email": "quique@uenf.br",
+      "identifier": "https://orcid.org/0000-0002-2529-0548",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Universidade Estadual do Norte Fluminense Darcy Ribeiro, Campos dos Goytacazes, Rio de Janeiro, Brazil"
+      }
     }
   ],
   "maintainer": {

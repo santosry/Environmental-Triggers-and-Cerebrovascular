@@ -49,6 +49,10 @@ arquivos <- c(
   file.path(DIRS$tabelas, "priorizacao_modelos_cardio.csv"),
   file.path(DIRS$tabelas, "comparacao_sintese.csv"),
   file.path(DIRS$tabelas, "comparacao_interacao_empilhada.csv"),
+  file.path(DIRS$tabelas, "tabela_dlnm_estratificado_metropolitana_sexo_idade.csv"),
+  file.path(DIRS$tabelas, "tabela_dlnm_estratificado_metropolitana_raca.csv"),
+  file.path(DIRS$auditoria, "auditoria_estratificacao.csv"),
+  file.path(DIRS$auditoria, "validacao_estratificacao.csv"),
   file.path(DIRS$relatorios, "RELATORIO_TECNICO_DLNM_CARDIOVASCULAR.md")
 )
 for (f in arquivos) {
@@ -199,6 +203,12 @@ arquivos_hash <- c(
              "\\.csv$", full.names = TRUE)
 )
 arquivos_hash <- unique(arquivos_hash[file.exists(arquivos_hash)])
+# As bases estratificadas completas são regeneráveis e ficam fora do manifesto
+# versionado para evitar arquivos de ~80 MB; seus hashes estão em
+# 04_auditoria/manifest_estratificacao_sha256.csv.
+arquivos_hash <- arquivos_hash[
+  !grepl("estratificado_(sih|sim)\\.csv$", arquivos_hash)
+]
 
 manifest <- tibble::tibble(
   arquivo = arquivos_hash,

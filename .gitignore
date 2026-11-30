@@ -22,3 +22,6 @@ __pycache__/
 
 # Manuscrito local, não versionar
 Revista Brasileira de Epidemiologia/
+
+# Bases estratificadas grandes: regeneráveis pelos scripts 15 e 16
+02_DLNMs_RJ_cardiovascular/01_dados/processados/estratificado_*.csv
