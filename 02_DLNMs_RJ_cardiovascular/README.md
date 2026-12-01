@@ -325,16 +325,18 @@ A cadeia de proveniência, os controles de integridade e os limites de auditabil
 
 ## Análise estratificada por sexo, idade e raça/cor
 
-A estratificação é uma análise de sensibilidade restrita à Metropolitana I:
+A estratificação é uma análise de sensibilidade nas nove macrorregiões:
 
 - `02_scripts/15_extrair_estratificado.R` extrai contagens diárias do SIH e SIM por sexo, faixa etária e raça/cor diretamente dos microdados brutos.
-- `02_scripts/16_dlnm_estratificado.R sexo_idade` ajusta 48 modelos DLNM de sexo e faixa etária.
-- `02_scripts/16_dlnm_estratificado.R raca` ajusta 16 modelos DLNM de raça/cor para óbitos.
-- Resultados: `03_resultados/tabelas/tabela_dlnm_estratificado_metropolitana_sexo_idade.csv` e `..._raca.csv`.
+- `02_scripts/16_dlnm_estratificado.R sexo_idade "Macrorregião"` ajusta 48 modelos DLNM de sexo e faixa etária por macrorregião.
+- `02_scripts/16_dlnm_estratificado.R raca "Macrorregião"` ajusta 16 modelos DLNM de raça/cor para óbitos por macrorregião.
+- Foram planejados 576 modelos; 540 foram estimados e 100 tiveram FDR < 0,05.
+- Resultados completos: `03_resultados/tabelas/tabela_dlnm_estratificado_todas_macrorregioes.csv`.
+- Resumos: `tabela_dlnm_estratificado_resumo_regiao.csv` e `tabela_dlnm_estratificado_resumo_outcome_estrato.csv`.
 - Completude: `04_auditoria/auditoria_estratificacao.csv`; validação das contagens: `04_auditoria/validacao_estratificacao.csv`.
 - Manifesto específico: `04_auditoria/manifest_estratificacao_sha256.csv`.
 
-As bases completas `estratificado_sih.csv` (~61 MB) e `estratificado_sim.csv` (~20 MB) são regeneráveis pelos scripts e não são versionadas. A análise usa IC do modelo, sem Newey-West HAC, por viabilidade computacional; os modelos principais usam HAC.
+A escolaridade não foi analisada porque `INSTRU`/`ESC` apresentam muitos valores ausentes. As bases completas `estratificado_sih.csv` (~61 MB) e `estratificado_sim.csv` (~20 MB) são regeneráveis pelos scripts e não são versionadas. A análise usa IC do modelo, sem Newey-West HAC, por viabilidade computacional; os modelos principais usam HAC.
 
 ## Reprodutibilidade
 

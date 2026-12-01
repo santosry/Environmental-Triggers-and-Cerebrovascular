@@ -49,8 +49,9 @@ arquivos <- c(
   file.path(DIRS$tabelas, "priorizacao_modelos_cardio.csv"),
   file.path(DIRS$tabelas, "comparacao_sintese.csv"),
   file.path(DIRS$tabelas, "comparacao_interacao_empilhada.csv"),
-  file.path(DIRS$tabelas, "tabela_dlnm_estratificado_metropolitana_sexo_idade.csv"),
-  file.path(DIRS$tabelas, "tabela_dlnm_estratificado_metropolitana_raca.csv"),
+  file.path(DIRS$tabelas, "tabela_dlnm_estratificado_todas_macrorregioes.csv"),
+  file.path(DIRS$tabelas, "tabela_dlnm_estratificado_resumo_regiao.csv"),
+  file.path(DIRS$tabelas, "tabela_dlnm_estratificado_resumo_outcome_estrato.csv"),
   file.path(DIRS$auditoria, "auditoria_estratificacao.csv"),
   file.path(DIRS$auditoria, "validacao_estratificacao.csv"),
   file.path(DIRS$relatorios, "RELATORIO_TECNICO_DLNM_CARDIOVASCULAR.md")

@@ -1921,3 +1921,731 @@
 2026-11-30 20:50:08 [INFO] Benchmark: refit do modelo Metropolitana I / internações totais / temperatura... 
 2026-11-30 20:50:20 [INFO] Gerando manifesto SHA-256... 
 2026-11-30 20:50:22 [INFO] Validação e benchmark concluídos. 
+2026-11-30 21:00:38 [INFO] Configuração carregada. 
+2026-11-30 21:00:38 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-30 21:00:38 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-30 21:00:38 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-30 21:00:41 [INFO] ETAPA 16: DLNM ESTRATIFICADO —  Baia da Ilha Grande  ( sexo_idade ) 
+2026-11-30 21:00:48 [INFO] Modelo  1 :  cardiovascular_internacoes  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:00:50 [INFO] Modelo  2 :  cardiovascular_internacoes  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:00:53 [INFO] Modelo  3 :  cardiovascular_internacoes  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:00:55 [INFO] Modelo  4 :  cardiovascular_internacoes  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:00:57 [INFO] Modelo  5 :  cardiovascular_internacoes  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:00:59 [INFO] Modelo  6 :  cardiovascular_internacoes  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:01:01 [INFO] Modelo  7 :  cardiovascular_internacoes  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:01:03 [INFO] Modelo  8 :  cardiovascular_internacoes  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:01:05 [INFO] Modelo  9 :  cardiovascular_internacoes  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:01:07 [INFO] Modelo  10 :  cardiovascular_internacoes  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:01:09 [INFO] Modelo  11 :  cardiovascular_internacoes  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:01:12 [INFO] Modelo  12 :  cardiovascular_internacoes  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:01:21 [INFO] Modelo  13 :  cardiovascular_obitos  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:01:28 [INFO] Modelo  14 :  cardiovascular_obitos  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:01:30 [INFO] Modelo  15 :  cardiovascular_obitos  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:01:33 [INFO] Modelo  16 :  cardiovascular_obitos  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:01:36 [INFO] Modelo  17 :  cardiovascular_obitos  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:01:39 [INFO] Modelo  18 :  cardiovascular_obitos  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:01:42 [INFO] Modelo  19 :  cardiovascular_obitos  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:01:44 [INFO] Modelo  20 :  cardiovascular_obitos  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:01:46 [INFO] Modelo  21 :  cardiovascular_obitos  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:01:49 [INFO] Modelo  22 :  cardiovascular_obitos  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:01:51 [INFO] Modelo  23 :  cardiovascular_obitos  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:01:54 [INFO] Modelo  24 :  cardiovascular_obitos  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:01:58 [INFO] Modelo  25 :  cerebrovascular_internacoes  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:02:02 [INFO] Modelo  26 :  cerebrovascular_internacoes  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:02:05 [INFO] Modelo  27 :  cerebrovascular_internacoes  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:02:07 [INFO] Modelo  28 :  cerebrovascular_internacoes  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:02:09 [INFO] Modelo  29 :  cerebrovascular_internacoes  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:02:11 [INFO] Modelo  30 :  cerebrovascular_internacoes  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:02:13 [INFO] Modelo  31 :  cerebrovascular_internacoes  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:02:15 [INFO] Modelo  32 :  cerebrovascular_internacoes  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:02:18 [INFO] Modelo  33 :  cerebrovascular_internacoes  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:02:20 [INFO] Modelo  34 :  cerebrovascular_internacoes  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:02:22 [INFO] Modelo  35 :  cerebrovascular_internacoes  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:02:24 [INFO] Modelo  36 :  cerebrovascular_internacoes  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:02:27 [ERROR] Quasi-Poisson não convergiu:  y  /  temp_med  —  inner loop 1; cannot correct step size 
+2026-11-30 21:02:27 [INFO] Modelo  37 :  cerebrovascular_obitos  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:02:31 [ERROR] Quasi-Poisson não convergiu:  y  /  ur_med  —  NA/NaN/Inf in 'x' 
+2026-11-30 21:02:31 [INFO] Modelo  38 :  cerebrovascular_obitos  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:02:34 [INFO] Modelo  39 :  cerebrovascular_obitos  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:02:37 [INFO] Modelo  40 :  cerebrovascular_obitos  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:02:39 [INFO] Modelo  41 :  cerebrovascular_obitos  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:02:41 [INFO] Modelo  42 :  cerebrovascular_obitos  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:02:43 [INFO] Modelo  43 :  cerebrovascular_obitos  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:02:45 [INFO] Modelo  44 :  cerebrovascular_obitos  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:02:47 [INFO] Modelo  45 :  cerebrovascular_obitos  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:02:49 [INFO] Modelo  46 :  cerebrovascular_obitos  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:02:51 [INFO] Modelo  47 :  cerebrovascular_obitos  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:02:53 [INFO] Modelo  48 :  cerebrovascular_obitos  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:02:53 [INFO] Modelos ajustados:  48 
+2026-11-30 21:02:53 [INFO] FIM DO DLNM ESTRATIFICADO 
+2026-11-30 21:02:54 [INFO] Configuração carregada. 
+2026-11-30 21:02:54 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-30 21:02:54 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-30 21:02:54 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-30 21:02:57 [INFO] ETAPA 16: DLNM ESTRATIFICADO —  Baia da Ilha Grande  ( raca ) 
+2026-11-30 21:03:01 [INFO] Modelo  1 :  cardiovascular_obitos  |  raca  |  Amarela/indígena  |  temp_med 
+2026-11-30 21:03:01 [INFO] Modelo  2 :  cardiovascular_obitos  |  raca  |  Amarela/indígena  |  ur_med 
+2026-11-30 21:03:03 [INFO] Modelo  3 :  cardiovascular_obitos  |  raca  |  Branca  |  temp_med 
+2026-11-30 21:03:06 [INFO] Modelo  4 :  cardiovascular_obitos  |  raca  |  Branca  |  ur_med 
+2026-11-30 21:03:08 [INFO] Modelo  5 :  cardiovascular_obitos  |  raca  |  Parda  |  temp_med 
+2026-11-30 21:03:10 [INFO] Modelo  6 :  cardiovascular_obitos  |  raca  |  Parda  |  ur_med 
+2026-11-30 21:03:12 [INFO] Modelo  7 :  cardiovascular_obitos  |  raca  |  Preta  |  temp_med 
+2026-11-30 21:03:14 [INFO] Modelo  8 :  cardiovascular_obitos  |  raca  |  Preta  |  ur_med 
+2026-11-30 21:03:14 [INFO] Modelo  9 :  cerebrovascular_obitos  |  raca  |  Amarela/indígena  |  temp_med 
+2026-11-30 21:03:14 [INFO] Modelo  10 :  cerebrovascular_obitos  |  raca  |  Amarela/indígena  |  ur_med 
+2026-11-30 21:03:16 [INFO] Modelo  11 :  cerebrovascular_obitos  |  raca  |  Branca  |  temp_med 
+2026-11-30 21:03:18 [INFO] Modelo  12 :  cerebrovascular_obitos  |  raca  |  Branca  |  ur_med 
+2026-11-30 21:03:20 [INFO] Modelo  13 :  cerebrovascular_obitos  |  raca  |  Parda  |  temp_med 
+2026-11-30 21:03:23 [INFO] Modelo  14 :  cerebrovascular_obitos  |  raca  |  Parda  |  ur_med 
+2026-11-30 21:03:27 [INFO] Modelo  15 :  cerebrovascular_obitos  |  raca  |  Preta  |  temp_med 
+2026-11-30 21:03:32 [INFO] Modelo  16 :  cerebrovascular_obitos  |  raca  |  Preta  |  ur_med 
+2026-11-30 21:03:32 [INFO] Modelos ajustados:  16 
+2026-11-30 21:03:32 [INFO] FIM DO DLNM ESTRATIFICADO 
+2026-11-30 21:03:33 [INFO] Configuração carregada. 
+2026-11-30 21:03:33 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-30 21:03:33 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-30 21:03:33 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-30 21:03:36 [INFO] ETAPA 16: DLNM ESTRATIFICADO —  Baixada Litoranea  ( sexo_idade ) 
+2026-11-30 21:03:42 [INFO] Modelo  1 :  cardiovascular_internacoes  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:03:45 [INFO] Modelo  2 :  cardiovascular_internacoes  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:03:46 [INFO] Modelo  3 :  cardiovascular_internacoes  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:03:48 [INFO] Modelo  4 :  cardiovascular_internacoes  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:03:50 [INFO] Modelo  5 :  cardiovascular_internacoes  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:03:52 [INFO] Modelo  6 :  cardiovascular_internacoes  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:03:53 [INFO] Modelo  7 :  cardiovascular_internacoes  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:03:55 [INFO] Modelo  8 :  cardiovascular_internacoes  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:03:57 [INFO] Modelo  9 :  cardiovascular_internacoes  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:03:59 [INFO] Modelo  10 :  cardiovascular_internacoes  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:04:00 [INFO] Modelo  11 :  cardiovascular_internacoes  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:04:02 [INFO] Modelo  12 :  cardiovascular_internacoes  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:04:04 [INFO] Modelo  13 :  cardiovascular_obitos  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:04:07 [INFO] Modelo  14 :  cardiovascular_obitos  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:04:09 [INFO] Modelo  15 :  cardiovascular_obitos  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:04:11 [INFO] Modelo  16 :  cardiovascular_obitos  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:04:13 [INFO] Modelo  17 :  cardiovascular_obitos  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:04:14 [INFO] Modelo  18 :  cardiovascular_obitos  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:04:16 [INFO] Modelo  19 :  cardiovascular_obitos  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:04:18 [INFO] Modelo  20 :  cardiovascular_obitos  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:04:20 [INFO] Modelo  21 :  cardiovascular_obitos  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:04:21 [INFO] Modelo  22 :  cardiovascular_obitos  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:04:23 [INFO] Modelo  23 :  cardiovascular_obitos  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:04:25 [INFO] Modelo  24 :  cardiovascular_obitos  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:04:27 [INFO] Modelo  25 :  cerebrovascular_internacoes  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:04:29 [INFO] Modelo  26 :  cerebrovascular_internacoes  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:04:31 [INFO] Modelo  27 :  cerebrovascular_internacoes  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:04:33 [INFO] Modelo  28 :  cerebrovascular_internacoes  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:04:34 [INFO] Modelo  29 :  cerebrovascular_internacoes  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:04:36 [INFO] Modelo  30 :  cerebrovascular_internacoes  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:04:38 [INFO] Modelo  31 :  cerebrovascular_internacoes  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:04:40 [INFO] Modelo  32 :  cerebrovascular_internacoes  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:04:42 [INFO] Modelo  33 :  cerebrovascular_internacoes  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:04:43 [INFO] Modelo  34 :  cerebrovascular_internacoes  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:04:45 [INFO] Modelo  35 :  cerebrovascular_internacoes  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:04:47 [INFO] Modelo  36 :  cerebrovascular_internacoes  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:04:52 [INFO] Modelo  37 :  cerebrovascular_obitos  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:04:57 [INFO] Modelo  38 :  cerebrovascular_obitos  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:04:59 [INFO] Modelo  39 :  cerebrovascular_obitos  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:05:01 [INFO] Modelo  40 :  cerebrovascular_obitos  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:05:03 [INFO] Modelo  41 :  cerebrovascular_obitos  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:05:05 [INFO] Modelo  42 :  cerebrovascular_obitos  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:05:07 [INFO] Modelo  43 :  cerebrovascular_obitos  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:05:09 [INFO] Modelo  44 :  cerebrovascular_obitos  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:05:11 [INFO] Modelo  45 :  cerebrovascular_obitos  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:05:13 [INFO] Modelo  46 :  cerebrovascular_obitos  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:05:15 [INFO] Modelo  47 :  cerebrovascular_obitos  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:05:18 [INFO] Modelo  48 :  cerebrovascular_obitos  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:05:18 [INFO] Modelos ajustados:  48 
+2026-11-30 21:05:18 [INFO] FIM DO DLNM ESTRATIFICADO 
+2026-11-30 21:05:18 [INFO] Configuração carregada. 
+2026-11-30 21:05:18 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-30 21:05:18 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-30 21:05:18 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-30 21:05:21 [INFO] ETAPA 16: DLNM ESTRATIFICADO —  Baixada Litoranea  ( raca ) 
+2026-11-30 21:05:26 [INFO] Modelo  1 :  cardiovascular_obitos  |  raca  |  Amarela/indígena  |  temp_med 
+2026-11-30 21:05:26 [INFO] Modelo  2 :  cardiovascular_obitos  |  raca  |  Amarela/indígena  |  ur_med 
+2026-11-30 21:05:29 [INFO] Modelo  3 :  cardiovascular_obitos  |  raca  |  Branca  |  temp_med 
+2026-11-30 21:05:31 [INFO] Modelo  4 :  cardiovascular_obitos  |  raca  |  Branca  |  ur_med 
+2026-11-30 21:05:33 [INFO] Modelo  5 :  cardiovascular_obitos  |  raca  |  Parda  |  temp_med 
+2026-11-30 21:05:35 [INFO] Modelo  6 :  cardiovascular_obitos  |  raca  |  Parda  |  ur_med 
+2026-11-30 21:05:38 [INFO] Modelo  7 :  cardiovascular_obitos  |  raca  |  Preta  |  temp_med 
+2026-11-30 21:05:41 [INFO] Modelo  8 :  cardiovascular_obitos  |  raca  |  Preta  |  ur_med 
+2026-11-30 21:05:41 [INFO] Modelo  9 :  cerebrovascular_obitos  |  raca  |  Amarela/indígena  |  temp_med 
+2026-11-30 21:05:41 [INFO] Modelo  10 :  cerebrovascular_obitos  |  raca  |  Amarela/indígena  |  ur_med 
+2026-11-30 21:05:43 [INFO] Modelo  11 :  cerebrovascular_obitos  |  raca  |  Branca  |  temp_med 
+2026-11-30 21:05:45 [INFO] Modelo  12 :  cerebrovascular_obitos  |  raca  |  Branca  |  ur_med 
+2026-11-30 21:05:47 [INFO] Modelo  13 :  cerebrovascular_obitos  |  raca  |  Parda  |  temp_med 
+2026-11-30 21:05:50 [INFO] Modelo  14 :  cerebrovascular_obitos  |  raca  |  Parda  |  ur_med 
+2026-11-30 21:05:52 [INFO] Modelo  15 :  cerebrovascular_obitos  |  raca  |  Preta  |  temp_med 
+2026-11-30 21:05:54 [INFO] Modelo  16 :  cerebrovascular_obitos  |  raca  |  Preta  |  ur_med 
+2026-11-30 21:05:54 [INFO] Modelos ajustados:  16 
+2026-11-30 21:05:54 [INFO] FIM DO DLNM ESTRATIFICADO 
+2026-11-30 21:05:54 [INFO] Configuração carregada. 
+2026-11-30 21:05:54 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-30 21:05:54 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-30 21:05:54 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-30 21:05:57 [INFO] ETAPA 16: DLNM ESTRATIFICADO —  Centro-Sul  ( sexo_idade ) 
+2026-11-30 21:06:05 [INFO] Modelo  1 :  cardiovascular_internacoes  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:06:07 [INFO] Modelo  2 :  cardiovascular_internacoes  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:06:08 [INFO] Modelo  3 :  cardiovascular_internacoes  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:06:10 [INFO] Modelo  4 :  cardiovascular_internacoes  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:06:11 [INFO] Modelo  5 :  cardiovascular_internacoes  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:06:12 [INFO] Modelo  6 :  cardiovascular_internacoes  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:06:13 [INFO] Modelo  7 :  cardiovascular_internacoes  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:06:14 [INFO] Modelo  8 :  cardiovascular_internacoes  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:06:15 [INFO] Modelo  9 :  cardiovascular_internacoes  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:06:16 [INFO] Modelo  10 :  cardiovascular_internacoes  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:06:16 [INFO] Modelo  11 :  cardiovascular_internacoes  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:06:17 [INFO] Modelo  12 :  cardiovascular_internacoes  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:06:22 [INFO] Modelo  13 :  cardiovascular_obitos  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:06:26 [INFO] Modelo  14 :  cardiovascular_obitos  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:06:27 [INFO] Modelo  15 :  cardiovascular_obitos  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:06:28 [INFO] Modelo  16 :  cardiovascular_obitos  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:06:29 [INFO] Modelo  17 :  cardiovascular_obitos  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:06:30 [INFO] Modelo  18 :  cardiovascular_obitos  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:06:31 [INFO] Modelo  19 :  cardiovascular_obitos  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:06:32 [INFO] Modelo  20 :  cardiovascular_obitos  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:06:33 [INFO] Modelo  21 :  cardiovascular_obitos  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:06:34 [INFO] Modelo  22 :  cardiovascular_obitos  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:06:35 [INFO] Modelo  23 :  cardiovascular_obitos  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:06:36 [INFO] Modelo  24 :  cardiovascular_obitos  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:06:37 [INFO] Modelo  25 :  cerebrovascular_internacoes  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:06:37 [INFO] Modelo  26 :  cerebrovascular_internacoes  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:06:38 [INFO] Modelo  27 :  cerebrovascular_internacoes  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:06:39 [INFO] Modelo  28 :  cerebrovascular_internacoes  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:06:41 [INFO] Modelo  29 :  cerebrovascular_internacoes  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:06:42 [INFO] Modelo  30 :  cerebrovascular_internacoes  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:06:43 [INFO] Modelo  31 :  cerebrovascular_internacoes  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:06:44 [INFO] Modelo  32 :  cerebrovascular_internacoes  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:06:45 [INFO] Modelo  33 :  cerebrovascular_internacoes  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:06:46 [INFO] Modelo  34 :  cerebrovascular_internacoes  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:06:47 [INFO] Modelo  35 :  cerebrovascular_internacoes  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:06:48 [INFO] Modelo  36 :  cerebrovascular_internacoes  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:06:54 [INFO] Modelo  37 :  cerebrovascular_obitos  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:06:59 [INFO] Modelo  38 :  cerebrovascular_obitos  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:07:00 [INFO] Modelo  39 :  cerebrovascular_obitos  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:07:02 [INFO] Modelo  40 :  cerebrovascular_obitos  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:07:03 [INFO] Modelo  41 :  cerebrovascular_obitos  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:07:04 [INFO] Modelo  42 :  cerebrovascular_obitos  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:07:05 [INFO] Modelo  43 :  cerebrovascular_obitos  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:07:07 [INFO] Modelo  44 :  cerebrovascular_obitos  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:07:08 [INFO] Modelo  45 :  cerebrovascular_obitos  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:07:09 [INFO] Modelo  46 :  cerebrovascular_obitos  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:07:10 [INFO] Modelo  47 :  cerebrovascular_obitos  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:07:11 [INFO] Modelo  48 :  cerebrovascular_obitos  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:07:11 [INFO] Modelos ajustados:  48 
+2026-11-30 21:07:11 [INFO] FIM DO DLNM ESTRATIFICADO 
+2026-11-30 21:07:12 [INFO] Configuração carregada. 
+2026-11-30 21:07:12 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-30 21:07:12 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-30 21:07:12 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-30 21:07:14 [INFO] ETAPA 16: DLNM ESTRATIFICADO —  Centro-Sul  ( raca ) 
+2026-11-30 21:07:16 [INFO] Modelo  1 :  cardiovascular_obitos  |  raca  |  Amarela/indígena  |  temp_med 
+2026-11-30 21:07:16 [INFO] Modelo  2 :  cardiovascular_obitos  |  raca  |  Amarela/indígena  |  ur_med 
+2026-11-30 21:07:17 [INFO] Modelo  3 :  cardiovascular_obitos  |  raca  |  Branca  |  temp_med 
+2026-11-30 21:07:18 [INFO] Modelo  4 :  cardiovascular_obitos  |  raca  |  Branca  |  ur_med 
+2026-11-30 21:07:19 [INFO] Modelo  5 :  cardiovascular_obitos  |  raca  |  Parda  |  temp_med 
+2026-11-30 21:07:20 [INFO] Modelo  6 :  cardiovascular_obitos  |  raca  |  Parda  |  ur_med 
+2026-11-30 21:07:21 [INFO] Modelo  7 :  cardiovascular_obitos  |  raca  |  Preta  |  temp_med 
+2026-11-30 21:07:23 [INFO] Modelo  8 :  cardiovascular_obitos  |  raca  |  Preta  |  ur_med 
+2026-11-30 21:07:23 [INFO] Modelo  9 :  cerebrovascular_obitos  |  raca  |  Amarela/indígena  |  temp_med 
+2026-11-30 21:07:23 [INFO] Modelo  10 :  cerebrovascular_obitos  |  raca  |  Amarela/indígena  |  ur_med 
+2026-11-30 21:07:24 [INFO] Modelo  11 :  cerebrovascular_obitos  |  raca  |  Branca  |  temp_med 
+2026-11-30 21:07:25 [INFO] Modelo  12 :  cerebrovascular_obitos  |  raca  |  Branca  |  ur_med 
+2026-11-30 21:07:26 [INFO] Modelo  13 :  cerebrovascular_obitos  |  raca  |  Parda  |  temp_med 
+2026-11-30 21:07:27 [INFO] Modelo  14 :  cerebrovascular_obitos  |  raca  |  Parda  |  ur_med 
+2026-11-30 21:07:28 [INFO] Modelo  15 :  cerebrovascular_obitos  |  raca  |  Preta  |  temp_med 
+2026-11-30 21:07:29 [INFO] Modelo  16 :  cerebrovascular_obitos  |  raca  |  Preta  |  ur_med 
+2026-11-30 21:07:29 [INFO] Modelos ajustados:  16 
+2026-11-30 21:07:29 [INFO] FIM DO DLNM ESTRATIFICADO 
+2026-11-30 21:07:30 [INFO] Configuração carregada. 
+2026-11-30 21:07:30 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-30 21:07:30 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-30 21:07:30 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-30 21:07:32 [INFO] ETAPA 16: DLNM ESTRATIFICADO —  Medio Paraiba  ( sexo_idade ) 
+2026-11-30 21:07:36 [INFO] Modelo  1 :  cardiovascular_internacoes  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:07:37 [INFO] Modelo  2 :  cardiovascular_internacoes  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:07:37 [INFO] Modelo  3 :  cardiovascular_internacoes  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:07:38 [INFO] Modelo  4 :  cardiovascular_internacoes  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:07:39 [INFO] Modelo  5 :  cardiovascular_internacoes  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:07:40 [INFO] Modelo  6 :  cardiovascular_internacoes  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:07:41 [INFO] Modelo  7 :  cardiovascular_internacoes  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:07:41 [INFO] Modelo  8 :  cardiovascular_internacoes  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:07:42 [INFO] Modelo  9 :  cardiovascular_internacoes  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:07:43 [INFO] Modelo  10 :  cardiovascular_internacoes  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:07:44 [INFO] Modelo  11 :  cardiovascular_internacoes  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:07:45 [INFO] Modelo  12 :  cardiovascular_internacoes  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:07:46 [INFO] Modelo  13 :  cardiovascular_obitos  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:07:47 [INFO] Modelo  14 :  cardiovascular_obitos  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:07:47 [INFO] Modelo  15 :  cardiovascular_obitos  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:07:49 [INFO] Modelo  16 :  cardiovascular_obitos  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:07:49 [INFO] Modelo  17 :  cardiovascular_obitos  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:07:50 [INFO] Modelo  18 :  cardiovascular_obitos  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:07:51 [INFO] Modelo  19 :  cardiovascular_obitos  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:07:52 [INFO] Modelo  20 :  cardiovascular_obitos  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:07:53 [INFO] Modelo  21 :  cardiovascular_obitos  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:07:54 [INFO] Modelo  22 :  cardiovascular_obitos  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:07:55 [INFO] Modelo  23 :  cardiovascular_obitos  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:07:55 [INFO] Modelo  24 :  cardiovascular_obitos  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:07:56 [INFO] Modelo  25 :  cerebrovascular_internacoes  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:07:58 [INFO] Modelo  26 :  cerebrovascular_internacoes  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:07:59 [INFO] Modelo  27 :  cerebrovascular_internacoes  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:08:00 [INFO] Modelo  28 :  cerebrovascular_internacoes  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:08:03 [INFO] Modelo  29 :  cerebrovascular_internacoes  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:08:05 [INFO] Modelo  30 :  cerebrovascular_internacoes  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:08:16 [INFO] Modelo  31 :  cerebrovascular_internacoes  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:08:28 [INFO] Modelo  32 :  cerebrovascular_internacoes  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:08:30 [INFO] Modelo  33 :  cerebrovascular_internacoes  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:08:32 [INFO] Modelo  34 :  cerebrovascular_internacoes  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:08:42 [INFO] Modelo  35 :  cerebrovascular_internacoes  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:08:52 [INFO] Modelo  36 :  cerebrovascular_internacoes  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:08:59 [ERROR] Quasi-Poisson não convergiu:  y  /  temp_med  —  inner loop 1; cannot correct step size 
+2026-11-30 21:08:59 [INFO] Modelo  37 :  cerebrovascular_obitos  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:09:06 [ERROR] Quasi-Poisson não convergiu:  y  /  ur_med  —  inner loop 1; cannot correct step size 
+2026-11-30 21:09:06 [INFO] Modelo  38 :  cerebrovascular_obitos  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:09:08 [INFO] Modelo  39 :  cerebrovascular_obitos  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:09:10 [INFO] Modelo  40 :  cerebrovascular_obitos  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:09:11 [INFO] Modelo  41 :  cerebrovascular_obitos  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:09:13 [INFO] Modelo  42 :  cerebrovascular_obitos  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:09:15 [INFO] Modelo  43 :  cerebrovascular_obitos  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:09:17 [INFO] Modelo  44 :  cerebrovascular_obitos  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:09:19 [INFO] Modelo  45 :  cerebrovascular_obitos  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:09:21 [INFO] Modelo  46 :  cerebrovascular_obitos  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:09:23 [INFO] Modelo  47 :  cerebrovascular_obitos  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:09:26 [INFO] Modelo  48 :  cerebrovascular_obitos  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:09:26 [INFO] Modelos ajustados:  48 
+2026-11-30 21:09:26 [INFO] FIM DO DLNM ESTRATIFICADO 
+2026-11-30 21:09:27 [INFO] Configuração carregada. 
+2026-11-30 21:09:27 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-30 21:09:27 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-30 21:09:27 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-30 21:09:30 [INFO] ETAPA 16: DLNM ESTRATIFICADO —  Medio Paraiba  ( raca ) 
+2026-11-30 21:09:39 [ERROR] Quasi-Poisson não convergiu:  y  /  temp_med  —  inner loop 1; cannot correct step size 
+2026-11-30 21:09:39 [INFO] Modelo  1 :  cardiovascular_obitos  |  raca  |  Amarela/indígena  |  temp_med 
+2026-11-30 21:09:43 [ERROR] Quasi-Poisson não convergiu:  y  /  ur_med  —  NA/NaN/Inf in 'x' 
+2026-11-30 21:09:43 [INFO] Modelo  2 :  cardiovascular_obitos  |  raca  |  Amarela/indígena  |  ur_med 
+2026-11-30 21:09:45 [INFO] Modelo  3 :  cardiovascular_obitos  |  raca  |  Branca  |  temp_med 
+2026-11-30 21:09:47 [INFO] Modelo  4 :  cardiovascular_obitos  |  raca  |  Branca  |  ur_med 
+2026-11-30 21:09:48 [INFO] Modelo  5 :  cardiovascular_obitos  |  raca  |  Parda  |  temp_med 
+2026-11-30 21:09:50 [INFO] Modelo  6 :  cardiovascular_obitos  |  raca  |  Parda  |  ur_med 
+2026-11-30 21:09:52 [INFO] Modelo  7 :  cardiovascular_obitos  |  raca  |  Preta  |  temp_med 
+2026-11-30 21:09:54 [INFO] Modelo  8 :  cardiovascular_obitos  |  raca  |  Preta  |  ur_med 
+2026-11-30 21:09:54 [INFO] Modelo  9 :  cerebrovascular_obitos  |  raca  |  Amarela/indígena  |  temp_med 
+2026-11-30 21:09:54 [INFO] Modelo  10 :  cerebrovascular_obitos  |  raca  |  Amarela/indígena  |  ur_med 
+2026-11-30 21:09:56 [INFO] Modelo  11 :  cerebrovascular_obitos  |  raca  |  Branca  |  temp_med 
+2026-11-30 21:09:58 [INFO] Modelo  12 :  cerebrovascular_obitos  |  raca  |  Branca  |  ur_med 
+2026-11-30 21:10:00 [INFO] Modelo  13 :  cerebrovascular_obitos  |  raca  |  Parda  |  temp_med 
+2026-11-30 21:10:02 [INFO] Modelo  14 :  cerebrovascular_obitos  |  raca  |  Parda  |  ur_med 
+2026-11-30 21:10:04 [INFO] Modelo  15 :  cerebrovascular_obitos  |  raca  |  Preta  |  temp_med 
+2026-11-30 21:10:06 [INFO] Modelo  16 :  cerebrovascular_obitos  |  raca  |  Preta  |  ur_med 
+2026-11-30 21:10:06 [INFO] Modelos ajustados:  16 
+2026-11-30 21:10:06 [INFO] FIM DO DLNM ESTRATIFICADO 
+2026-11-30 21:10:07 [INFO] Configuração carregada. 
+2026-11-30 21:10:07 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-30 21:10:07 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-30 21:10:07 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-30 21:10:09 [INFO] ETAPA 16: DLNM ESTRATIFICADO —  Metropolitana I  ( sexo_idade ) 
+2026-11-30 21:10:18 [INFO] Modelo  1 :  cardiovascular_internacoes  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:10:20 [INFO] Modelo  2 :  cardiovascular_internacoes  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:10:27 [INFO] Modelo  3 :  cardiovascular_internacoes  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:10:35 [INFO] Modelo  4 :  cardiovascular_internacoes  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:10:43 [INFO] Modelo  5 :  cardiovascular_internacoes  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:10:50 [INFO] Modelo  6 :  cardiovascular_internacoes  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:10:59 [INFO] Modelo  7 :  cardiovascular_internacoes  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:11:08 [INFO] Modelo  8 :  cardiovascular_internacoes  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:11:16 [INFO] Modelo  9 :  cardiovascular_internacoes  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:11:23 [INFO] Modelo  10 :  cardiovascular_internacoes  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:11:32 [INFO] Modelo  11 :  cardiovascular_internacoes  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:11:40 [INFO] Modelo  12 :  cardiovascular_internacoes  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:11:42 [INFO] Modelo  13 :  cardiovascular_obitos  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:11:43 [INFO] Modelo  14 :  cardiovascular_obitos  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:11:45 [INFO] Modelo  15 :  cardiovascular_obitos  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:11:47 [INFO] Modelo  16 :  cardiovascular_obitos  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:11:48 [INFO] Modelo  17 :  cardiovascular_obitos  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:11:50 [INFO] Modelo  18 :  cardiovascular_obitos  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:11:52 [INFO] Modelo  19 :  cardiovascular_obitos  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:11:53 [INFO] Modelo  20 :  cardiovascular_obitos  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:11:55 [INFO] Modelo  21 :  cardiovascular_obitos  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:11:57 [INFO] Modelo  22 :  cardiovascular_obitos  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:11:58 [INFO] Modelo  23 :  cardiovascular_obitos  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:12:00 [INFO] Modelo  24 :  cardiovascular_obitos  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:12:02 [INFO] Modelo  25 :  cerebrovascular_internacoes  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:12:04 [INFO] Modelo  26 :  cerebrovascular_internacoes  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:12:17 [INFO] Modelo  27 :  cerebrovascular_internacoes  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:12:30 [INFO] Modelo  28 :  cerebrovascular_internacoes  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:12:44 [INFO] Modelo  29 :  cerebrovascular_internacoes  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:12:57 [INFO] Modelo  30 :  cerebrovascular_internacoes  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:13:16 [INFO] Modelo  31 :  cerebrovascular_internacoes  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:13:34 [INFO] Modelo  32 :  cerebrovascular_internacoes  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:13:51 [INFO] Modelo  33 :  cerebrovascular_internacoes  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:14:09 [INFO] Modelo  34 :  cerebrovascular_internacoes  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:14:26 [INFO] Modelo  35 :  cerebrovascular_internacoes  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:14:44 [INFO] Modelo  36 :  cerebrovascular_internacoes  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:14:46 [INFO] Modelo  37 :  cerebrovascular_obitos  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:14:49 [INFO] Modelo  38 :  cerebrovascular_obitos  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:14:51 [INFO] Modelo  39 :  cerebrovascular_obitos  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:14:53 [INFO] Modelo  40 :  cerebrovascular_obitos  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:14:55 [INFO] Modelo  41 :  cerebrovascular_obitos  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:14:56 [INFO] Modelo  42 :  cerebrovascular_obitos  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:14:58 [INFO] Modelo  43 :  cerebrovascular_obitos  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:15:00 [INFO] Modelo  44 :  cerebrovascular_obitos  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:15:02 [INFO] Modelo  45 :  cerebrovascular_obitos  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:15:03 [INFO] Modelo  46 :  cerebrovascular_obitos  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:15:05 [INFO] Modelo  47 :  cerebrovascular_obitos  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:15:07 [INFO] Modelo  48 :  cerebrovascular_obitos  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:15:07 [INFO] Modelos ajustados:  48 
+2026-11-30 21:15:07 [INFO] FIM DO DLNM ESTRATIFICADO 
+2026-11-30 21:15:08 [INFO] Configuração carregada. 
+2026-11-30 21:15:08 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-30 21:15:08 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-30 21:15:08 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-30 21:15:11 [INFO] ETAPA 16: DLNM ESTRATIFICADO —  Metropolitana I  ( raca ) 
+2026-11-30 21:15:20 [INFO] Modelo  1 :  cardiovascular_obitos  |  raca  |  Amarela/indígena  |  temp_med 
+2026-11-30 21:15:22 [INFO] Modelo  2 :  cardiovascular_obitos  |  raca  |  Amarela/indígena  |  ur_med 
+2026-11-30 21:15:24 [INFO] Modelo  3 :  cardiovascular_obitos  |  raca  |  Branca  |  temp_med 
+2026-11-30 21:15:26 [INFO] Modelo  4 :  cardiovascular_obitos  |  raca  |  Branca  |  ur_med 
+2026-11-30 21:15:28 [INFO] Modelo  5 :  cardiovascular_obitos  |  raca  |  Parda  |  temp_med 
+2026-11-30 21:15:29 [INFO] Modelo  6 :  cardiovascular_obitos  |  raca  |  Parda  |  ur_med 
+2026-11-30 21:15:31 [INFO] Modelo  7 :  cardiovascular_obitos  |  raca  |  Preta  |  temp_med 
+2026-11-30 21:15:33 [INFO] Modelo  8 :  cardiovascular_obitos  |  raca  |  Preta  |  ur_med 
+2026-11-30 21:15:38 [INFO] Modelo  9 :  cerebrovascular_obitos  |  raca  |  Amarela/indígena  |  temp_med 
+2026-11-30 21:15:44 [INFO] Modelo  10 :  cerebrovascular_obitos  |  raca  |  Amarela/indígena  |  ur_med 
+2026-11-30 21:15:47 [INFO] Modelo  11 :  cerebrovascular_obitos  |  raca  |  Branca  |  temp_med 
+2026-11-30 21:15:50 [INFO] Modelo  12 :  cerebrovascular_obitos  |  raca  |  Branca  |  ur_med 
+2026-11-30 21:15:53 [INFO] Modelo  13 :  cerebrovascular_obitos  |  raca  |  Parda  |  temp_med 
+2026-11-30 21:15:55 [INFO] Modelo  14 :  cerebrovascular_obitos  |  raca  |  Parda  |  ur_med 
+2026-11-30 21:15:58 [INFO] Modelo  15 :  cerebrovascular_obitos  |  raca  |  Preta  |  temp_med 
+2026-11-30 21:16:00 [INFO] Modelo  16 :  cerebrovascular_obitos  |  raca  |  Preta  |  ur_med 
+2026-11-30 21:16:00 [INFO] Modelos ajustados:  16 
+2026-11-30 21:16:00 [INFO] FIM DO DLNM ESTRATIFICADO 
+2026-11-30 21:16:02 [INFO] Configuração carregada. 
+2026-11-30 21:16:02 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-30 21:16:02 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-30 21:16:02 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-30 21:16:05 [INFO] ETAPA 16: DLNM ESTRATIFICADO —  Metropolitana II  ( sexo_idade ) 
+2026-11-30 21:16:15 [INFO] Modelo  1 :  cardiovascular_internacoes  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:16:18 [INFO] Modelo  2 :  cardiovascular_internacoes  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:16:20 [INFO] Modelo  3 :  cardiovascular_internacoes  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:16:22 [INFO] Modelo  4 :  cardiovascular_internacoes  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:16:24 [INFO] Modelo  5 :  cardiovascular_internacoes  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:16:25 [INFO] Modelo  6 :  cardiovascular_internacoes  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:16:27 [INFO] Modelo  7 :  cardiovascular_internacoes  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:16:29 [INFO] Modelo  8 :  cardiovascular_internacoes  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:16:30 [INFO] Modelo  9 :  cardiovascular_internacoes  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:16:32 [INFO] Modelo  10 :  cardiovascular_internacoes  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:16:34 [INFO] Modelo  11 :  cardiovascular_internacoes  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:16:35 [INFO] Modelo  12 :  cardiovascular_internacoes  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:16:37 [INFO] Modelo  13 :  cardiovascular_obitos  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:16:39 [INFO] Modelo  14 :  cardiovascular_obitos  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:16:41 [INFO] Modelo  15 :  cardiovascular_obitos  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:16:43 [INFO] Modelo  16 :  cardiovascular_obitos  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:16:44 [INFO] Modelo  17 :  cardiovascular_obitos  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:16:46 [INFO] Modelo  18 :  cardiovascular_obitos  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:16:48 [INFO] Modelo  19 :  cardiovascular_obitos  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:16:50 [INFO] Modelo  20 :  cardiovascular_obitos  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:16:52 [INFO] Modelo  21 :  cardiovascular_obitos  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:16:53 [INFO] Modelo  22 :  cardiovascular_obitos  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:16:55 [INFO] Modelo  23 :  cardiovascular_obitos  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:16:57 [INFO] Modelo  24 :  cardiovascular_obitos  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:16:59 [INFO] Modelo  25 :  cerebrovascular_internacoes  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:17:01 [INFO] Modelo  26 :  cerebrovascular_internacoes  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:17:03 [INFO] Modelo  27 :  cerebrovascular_internacoes  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:17:05 [INFO] Modelo  28 :  cerebrovascular_internacoes  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:17:07 [INFO] Modelo  29 :  cerebrovascular_internacoes  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:17:09 [INFO] Modelo  30 :  cerebrovascular_internacoes  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:17:11 [INFO] Modelo  31 :  cerebrovascular_internacoes  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:17:13 [INFO] Modelo  32 :  cerebrovascular_internacoes  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:17:14 [INFO] Modelo  33 :  cerebrovascular_internacoes  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:17:16 [INFO] Modelo  34 :  cerebrovascular_internacoes  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:17:18 [INFO] Modelo  35 :  cerebrovascular_internacoes  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:17:20 [INFO] Modelo  36 :  cerebrovascular_internacoes  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:17:26 [INFO] Modelo  37 :  cerebrovascular_obitos  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:17:32 [INFO] Modelo  38 :  cerebrovascular_obitos  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:17:34 [INFO] Modelo  39 :  cerebrovascular_obitos  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:17:37 [INFO] Modelo  40 :  cerebrovascular_obitos  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:17:39 [INFO] Modelo  41 :  cerebrovascular_obitos  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:17:41 [INFO] Modelo  42 :  cerebrovascular_obitos  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:17:44 [INFO] Modelo  43 :  cerebrovascular_obitos  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:17:46 [INFO] Modelo  44 :  cerebrovascular_obitos  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:17:48 [INFO] Modelo  45 :  cerebrovascular_obitos  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:17:50 [INFO] Modelo  46 :  cerebrovascular_obitos  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:17:52 [INFO] Modelo  47 :  cerebrovascular_obitos  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:17:54 [INFO] Modelo  48 :  cerebrovascular_obitos  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:17:54 [INFO] Modelos ajustados:  48 
+2026-11-30 21:17:54 [INFO] FIM DO DLNM ESTRATIFICADO 
+2026-11-30 21:17:55 [INFO] Configuração carregada. 
+2026-11-30 21:17:55 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-30 21:17:55 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-30 21:17:55 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-30 21:17:58 [INFO] ETAPA 16: DLNM ESTRATIFICADO —  Metropolitana II  ( raca ) 
+2026-11-30 21:18:17 [INFO] Modelo  1 :  cardiovascular_obitos  |  raca  |  Amarela/indígena  |  temp_med 
+2026-11-30 21:18:29 [INFO] Modelo  2 :  cardiovascular_obitos  |  raca  |  Amarela/indígena  |  ur_med 
+2026-11-30 21:18:31 [INFO] Modelo  3 :  cardiovascular_obitos  |  raca  |  Branca  |  temp_med 
+2026-11-30 21:18:33 [INFO] Modelo  4 :  cardiovascular_obitos  |  raca  |  Branca  |  ur_med 
+2026-11-30 21:18:34 [INFO] Modelo  5 :  cardiovascular_obitos  |  raca  |  Parda  |  temp_med 
+2026-11-30 21:18:36 [INFO] Modelo  6 :  cardiovascular_obitos  |  raca  |  Parda  |  ur_med 
+2026-11-30 21:18:38 [INFO] Modelo  7 :  cardiovascular_obitos  |  raca  |  Preta  |  temp_med 
+2026-11-30 21:18:41 [INFO] Modelo  8 :  cardiovascular_obitos  |  raca  |  Preta  |  ur_med 
+2026-11-30 21:18:41 [INFO] Modelo  9 :  cerebrovascular_obitos  |  raca  |  Amarela/indígena  |  temp_med 
+2026-11-30 21:18:41 [INFO] Modelo  10 :  cerebrovascular_obitos  |  raca  |  Amarela/indígena  |  ur_med 
+2026-11-30 21:18:43 [INFO] Modelo  11 :  cerebrovascular_obitos  |  raca  |  Branca  |  temp_med 
+2026-11-30 21:18:44 [INFO] Modelo  12 :  cerebrovascular_obitos  |  raca  |  Branca  |  ur_med 
+2026-11-30 21:18:46 [INFO] Modelo  13 :  cerebrovascular_obitos  |  raca  |  Parda  |  temp_med 
+2026-11-30 21:18:48 [INFO] Modelo  14 :  cerebrovascular_obitos  |  raca  |  Parda  |  ur_med 
+2026-11-30 21:18:49 [INFO] Modelo  15 :  cerebrovascular_obitos  |  raca  |  Preta  |  temp_med 
+2026-11-30 21:18:51 [INFO] Modelo  16 :  cerebrovascular_obitos  |  raca  |  Preta  |  ur_med 
+2026-11-30 21:18:51 [INFO] Modelos ajustados:  16 
+2026-11-30 21:18:51 [INFO] FIM DO DLNM ESTRATIFICADO 
+2026-11-30 21:18:52 [INFO] Configuração carregada. 
+2026-11-30 21:18:52 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-30 21:18:52 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-30 21:18:52 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-30 21:18:55 [INFO] ETAPA 16: DLNM ESTRATIFICADO —  Noroeste  ( sexo_idade ) 
+2026-11-30 21:19:02 [INFO] Modelo  1 :  cardiovascular_internacoes  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:19:05 [INFO] Modelo  2 :  cardiovascular_internacoes  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:19:06 [INFO] Modelo  3 :  cardiovascular_internacoes  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:19:08 [INFO] Modelo  4 :  cardiovascular_internacoes  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:19:17 [INFO] Modelo  5 :  cardiovascular_internacoes  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:19:25 [INFO] Modelo  6 :  cardiovascular_internacoes  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:19:34 [INFO] Modelo  7 :  cardiovascular_internacoes  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:19:44 [INFO] Modelo  8 :  cardiovascular_internacoes  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:19:51 [INFO] Modelo  9 :  cardiovascular_internacoes  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:19:57 [INFO] Modelo  10 :  cardiovascular_internacoes  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:20:05 [INFO] Modelo  11 :  cardiovascular_internacoes  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:20:15 [INFO] Modelo  12 :  cardiovascular_internacoes  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:20:20 [INFO] Modelo  13 :  cardiovascular_obitos  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:20:26 [INFO] Modelo  14 :  cardiovascular_obitos  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:20:30 [INFO] Modelo  15 :  cardiovascular_obitos  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:20:32 [INFO] Modelo  16 :  cardiovascular_obitos  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:20:34 [INFO] Modelo  17 :  cardiovascular_obitos  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:20:36 [INFO] Modelo  18 :  cardiovascular_obitos  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:20:39 [INFO] Modelo  19 :  cardiovascular_obitos  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:20:42 [INFO] Modelo  20 :  cardiovascular_obitos  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:20:45 [INFO] Modelo  21 :  cardiovascular_obitos  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:20:47 [INFO] Modelo  22 :  cardiovascular_obitos  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:20:49 [INFO] Modelo  23 :  cardiovascular_obitos  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:20:51 [INFO] Modelo  24 :  cardiovascular_obitos  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:20:56 [INFO] Modelo  25 :  cerebrovascular_internacoes  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:20:59 [INFO] Modelo  26 :  cerebrovascular_internacoes  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:21:00 [INFO] Modelo  27 :  cerebrovascular_internacoes  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:21:02 [INFO] Modelo  28 :  cerebrovascular_internacoes  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:21:05 [INFO] Modelo  29 :  cerebrovascular_internacoes  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:21:06 [INFO] Modelo  30 :  cerebrovascular_internacoes  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:21:08 [INFO] Modelo  31 :  cerebrovascular_internacoes  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:21:10 [INFO] Modelo  32 :  cerebrovascular_internacoes  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:21:12 [INFO] Modelo  33 :  cerebrovascular_internacoes  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:21:15 [INFO] Modelo  34 :  cerebrovascular_internacoes  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:21:17 [INFO] Modelo  35 :  cerebrovascular_internacoes  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:21:19 [INFO] Modelo  36 :  cerebrovascular_internacoes  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:21:25 [ERROR] Quasi-Poisson não convergiu:  y  /  temp_med  —  inner loop 1; cannot correct step size 
+2026-11-30 21:21:25 [INFO] Modelo  37 :  cerebrovascular_obitos  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:21:33 [ERROR] Quasi-Poisson não convergiu:  y  /  ur_med  —  inner loop 1; cannot correct step size 
+2026-11-30 21:21:33 [INFO] Modelo  38 :  cerebrovascular_obitos  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:21:36 [INFO] Modelo  39 :  cerebrovascular_obitos  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:21:40 [INFO] Modelo  40 :  cerebrovascular_obitos  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:21:42 [INFO] Modelo  41 :  cerebrovascular_obitos  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:21:45 [INFO] Modelo  42 :  cerebrovascular_obitos  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:21:48 [INFO] Modelo  43 :  cerebrovascular_obitos  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:21:51 [INFO] Modelo  44 :  cerebrovascular_obitos  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:21:54 [INFO] Modelo  45 :  cerebrovascular_obitos  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:21:57 [INFO] Modelo  46 :  cerebrovascular_obitos  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:21:59 [INFO] Modelo  47 :  cerebrovascular_obitos  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:22:02 [INFO] Modelo  48 :  cerebrovascular_obitos  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:22:02 [INFO] Modelos ajustados:  48 
+2026-11-30 21:22:02 [INFO] FIM DO DLNM ESTRATIFICADO 
+2026-11-30 21:22:03 [INFO] Configuração carregada. 
+2026-11-30 21:22:03 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-30 21:22:03 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-30 21:22:03 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-30 21:22:07 [INFO] ETAPA 16: DLNM ESTRATIFICADO —  Noroeste  ( raca ) 
+2026-11-30 21:22:12 [INFO] Modelo  1 :  cardiovascular_obitos  |  raca  |  Amarela/indígena  |  temp_med 
+2026-11-30 21:22:12 [INFO] Modelo  2 :  cardiovascular_obitos  |  raca  |  Amarela/indígena  |  ur_med 
+2026-11-30 21:22:15 [INFO] Modelo  3 :  cardiovascular_obitos  |  raca  |  Branca  |  temp_med 
+2026-11-30 21:22:18 [INFO] Modelo  4 :  cardiovascular_obitos  |  raca  |  Branca  |  ur_med 
+2026-11-30 21:22:21 [INFO] Modelo  5 :  cardiovascular_obitos  |  raca  |  Parda  |  temp_med 
+2026-11-30 21:22:24 [INFO] Modelo  6 :  cardiovascular_obitos  |  raca  |  Parda  |  ur_med 
+2026-11-30 21:22:34 [INFO] Modelo  7 :  cardiovascular_obitos  |  raca  |  Preta  |  temp_med 
+2026-11-30 21:22:43 [INFO] Modelo  8 :  cardiovascular_obitos  |  raca  |  Preta  |  ur_med 
+2026-11-30 21:22:43 [INFO] Modelo  9 :  cerebrovascular_obitos  |  raca  |  Amarela/indígena  |  temp_med 
+2026-11-30 21:22:43 [INFO] Modelo  10 :  cerebrovascular_obitos  |  raca  |  Amarela/indígena  |  ur_med 
+2026-11-30 21:22:45 [INFO] Modelo  11 :  cerebrovascular_obitos  |  raca  |  Branca  |  temp_med 
+2026-11-30 21:22:48 [INFO] Modelo  12 :  cerebrovascular_obitos  |  raca  |  Branca  |  ur_med 
+2026-11-30 21:22:50 [INFO] Modelo  13 :  cerebrovascular_obitos  |  raca  |  Parda  |  temp_med 
+2026-11-30 21:22:53 [INFO] Modelo  14 :  cerebrovascular_obitos  |  raca  |  Parda  |  ur_med 
+2026-11-30 21:22:56 [INFO] Modelo  15 :  cerebrovascular_obitos  |  raca  |  Preta  |  temp_med 
+2026-11-30 21:23:00 [INFO] Modelo  16 :  cerebrovascular_obitos  |  raca  |  Preta  |  ur_med 
+2026-11-30 21:23:00 [INFO] Modelos ajustados:  16 
+2026-11-30 21:23:00 [INFO] FIM DO DLNM ESTRATIFICADO 
+2026-11-30 21:23:01 [INFO] Configuração carregada. 
+2026-11-30 21:23:01 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-30 21:23:01 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-30 21:23:01 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-30 21:23:05 [INFO] ETAPA 16: DLNM ESTRATIFICADO —  Norte  ( sexo_idade ) 
+2026-11-30 21:23:13 [INFO] Modelo  1 :  cardiovascular_internacoes  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:23:15 [INFO] Modelo  2 :  cardiovascular_internacoes  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:23:17 [INFO] Modelo  3 :  cardiovascular_internacoes  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:23:19 [INFO] Modelo  4 :  cardiovascular_internacoes  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:23:20 [INFO] Modelo  5 :  cardiovascular_internacoes  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:23:22 [INFO] Modelo  6 :  cardiovascular_internacoes  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:23:24 [INFO] Modelo  7 :  cardiovascular_internacoes  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:23:26 [INFO] Modelo  8 :  cardiovascular_internacoes  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:23:28 [INFO] Modelo  9 :  cardiovascular_internacoes  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:23:29 [INFO] Modelo  10 :  cardiovascular_internacoes  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:23:31 [INFO] Modelo  11 :  cardiovascular_internacoes  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:23:32 [INFO] Modelo  12 :  cardiovascular_internacoes  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:23:36 [INFO] Modelo  13 :  cardiovascular_obitos  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:23:41 [INFO] Modelo  14 :  cardiovascular_obitos  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:23:42 [INFO] Modelo  15 :  cardiovascular_obitos  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:23:44 [INFO] Modelo  16 :  cardiovascular_obitos  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:23:46 [INFO] Modelo  17 :  cardiovascular_obitos  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:23:48 [INFO] Modelo  18 :  cardiovascular_obitos  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:23:49 [INFO] Modelo  19 :  cardiovascular_obitos  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:23:51 [INFO] Modelo  20 :  cardiovascular_obitos  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:23:53 [INFO] Modelo  21 :  cardiovascular_obitos  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:23:54 [INFO] Modelo  22 :  cardiovascular_obitos  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:23:56 [INFO] Modelo  23 :  cardiovascular_obitos  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:23:58 [INFO] Modelo  24 :  cardiovascular_obitos  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:24:00 [INFO] Modelo  25 :  cerebrovascular_internacoes  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:24:02 [INFO] Modelo  26 :  cerebrovascular_internacoes  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:24:04 [INFO] Modelo  27 :  cerebrovascular_internacoes  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:24:07 [INFO] Modelo  28 :  cerebrovascular_internacoes  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:24:09 [INFO] Modelo  29 :  cerebrovascular_internacoes  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:24:12 [INFO] Modelo  30 :  cerebrovascular_internacoes  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:24:14 [INFO] Modelo  31 :  cerebrovascular_internacoes  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:24:17 [INFO] Modelo  32 :  cerebrovascular_internacoes  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:24:21 [INFO] Modelo  33 :  cerebrovascular_internacoes  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:24:24 [INFO] Modelo  34 :  cerebrovascular_internacoes  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:24:27 [INFO] Modelo  35 :  cerebrovascular_internacoes  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:24:32 [INFO] Modelo  36 :  cerebrovascular_internacoes  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:24:46 [INFO] Modelo  37 :  cerebrovascular_obitos  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:25:01 [INFO] Modelo  38 :  cerebrovascular_obitos  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:25:04 [INFO] Modelo  39 :  cerebrovascular_obitos  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:25:08 [INFO] Modelo  40 :  cerebrovascular_obitos  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:25:11 [INFO] Modelo  41 :  cerebrovascular_obitos  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:25:13 [INFO] Modelo  42 :  cerebrovascular_obitos  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:25:16 [INFO] Modelo  43 :  cerebrovascular_obitos  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:25:18 [INFO] Modelo  44 :  cerebrovascular_obitos  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:25:21 [INFO] Modelo  45 :  cerebrovascular_obitos  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:25:24 [INFO] Modelo  46 :  cerebrovascular_obitos  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:25:27 [INFO] Modelo  47 :  cerebrovascular_obitos  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:25:29 [INFO] Modelo  48 :  cerebrovascular_obitos  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:25:29 [INFO] Modelos ajustados:  48 
+2026-11-30 21:25:29 [INFO] FIM DO DLNM ESTRATIFICADO 
+2026-11-30 21:25:30 [INFO] Configuração carregada. 
+2026-11-30 21:25:30 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-30 21:25:30 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-30 21:25:30 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-30 21:25:34 [INFO] ETAPA 16: DLNM ESTRATIFICADO —  Norte  ( raca ) 
+2026-11-30 21:25:40 [INFO] Modelo  1 :  cardiovascular_obitos  |  raca  |  Amarela/indígena  |  temp_med 
+2026-11-30 21:25:40 [INFO] Modelo  2 :  cardiovascular_obitos  |  raca  |  Amarela/indígena  |  ur_med 
+2026-11-30 21:25:42 [INFO] Modelo  3 :  cardiovascular_obitos  |  raca  |  Branca  |  temp_med 
+2026-11-30 21:25:44 [INFO] Modelo  4 :  cardiovascular_obitos  |  raca  |  Branca  |  ur_med 
+2026-11-30 21:25:47 [INFO] Modelo  5 :  cardiovascular_obitos  |  raca  |  Parda  |  temp_med 
+2026-11-30 21:25:49 [INFO] Modelo  6 :  cardiovascular_obitos  |  raca  |  Parda  |  ur_med 
+2026-11-30 21:25:51 [INFO] Modelo  7 :  cardiovascular_obitos  |  raca  |  Preta  |  temp_med 
+2026-11-30 21:25:53 [INFO] Modelo  8 :  cardiovascular_obitos  |  raca  |  Preta  |  ur_med 
+2026-11-30 21:25:53 [INFO] Modelo  9 :  cerebrovascular_obitos  |  raca  |  Amarela/indígena  |  temp_med 
+2026-11-30 21:25:53 [INFO] Modelo  10 :  cerebrovascular_obitos  |  raca  |  Amarela/indígena  |  ur_med 
+2026-11-30 21:25:57 [INFO] Modelo  11 :  cerebrovascular_obitos  |  raca  |  Branca  |  temp_med 
+2026-11-30 21:26:00 [INFO] Modelo  12 :  cerebrovascular_obitos  |  raca  |  Branca  |  ur_med 
+2026-11-30 21:26:02 [INFO] Modelo  13 :  cerebrovascular_obitos  |  raca  |  Parda  |  temp_med 
+2026-11-30 21:26:05 [INFO] Modelo  14 :  cerebrovascular_obitos  |  raca  |  Parda  |  ur_med 
+2026-11-30 21:26:08 [INFO] Modelo  15 :  cerebrovascular_obitos  |  raca  |  Preta  |  temp_med 
+2026-11-30 21:26:11 [INFO] Modelo  16 :  cerebrovascular_obitos  |  raca  |  Preta  |  ur_med 
+2026-11-30 21:26:11 [INFO] Modelos ajustados:  16 
+2026-11-30 21:26:11 [INFO] FIM DO DLNM ESTRATIFICADO 
+2026-11-30 21:26:12 [INFO] Configuração carregada. 
+2026-11-30 21:26:12 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-30 21:26:12 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-30 21:26:12 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-30 21:26:14 [INFO] ETAPA 16: DLNM ESTRATIFICADO —  Serrana  ( sexo_idade ) 
+2026-11-30 21:26:22 [INFO] Modelo  1 :  cardiovascular_internacoes  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:26:24 [INFO] Modelo  2 :  cardiovascular_internacoes  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:26:33 [INFO] Modelo  3 :  cardiovascular_internacoes  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:26:41 [INFO] Modelo  4 :  cardiovascular_internacoes  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:26:48 [INFO] Modelo  5 :  cardiovascular_internacoes  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:26:55 [INFO] Modelo  6 :  cardiovascular_internacoes  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:27:05 [INFO] Modelo  7 :  cardiovascular_internacoes  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:27:14 [INFO] Modelo  8 :  cardiovascular_internacoes  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:27:21 [INFO] Modelo  9 :  cardiovascular_internacoes  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:27:28 [INFO] Modelo  10 :  cardiovascular_internacoes  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:27:36 [INFO] Modelo  11 :  cardiovascular_internacoes  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:27:44 [INFO] Modelo  12 :  cardiovascular_internacoes  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:27:48 [INFO] Modelo  13 :  cardiovascular_obitos  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:27:51 [INFO] Modelo  14 :  cardiovascular_obitos  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:27:53 [INFO] Modelo  15 :  cardiovascular_obitos  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:27:56 [INFO] Modelo  16 :  cardiovascular_obitos  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:27:58 [INFO] Modelo  17 :  cardiovascular_obitos  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:28:00 [INFO] Modelo  18 :  cardiovascular_obitos  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:28:02 [INFO] Modelo  19 :  cardiovascular_obitos  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:28:04 [INFO] Modelo  20 :  cardiovascular_obitos  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:28:06 [INFO] Modelo  21 :  cardiovascular_obitos  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:28:08 [INFO] Modelo  22 :  cardiovascular_obitos  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:28:10 [INFO] Modelo  23 :  cardiovascular_obitos  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:28:11 [INFO] Modelo  24 :  cardiovascular_obitos  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:28:14 [INFO] Modelo  25 :  cerebrovascular_internacoes  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:28:16 [INFO] Modelo  26 :  cerebrovascular_internacoes  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:28:28 [INFO] Modelo  27 :  cerebrovascular_internacoes  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:28:39 [INFO] Modelo  28 :  cerebrovascular_internacoes  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:28:53 [INFO] Modelo  29 :  cerebrovascular_internacoes  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:29:07 [INFO] Modelo  30 :  cerebrovascular_internacoes  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:29:21 [INFO] Modelo  31 :  cerebrovascular_internacoes  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:29:42 [INFO] Modelo  32 :  cerebrovascular_internacoes  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:29:56 [INFO] Modelo  33 :  cerebrovascular_internacoes  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:30:10 [INFO] Modelo  34 :  cerebrovascular_internacoes  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:30:23 [INFO] Modelo  35 :  cerebrovascular_internacoes  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:30:37 [INFO] Modelo  36 :  cerebrovascular_internacoes  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:30:49 [INFO] Modelo  37 :  cerebrovascular_obitos  |  faixa_etaria  |  0-39  |  temp_med 
+2026-11-30 21:31:04 [INFO] Modelo  38 :  cerebrovascular_obitos  |  faixa_etaria  |  0-39  |  ur_med 
+2026-11-30 21:31:07 [INFO] Modelo  39 :  cerebrovascular_obitos  |  faixa_etaria  |  40-59  |  temp_med 
+2026-11-30 21:31:11 [INFO] Modelo  40 :  cerebrovascular_obitos  |  faixa_etaria  |  40-59  |  ur_med 
+2026-11-30 21:31:15 [INFO] Modelo  41 :  cerebrovascular_obitos  |  faixa_etaria  |  60-79  |  temp_med 
+2026-11-30 21:31:19 [INFO] Modelo  42 :  cerebrovascular_obitos  |  faixa_etaria  |  60-79  |  ur_med 
+2026-11-30 21:31:23 [INFO] Modelo  43 :  cerebrovascular_obitos  |  faixa_etaria  |  80+  |  temp_med 
+2026-11-30 21:31:26 [INFO] Modelo  44 :  cerebrovascular_obitos  |  faixa_etaria  |  80+  |  ur_med 
+2026-11-30 21:31:29 [INFO] Modelo  45 :  cerebrovascular_obitos  |  sexo  |  Feminino  |  temp_med 
+2026-11-30 21:31:32 [INFO] Modelo  46 :  cerebrovascular_obitos  |  sexo  |  Feminino  |  ur_med 
+2026-11-30 21:31:34 [INFO] Modelo  47 :  cerebrovascular_obitos  |  sexo  |  Masculino  |  temp_med 
+2026-11-30 21:31:36 [INFO] Modelo  48 :  cerebrovascular_obitos  |  sexo  |  Masculino  |  ur_med 
+2026-11-30 21:31:36 [INFO] Modelos ajustados:  48 
+2026-11-30 21:31:36 [INFO] FIM DO DLNM ESTRATIFICADO 
+2026-11-30 21:31:37 [INFO] Configuração carregada. 
+2026-11-30 21:31:37 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-30 21:31:37 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-30 21:31:37 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-30 21:31:41 [INFO] ETAPA 16: DLNM ESTRATIFICADO —  Serrana  ( raca ) 
+2026-11-30 21:31:52 [ERROR] Quasi-Poisson não convergiu:  y  /  temp_med  —  NA/NaN/Inf in 'x' 
+2026-11-30 21:31:52 [INFO] Modelo  1 :  cardiovascular_obitos  |  raca  |  Amarela/indígena  |  temp_med 
+2026-11-30 21:31:57 [ERROR] Quasi-Poisson não convergiu:  y  /  ur_med  —  NA/NaN/Inf in 'x' 
+2026-11-30 21:31:57 [INFO] Modelo  2 :  cardiovascular_obitos  |  raca  |  Amarela/indígena  |  ur_med 
+2026-11-30 21:31:59 [INFO] Modelo  3 :  cardiovascular_obitos  |  raca  |  Branca  |  temp_med 
+2026-11-30 21:32:01 [INFO] Modelo  4 :  cardiovascular_obitos  |  raca  |  Branca  |  ur_med 
+2026-11-30 21:32:03 [INFO] Modelo  5 :  cardiovascular_obitos  |  raca  |  Parda  |  temp_med 
+2026-11-30 21:32:05 [INFO] Modelo  6 :  cardiovascular_obitos  |  raca  |  Parda  |  ur_med 
+2026-11-30 21:32:07 [INFO] Modelo  7 :  cardiovascular_obitos  |  raca  |  Preta  |  temp_med 
+2026-11-30 21:32:09 [INFO] Modelo  8 :  cardiovascular_obitos  |  raca  |  Preta  |  ur_med 
+2026-11-30 21:32:09 [INFO] Modelo  9 :  cerebrovascular_obitos  |  raca  |  Amarela/indígena  |  temp_med 
+2026-11-30 21:32:09 [INFO] Modelo  10 :  cerebrovascular_obitos  |  raca  |  Amarela/indígena  |  ur_med 
+2026-11-30 21:32:11 [INFO] Modelo  11 :  cerebrovascular_obitos  |  raca  |  Branca  |  temp_med 
+2026-11-30 21:32:13 [INFO] Modelo  12 :  cerebrovascular_obitos  |  raca  |  Branca  |  ur_med 
+2026-11-30 21:32:15 [INFO] Modelo  13 :  cerebrovascular_obitos  |  raca  |  Parda  |  temp_med 
+2026-11-30 21:32:17 [INFO] Modelo  14 :  cerebrovascular_obitos  |  raca  |  Parda  |  ur_med 
+2026-11-30 21:32:20 [INFO] Modelo  15 :  cerebrovascular_obitos  |  raca  |  Preta  |  temp_med 
+2026-11-30 21:32:22 [INFO] Modelo  16 :  cerebrovascular_obitos  |  raca  |  Preta  |  ur_med 
+2026-11-30 21:32:22 [INFO] Modelos ajustados:  16 
+2026-11-30 21:32:22 [INFO] FIM DO DLNM ESTRATIFICADO 
+2026-11-30 21:38:40 [INFO] Configuração carregada. 
+2026-11-30 21:38:40 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-30 21:38:40 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-30 21:38:40 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-30 21:38:41 [INFO] ETAPA 10: VALIDAÇÃO E BENCHMARK  
+2026-11-30 21:38:43 [INFO] Benchmark: refit do modelo Metropolitana I / internações totais / temperatura... 
+2026-11-30 21:38:52 [INFO] Gerando manifesto SHA-256... 
+2026-11-30 21:38:55 [INFO] Validação e benchmark concluídos. 
+2026-11-30 21:39:08 [INFO] Configuração carregada. 
+2026-11-30 21:39:08 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/02_DLNMs_RJ_cardiovascular 
+2026-11-30 21:39:08 [INFO] Período:  2010-2025  | Semente:  20260619 
+2026-11-30 21:39:08 [INFO] DLNM: df_exp= 4 , df_lag= 3 , lag_max= 14 , HAC= TRUE 
+2026-11-30 21:39:09 [INFO] ETAPA 10: VALIDAÇÃO E BENCHMARK  
+2026-11-30 21:39:10 [INFO] Benchmark: refit do modelo Metropolitana I / internações totais / temperatura... 
+2026-11-30 21:39:21 [INFO] Gerando manifesto SHA-256... 
+2026-11-30 21:39:24 [INFO] Validação e benchmark concluídos. 

@@ -35,10 +35,17 @@ suppressPackageStartupMessages({
 
 args_only <- commandArgs(trailingOnly = TRUE)
 mode <- if (length(args_only) >= 1) tolower(args_only[1]) else "todos"
+region_arg <- if (length(args_only) >= 2) args_only[2] else "Metropolitana I"
 if (!mode %in% c("todos", "sexo_idade", "raca")) {
   stop("Use: sexo_idade, raca ou todos")
 }
-log_msg("INFO", "ETAPA 16: DLNM ESTRATIFICADO — METROPOLITANA I (", mode, ")")
+if (!region_arg %in% MACRORREGIOES) {
+  stop("Macrorregião inválida: ", region_arg)
+}
+region_slug <- stringr::str_to_lower(region_arg) |>
+  stringr::str_replace_all("[^a-z0-9]+", "_") |>
+  stringr::str_replace_all("^_|_$", "")
+log_msg("INFO", "ETAPA 16: DLNM ESTRATIFICADO — ", region_arg, " (", mode, ")")
 
 sih <- readr::read_csv(file.path(DIRS$dados_proc, "estratificado_sih.csv"),
                        show_col_types = FALSE) |>
@@ -48,7 +55,7 @@ sim <- readr::read_csv(file.path(DIRS$dados_proc, "estratificado_sim.csv"),
   mutate(data = as.Date(data))
 
 base <- readRDS(file.path(DIRS$dados_proc, "dataset_dlnm_cardio_macro.rds")) |>
-  filter(macro_regiao == "Metropolitana I") |>
+  filter(macro_regiao == region_arg) |>
   select(data, ano, temp_med, ur_med, tempo, dow, feriado, pandemia,
          offset_log_populacao) |>
   arrange(data)
@@ -56,9 +63,8 @@ base <- readRDS(file.path(DIRS$dados_proc, "dataset_dlnm_cardio_macro.rds")) |>
 datas <- seq.Date(DATE_START, DATE_END, by = "day")
 stopifnot(nrow(base) == length(datas))
 
-metrop <- "Metropolitana I"
-sih_m <- sih |> filter(macro_regiao == metrop)
-sim_m <- sim |> filter(macro_regiao == metrop)
+sih_m <- sih |> filter(macro_regiao == region_arg)
+sim_m <- sim |> filter(macro_regiao == region_arg)
 
 sih_2025 <- sih_m |>
   filter(obito_hosp == 1L, lubridate::year(data) == 2025)
@@ -217,7 +223,7 @@ res <- dplyr::bind_rows(resultados) |>
   arrange(outcome, stratum_type, stratum, exposure)
 
 readr::write_csv(res, file.path(DIRS$tabelas,
-                                paste0("tabela_dlnm_estratificado_metropolitana_", mode, ".csv")))
+                                paste0("tabela_dlnm_estratificado_", region_slug, "_", mode, ".csv")))
 
 log_msg("INFO", "Modelos ajustados: ", nrow(res))
 log_msg("INFO", "FIM DO DLNM ESTRATIFICADO")
