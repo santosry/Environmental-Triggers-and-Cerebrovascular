@@ -25,7 +25,7 @@ O arquivo `datapackage.json` descreve o pacote de dados, as fontes, os recursos,
 
 ## Proveniência e integridade
 
-O documento `02_DLNMs_RJ_cardiovascular/05_documentacao/PROVENIENCIA_E_AUDITABILIDADE.md` descreve a cadeia completa, os controles e os limites. O manifesto `02_DLNMs_RJ_cardiovascular/04_auditoria/manifest_sha256.csv` registra 70 arquivos e seus hashes SHA-256; a versão `manifest_sha256_relativo.csv` usa caminhos relativos e foi conferida integralmente. A validação `02_DLNMs_RJ_cardiovascular/04_auditoria/validacao_benchmark.csv` registra 35 verificações, incluindo refit de modelo, contagens, intervalos de confiança e consistência das bases. O script `02_DLNMs_RJ_cardiovascular/02_scripts/11_validar_benchmark.R` reproduz a validação.
+O documento `02_DLNMs_RJ_cardiovascular/05_documentacao/PROVENIENCIA_E_AUDITABILIDADE.md` descreve a cadeia completa, os controles e os limites. O manifesto `02_DLNMs_RJ_cardiovascular/04_auditoria/manifest_sha256.csv` registra 95 arquivos e seus hashes SHA-256; a versão `manifest_sha256_relativo.csv` usa caminhos relativos e foi conferida integralmente. A validação `02_DLNMs_RJ_cardiovascular/04_auditoria/validacao_benchmark.csv` registra 40 verificações, incluindo refit de modelo, contagens, intervalos de confiança e consistência das bases. O script `02_DLNMs_RJ_cardiovascular/02_scripts/11_validar_benchmark.R` reproduz a validação.
 
 O manifesto do manuscrito, com caminhos relativos, está em `Revista Brasileira de Epidemiologia/manifest_artefatos_sha256.csv`, acompanhado do script `verificar_manifest_sha256.py`.
 

@@ -30,17 +30,17 @@ Documentar a cadeia de proveniência, os controles de integridade e os limites d
 | Priorização | Modelos | `06_priorizacao.R` | 35 cardio e 12 cerebro com FDR < 0,05 | `priorizacao_resumo_categorias.csv` |
 | Comparação | Bases cardio e cerebro | `07_comparar_cerebrovascular.R`, `08_comparacao_interacao.R`, `08b_sintese_comparacao.R` | 126 contrastes; 90 testes de interação | `comparacao_*` |
 | Figuras e relatório | Resultados | `09_gerar_figuras.R`, `10_relatorio_tecnico.R` | 5 figuras e relatório técnico | `03_resultados/figuras/`, `03_resultados/relatorios/` |
-| Validação | Artefatos | `11_validar_benchmark.R` | 35/35 verificações aprovadas | `04_auditoria/validacao_benchmark.csv` |
+| Validação | Artefatos | `11_validar_benchmark.R` | 40/40 verificações aprovadas | `04_auditoria/validacao_benchmark.csv` |
 
 ---
 
 ## 3. Integridade e reprodutibilidade
 
-- **Manifesto SHA-256:** `04_auditoria/manifest_sha256.csv`, com 70 arquivos analíticos e produtos.
-- **Manifesto com caminhos relativos:** `04_auditoria/manifest_sha256_relativo.csv`, com os mesmos 70 arquivos e caminhos relativos à raiz do repositório.
+- **Manifesto SHA-256:** `04_auditoria/manifest_sha256.csv`, com 95 arquivos analíticos e produtos.
+- **Manifesto com caminhos relativos:** `04_auditoria/manifest_sha256_relativo.csv`, com os mesmos 95 arquivos e caminhos relativos à raiz do repositório.
 - **Manifesto portátil do manuscrito:** `Revista Brasileira de Epidemiologia/manifest_artefatos_sha256.csv`, com caminhos relativos.
-- **Verificação:** os 70 arquivos do manifesto relativo foram conferidos e todos os hashes coincidem.
-- **Validação:** 35/35 verificações aprovadas, incluindo refit de modelo, contagens, intervalos, datas, ausência de NA nos preditores e consistência estrutural.
+- **Verificação:** os 95 arquivos do manifesto relativo foram conferidos e todos os hashes coincidem.
+- **Validação:** 40/40 verificações aprovadas, incluindo refit de modelo, contagens, intervalos, datas, ausência de NA nos preditores e consistência estrutural.
 - **Ambiente:** R 4.6.1; dlnm 2.4.10; MASS 7.3.66; sandwich 3.1.3; mgcv 1.9.4. Registro completo em `04_auditoria/sessionInfo.txt` e `04_auditoria/versoes_pacotes.csv`.
 - **Semente:** 20260619.
 - **Logs:** `03_resultados/logs/`.

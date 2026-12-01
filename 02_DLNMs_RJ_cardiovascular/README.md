@@ -321,7 +321,7 @@ flag de dependência da pandemia ou da codificação do dia da semana.
 
 ## Proveniência e auditabilidade
 
-A cadeia de proveniência, os controles de integridade e os limites de auditabilidade estão em [`05_documentacao/PROVENIENCIA_E_AUDITABILIDADE.md`](05_documentacao/PROVENIENCIA_E_AUDITABILIDADE.md). A validação computacional registra 35/35 verificações aprovadas em `04_auditoria/validacao_benchmark.csv`.
+A cadeia de proveniência, os controles de integridade e os limites de auditabilidade estão em [`05_documentacao/PROVENIENCIA_E_AUDITABILIDADE.md`](05_documentacao/PROVENIENCIA_E_AUDITABILIDADE.md). A validação computacional registra 40/40 verificações aprovadas em `04_auditoria/validacao_benchmark.csv`.
 
 ## Análise estratificada por sexo, idade e raça/cor
 
@@ -376,7 +376,7 @@ Rscript 02_scripts/run_all.R
 - Semente: `20260619`.
 - A validação (`11_validar_benchmark.R`) executa 35 checagens, incluindo refit
   de um modelo benchmark, contagens, ICs, hashes SHA-256 e sessão R. Resultado:
-  **35/35 aprovadas**.
+  **40/40 aprovadas**.
 
 ---
 
