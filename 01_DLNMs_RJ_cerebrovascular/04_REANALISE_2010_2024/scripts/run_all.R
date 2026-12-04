@@ -19,6 +19,7 @@ scripts <- c(
   "02b_consolidar_flags_2010_2024.R",
   "03_priorizacao_2010_2024.R",
   "04_estratificado_sexo_idade_2010_2024.R",
+  "07_figura_forest_2010_2024.R",
   "05_tabelas_figuras_2010_2024.R",
   "06_auditoria_territorial_raca_vinculacao.R"
 )

@@ -15,6 +15,7 @@ Rscript scripts/02_sensibilidade_2010_2024.R
 Rscript scripts/02b_consolidar_flags_2010_2024.R
 Rscript scripts/03_priorizacao_2010_2024.R
 Rscript scripts/04_estratificado_sexo_idade_2010_2024.R
+Rscript scripts/07_figura_forest_2010_2024.R
 Rscript scripts/05_tabelas_figuras_2010_2024.R
 Rscript scripts/06_auditoria_territorial_raca_vinculacao.R
 ```
@@ -82,7 +83,7 @@ O achado de umidade na Serrana para internações tem RR máximo 2,79 (IC95% 1,2
 - `outputs/tables/validacao_bayesiana_2010_2024.csv`
 - `outputs/tables/auditoria_*_2010_2024.csv`
 - `outputs/figures/figura1_exposicao_resposta.png`
-- `outputs/figures/figura2_bayes.png`
+- `outputs/figures/figura2_forest.png`
 - `outputs/figures/figura3_subtipos.png`
 - `outputs/figures/figura4_extremos.png`
 - `outputs/figures/figuraS1_mapa_rr_macrorregioes.png`
