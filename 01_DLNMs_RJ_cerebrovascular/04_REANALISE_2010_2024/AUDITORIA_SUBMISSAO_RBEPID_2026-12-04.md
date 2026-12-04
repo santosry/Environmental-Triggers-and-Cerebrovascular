@@ -22,7 +22,7 @@ O manuscrito atende aos requisitos formais centrais da EPIDEMIO para artigo orig
 | Requisito da revista | Situação | Evidência / observação |
 |---|---|---|
 | Artigo original com estrutura IMRD | Atende | Seções Introdução, Métodos, Resultados e Discussão presentes |
-| Limite de 3.400 palavras em IMRD | Atende | 3.369 palavras, incluindo subtítulos |
+| Limite de 3.400 palavras em IMRD | Atende | 3.368 palavras, incluindo subtítulos |
 | Resumo estruturado com até 250 palavras | Atende | 246 palavras |
 | Abstract estruturado com até 250 palavras | Atende | 248 palavras |
 | Resumo e abstract sem abreviaturas | Atende | Sem abreviaturas; códigos CID são códigos de classificação |
