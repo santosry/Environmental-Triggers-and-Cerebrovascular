@@ -22,7 +22,7 @@ O manuscrito atende aos requisitos formais centrais da EPIDEMIO para artigo orig
 | Requisito da revista | Situação | Evidência / observação |
 |---|---|---|
 | Artigo original com estrutura IMRD | Atende | Seções Introdução, Métodos, Resultados e Discussão presentes |
-| Limite de 3.400 palavras em IMRD | Atende | 3.399 palavras, incluindo subtítulos |
+| Limite de 3.400 palavras em IMRD | Atende | 3.385 palavras, incluindo subtítulos |
 | Resumo estruturado com até 250 palavras | Atende | 246 palavras |
 | Abstract estruturado com até 250 palavras | Atende | 248 palavras |
 | Resumo e abstract sem abreviaturas | Atende | Sem abreviaturas; códigos CID são códigos de classificação |
@@ -58,6 +58,7 @@ O manuscrito atende aos requisitos formais centrais da EPIDEMIO para artigo orig
 | Ausência de hiperlinks | Atende | Zero elementos de hiperlink no DOCX |
 | Forest plot com os novos dados | Atende | Figura 2 refeita com os 12 achados priorizados |
 | Palavras estrangeiras e et al. em itálico | Atende | et al., case-crossover, spline, offset e forest plot em itálico |
+| MP2,5 mensal nos Resultados | Atende | 108 modelos GAM de sensibilidade, com medianas das razões de RR entre 0,99 e 1,02 |
 | Quebra de página entre tabelas e figuras | Atende | Gerador DOCX insere quebra antes de cada tabela e figura |
 | Tabelas nativas do Word | Atende | Tabelas construídas com o recurso de tabela do Word |
 | Figuras com até 15 cm de largura | Atende | 14,986 cm |

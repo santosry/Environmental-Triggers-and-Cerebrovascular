@@ -1,0 +1,53 @@
+2026-12-04 13:27:13 [INFO] Configuração carregada 
+2026-12-04 13:27:13 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/01_DLNMs_RJ_cerebrovascular 
+2026-12-04 13:27:13 [INFO] Período principal:  2010-2024 
+2026-12-04 13:27:13 [INFO] Referência: MMT | HAC:  TRUE  | lag_max:  14 
+2026-12-04 13:27:18 [INFO] MP2.5 mensal unido à base:  49311  linhas 
+
+Descritivo MP2,5 2010-2024:
+ meses_macro    media    min     max     macro_maior media_maior macro_menor
+        1620 16.22036 5.0616 77.3965 Metropolitana I    23.43292       Norte
+ media_menor
+    9.532499
+
+Resumo PM2,5:
+                 forma                   variante            desfecho n_modelos
+ forma1_dois_poluentes MP2,5 ns(df=3), lag spline internacoes_i60_i69         9
+ forma1_dois_poluentes MP2,5 ns(df=3), lag spline      obitos_i60_i69         9
+     forma2_lag_linear   MP2,5 linear, lag spline internacoes_i60_i69         9
+     forma2_lag_linear   MP2,5 linear, lag spline      obitos_i60_i69         9
+     forma3_lags_fixos                  pm25_lag0 internacoes_i60_i69         9
+     forma3_lags_fixos                pm25_ma0_14 internacoes_i60_i69         9
+     forma3_lags_fixos                 pm25_ma0_3 internacoes_i60_i69         9
+     forma3_lags_fixos                 pm25_ma0_7 internacoes_i60_i69         9
+     forma3_lags_fixos                  pm25_lag0      obitos_i60_i69         9
+     forma3_lags_fixos                pm25_ma0_14      obitos_i60_i69         9
+     forma3_lags_fixos                 pm25_ma0_3      obitos_i60_i69         9
+     forma3_lags_fixos                 pm25_ma0_7      obitos_i60_i69         9
+ n_mudanca_p01 n_mudanca_p99 mediana_ratio_p01 mediana_ratio_p99 max_ratio_p01
+             0             1         1.0147803         1.0157592      1.053981
+             0             0         1.0201113         0.9949142      1.065084
+             0             0         0.9898241         1.0024247      1.056719
+             0             0         1.0022045         0.9938802      1.027637
+             0             0         1.0013335         1.0006833      1.015616
+             0             0         1.0011129         1.0008697      1.055032
+             0             0         0.9981508         0.9999340      1.016249
+             0             0         1.0025684         1.0022581      1.020831
+             0             0         0.9980506         0.9993791      1.007968
+             0             0         1.0014475         0.9992116      1.034278
+             0             0         0.9957677         0.9981065      1.013416
+             0             0         0.9980371         0.9997465      1.015287
+ min_ratio_p01 max_ratio_p99 min_ratio_p99
+     0.9649053      1.081602     0.7778636
+     0.9925598      1.047734     0.9734019
+     0.9621612      1.077234     0.9902875
+     0.9973409      1.004346     0.9789277
+     0.9943897      1.008893     0.9855482
+     0.9784147      1.014494     0.9934793
+     0.9618827      1.007812     0.9850638
+     0.9770095      1.011961     0.9941009
+     0.9903537      1.007955     0.9801252
+     0.9969266      1.005062     0.9951065
+     0.9858295      1.009405     0.9821145
+     0.9800969      1.006885     0.9867501
+2026-12-04 13:33:13 [INFO] Modelos PM2,5 ajustados:  108 
