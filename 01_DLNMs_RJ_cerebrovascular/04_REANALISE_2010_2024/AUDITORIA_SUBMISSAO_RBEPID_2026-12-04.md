@@ -33,7 +33,7 @@ O manuscrito atende aos requisitos formais centrais da EPIDEMIO para artigo orig
 | Título em inglês com até 25 palavras | Atende | 16 palavras |
 | Título resumido com até 10 palavras | Atende | 9 palavras em português e 9 em inglês |
 | Folha de rosto com dados dos autores | Atende | Nomes, e-mails, ORCID e instituições com cidade, estado e país |
-| Autor para correspondência com endereço e e-mail | Atende com ressalva | Endereço institucional e logradouro incluídos; confirmar CEP no ScholarOne |
+| Autor para correspondência com endereço e e-mail | Atende | Endereço institucional, logradouro e CEP 28060-010 incluídos |
 | Financiamento com número de processo | Atende | CNPq 170192/2026-1 |
 | Papel da fonte financiadora | Atende | Declarado que a fonte não teve papel no desenho, análise, interpretação ou decisão |
 | Aprovação em comitê de ética | Atende | Não se aplica; dados secundários públicos e anonimizados |
@@ -64,10 +64,6 @@ O manuscrito atende aos requisitos formais centrais da EPIDEMIO para artigo orig
 ---
 
 ## 3. Pendências e recomendações
-
-### 3.1 CEP do endereço correspondente
-
-O logradouro foi incluído. O CEP deve ser confirmado no ScholarOne ou acrescentado à folha de rosto antes do envio.
 
 ### 3.2 Página de tabelas e figuras
 
@@ -105,4 +101,4 @@ Os arquivos antigos foram preservados em `Revista Brasileira de Epidemiologia/_a
 
 ## 5. Conclusão
 
-O manuscrito está formalmente adequado à submissão na Revista Brasileira de Epidemiologia. As únicas pendências são de plataforma e de conferência final: formulários assinados, CEP do endereço, paginação das tabelas/figuras e aprovação dos autores. Não há bloqueio científico ou de reprodutibilidade.
+O manuscrito está formalmente adequado à submissão na Revista Brasileira de Epidemiologia. As únicas pendências são de plataforma e de conferência final: formulários assinados, paginação das tabelas/figuras e aprovação dos autores. Não há bloqueio científico ou de reprodutibilidade.
