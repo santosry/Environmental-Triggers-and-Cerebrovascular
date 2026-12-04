@@ -869,3 +869,14 @@
 2026-12-04 12:28:51 [INFO] Referência: MMT | HAC:  TRUE  | lag_max:  14 
 2026-12-04 12:28:52 [INFO] Tabela 1: SIH  535548  internações; SIM  294518  óbitos 
 2026-12-04 12:29:21 [INFO] Tabelas e figuras concluídas 
+2026-12-04 13:04:56 [INFO] Configuração carregada 
+2026-12-04 13:04:56 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/01_DLNMs_RJ_cerebrovascular 
+2026-12-04 13:04:56 [INFO] Período principal:  2010-2024 
+2026-12-04 13:04:56 [INFO] Referência: MMT | HAC:  TRUE  | lag_max:  14 
+2026-12-04 13:05:04 [INFO] Forest plot gerado em outputs/figures/figura2_forest.png 
+2026-12-04 13:05:11 [INFO] Configuração carregada 
+2026-12-04 13:05:11 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/01_DLNMs_RJ_cerebrovascular 
+2026-12-04 13:05:11 [INFO] Período principal:  2010-2024 
+2026-12-04 13:05:11 [INFO] Referência: MMT | HAC:  TRUE  | lag_max:  14 
+2026-12-04 13:05:12 [INFO] Tabela 1: SIH  535548  internações; SIM  294518  óbitos 
+2026-12-04 13:05:32 [INFO] Tabelas e figuras concluídas 

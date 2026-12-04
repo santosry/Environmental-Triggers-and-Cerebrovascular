@@ -1,5 +1,5 @@
 #!/usr/bin/env Rscript
-# 05_tabelas_figuras_2010_2024.R — Tabelas finais, validação bayesiana,
+# 05_tabelas_figuras_2010_2024.R - Tabelas finais, validação bayesiana,
 # figuras principais e mapa suplementar com geobr.
 # =============================================================================
 
@@ -40,11 +40,11 @@ dat <- readRDS(DATA_PATH)
 dat24 <- dplyr::filter(dat, data >= DATE_START, data <= DATE_END)
 dat25 <- dplyr::filter(dat, ano == 2025)
 
-# ── Tabela 1: contagens 2010–2024, mesma fonte e período ─────────────────────
+# ── Tabela 1: contagens 2010-2024, mesma fonte e período ─────────────────────
 tab1 <- tibble::tibble(
   grupo = c("Cerebrovascular total", "Hemorragia intracraniana",
             "AVC isquêmico", "AVC não especificado", "Outras doenças e sequelas"),
-  codigos = c("I60–I69", "I60–I62", "I63", "I64", "I65–I69"),
+  codigos = c("I60-I69", "I60-I62", "I63", "I64", "I65-I69"),
   internacoes = c(
     sum(dat24$internacoes_i60_i69),
     sum(dat24$internacoes_i60_i62),
@@ -68,7 +68,7 @@ log_msg("INFO", "Tabela 1: SIH ", sum(tab1$internacoes),
 tab1_2025 <- tibble::tibble(
   grupo = c("Cerebrovascular total", "Hemorragia intracraniana",
             "AVC isquêmico", "AVC não especificado", "Outras doenças e sequelas"),
-  codigos = c("I60–I69", "I60–I62", "I63", "I64", "I65–I69"),
+  codigos = c("I60-I69", "I60-I62", "I63", "I64", "I65-I69"),
   internacoes_2025 = c(
     sum(dat25$internacoes_i60_i69), sum(dat25$internacoes_i60_i62),
     sum(dat25$internacoes_i63),
@@ -88,10 +88,10 @@ prioritarios <- prio |>
                                        "achado_principal_com_cautela")) |>
   dplyr::mutate(
     desfecho_rotulo = dplyr::case_when(
-      desfecho == "internacoes_i60_i69" ~ "Internações totais (I60–I69)",
-      desfecho == "obitos_i60_i69" ~ "Óbitos totais (I60–I69)",
-      desfecho == "internacoes_i60_i64" ~ "Internações I60–I64",
-      desfecho == "obitos_i60_i64" ~ "Óbitos I60–I64",
+      desfecho == "internacoes_i60_i69" ~ "Internações totais (I60-I69)",
+      desfecho == "obitos_i60_i69" ~ "Óbitos totais (I60-I69)",
+      desfecho == "internacoes_i60_i64" ~ "Internações I60-I64",
+      desfecho == "obitos_i60_i64" ~ "Óbitos I60-I64",
       desfecho == "internacoes_i60_i62" ~ "Internações hemorrágicas",
       desfecho == "obitos_i60_i62" ~ "Óbitos hemorrágicos",
       desfecho == "internacoes_i63" ~ "Internações isquêmicas",
@@ -125,7 +125,7 @@ for (i in seq_len(nrow(prioritarios))) {
   r <- prioritarios[i, ]
   tab2_md <- c(tab2_md, paste0(
     "| ", r$desfecho_rotulo, " | ", r$exposicao_rotulo, " | ", r$macro_regiao,
-    " | ", fmt(r$rr_max), " (", fmt(r$rr_max_low), "–", fmt(r$rr_max_high), ")",
+    " | ", fmt(r$rr_max), " (", fmt(r$rr_max_low), "-", fmt(r$rr_max_high), ")",
     " | ", fmt(r$exposicao_rr_max, 1),
     ifelse(r$exposicao == "ur_med", "%", "°C"),
     " | ", fmt(r$cen_mmt, 1),
@@ -139,7 +139,7 @@ writeLines(tab2_md, file.path(OUT_TABLES, "tabela2_formatada.md"))
 
 # ── Tabela 3: frentes e lacunas ─────────────────────────────────────────────
 tab3 <- tibble::tibble(
-  frente = c("Subtipos I63, I60–I62, I64 e I65–I69",
+  frente = c("Subtipos I63, I60-I62, I64 e I65-I69",
              "Morbidade versus mortalidade",
              "Defasagens",
              "Umidade e índice de calor",
@@ -154,8 +154,8 @@ tab3 <- tibble::tibble(
              "Mortalidade fora do hospital",
              "Avaliação de políticas"),
   situacao = c(
-    "Descritos; I63 e I60–I62 com estimativas instáveis e IC amplos",
-    "Comparadas em 2010–2024, com fontes distintas e sem vinculação individual",
+    "Descritos; I63 e I60-I62 com estimativas instáveis e IC amplos",
+    "Comparadas em 2010-2024, com fontes distintas e sem vinculação individual",
     "Sensibilidade em 72 modelos (7, 14 e 21 dias)",
     "Umidade avaliada; índice de calor em 18 modelos",
     "Não disponível em escala diária; MP2,5 mensal não entrou na análise principal",
@@ -261,13 +261,13 @@ curvas <- purrr::map_dfr(sel, function(id) {
   )
 }) |>
   dplyr::mutate(
-    painel = paste0(macro_regiao, " — ",
+    painel = paste0(macro_regiao, ", ",
                     dplyr::case_when(
                       desfecho == "internacoes_i60_i69" ~ "internações totais",
                       desfecho == "obitos_i60_i69" ~ "óbitos totais",
-                      desfecho == "obitos_i60_i64" ~ "óbitos I60–I64",
+                      desfecho == "obitos_i60_i64" ~ "óbitos I60-I64",
                       TRUE ~ desfecho
-                    ), " — ",
+                    ), ", ",
                     dplyr::if_else(exposicao == "temp_med",
                                    "temperatura", "umidade")),
     exposicao_unidade = dplyr::if_else(exposicao == "temp_med", "°C", "%")
@@ -281,7 +281,7 @@ p1 <- ggplot(curvas, aes(x = exposicao_valor, y = rr)) +
   geom_vline(aes(xintercept = mmt), linetype = 3, colour = "#7F0000") +
   facet_wrap(~ painel, scales = "free", ncol = 2) +
   labs(x = "Exposição diária", y = "RR cumulativo (IC95%)",
-       title = "Curvas de exposição-resposta cumulativas, 2010–2024") +
+       title = "Curvas de exposição-resposta cumulativas, 2010-2024") +
   tema
 ggsave(file.path(OUT_FIGURES, "figura1_exposicao_resposta.png"), p1,
        width = 9, height = 7, dpi = 300)
@@ -299,10 +299,10 @@ bayes_prio <- prioritarios |>
     rotulo = paste0(macro_regiao, " | ",
                     dplyr::if_else(exposicao == "temp_med", "temp", "umidade")),
     desfecho_rotulo = dplyr::case_when(
-      desfecho == "internacoes_i60_i69" ~ "Internações I60–I69",
-      desfecho == "obitos_i60_i69" ~ "Óbitos I60–I69",
-      desfecho == "internacoes_i60_i64" ~ "Internações I60–I64",
-      desfecho == "obitos_i60_i64" ~ "Óbitos I60–I64",
+      desfecho == "internacoes_i60_i69" ~ "Internações I60-I69",
+      desfecho == "obitos_i60_i69" ~ "Óbitos I60-I69",
+      desfecho == "internacoes_i60_i64" ~ "Internações I60-I64",
+      desfecho == "obitos_i60_i64" ~ "Óbitos I60-I64",
       TRUE ~ desfecho
     )
   )
@@ -340,7 +340,7 @@ p3 <- ggplot(tab1_long, aes(x = grupo, y = n, fill = fonte)) +
   scale_y_continuous(labels = scales::comma, expand = expansion(mult = c(0, 0.15))) +
   scale_fill_manual(values = c("Internações (SIH)" = "#2A788E",
                                "Óbitos (SIM)" = "#7F0000")) +
-  labs(x = NULL, y = "Número de eventos", title = "Distribuição dos grupos CID-10, 2010–2024") +
+  labs(x = NULL, y = "Número de eventos", title = "Distribuição dos grupos CID-10, 2010-2024") +
   tema
 ggsave(file.path(OUT_FIGURES, "figura3_subtipos.png"), p3,
        width = 9, height = 5.5, dpi = 300)
@@ -351,7 +351,7 @@ heat <- resumo |>
   dplyr::mutate(
     combinacao = paste0(
       dplyr::if_else(desfecho == "internacoes_i60_i69", "Internações", "Óbitos"),
-      " — ",
+      ", ",
       dplyr::if_else(exposicao == "temp_med", "temperatura", "umidade")
     )
   )
@@ -361,7 +361,7 @@ p4 <- ggplot(heat, aes(x = combinacao, y = macro_regiao, fill = pmin(rr_max, 4))
   scale_fill_viridis_c(option = "viridis", limits = c(1, 4),
                        name = "RR máximo\n(>4 truncado)") +
   labs(x = NULL, y = NULL,
-       title = "RR máximo por macrorregião, desfecho e exposição (I60–I69)") +
+       title = "RR máximo por macrorregião, desfecho e exposição (I60-I69)") +
   theme_bw(base_size = 10) +
   theme(panel.grid = element_blank(),
         axis.text.x = element_text(angle = 25, hjust = 1))
@@ -389,7 +389,7 @@ mapa_dados <- resumo |>
   dplyr::mutate(
     combinacao = paste0(
       dplyr::if_else(desfecho == "internacoes_i60_i69", "Internações", "Óbitos"),
-      " — ",
+      ", ",
       dplyr::if_else(exposicao == "temp_med", "temperatura", "umidade")
     )
   ) |>
@@ -403,7 +403,7 @@ pS1 <- ggplot(mapa) +
   facet_wrap(~ combinacao, ncol = 2) +
   scale_fill_viridis_c(option = "viridis", limits = c(1, 4),
                        name = "RR máximo\n(>4 truncado)") +
-  labs(title = "RR máximo por macrorregião de saúde do Rio de Janeiro, 2010–2024",
+  labs(title = "RR máximo por macrorregião de saúde do Rio de Janeiro, 2010-2024",
        caption = "Malha municipal do IBGE/geobr, agregada nas nove macrorregiões de saúde.") +
   theme_void(base_size = 10) +
   theme(strip.text = element_text(face = "bold"),

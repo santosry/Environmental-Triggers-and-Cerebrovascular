@@ -1,5 +1,5 @@
 #!/usr/bin/env Rscript
-# 07_figura_forest_2010_2024.R — forest plot dos achados priorizados.
+# 07_figura_forest_2010_2024.R - forest plot dos achados priorizados.
 # Entrada: outputs/tables/tabela2_priorizados_2010_2024.csv
 # Saída: outputs/figures/figura2_forest.png
 
@@ -34,10 +34,10 @@ fmt <- function(x, d = 2) {
 p <- p |>
   dplyr::mutate(
     desfecho_rotulo = dplyr::case_when(
-      desfecho == "internacoes_i60_i69" ~ "Internações totais (I60–I69)",
-      desfecho == "obitos_i60_i69" ~ "Óbitos totais (I60–I69)",
-      desfecho == "internacoes_i60_i64" ~ "Internações I60–I64",
-      desfecho == "obitos_i60_i64" ~ "Óbitos I60–I64",
+      desfecho == "internacoes_i60_i69" ~ "Internações totais (I60-I69)",
+      desfecho == "obitos_i60_i69" ~ "Óbitos totais (I60-I69)",
+      desfecho == "internacoes_i60_i64" ~ "Internações I60-I64",
+      desfecho == "obitos_i60_i64" ~ "Óbitos I60-I64",
       TRUE ~ desfecho
     ),
     exposicao_rotulo = dplyr::if_else(exposicao == "temp_med",
@@ -47,15 +47,15 @@ p <- p |>
       categoria_final == "achado_principal_com_cautela" ~ "Cautela",
       TRUE ~ categoria_final
     ),
-    rotulo = paste0(macro_regiao, " — ", exposicao_rotulo),
-    estimativa = paste0(fmt(rr_max), " (", fmt(rr_max_low), "–",
+    rotulo = paste0(macro_regiao, ", ", exposicao_rotulo),
+    estimativa = paste0(fmt(rr_max), " (", fmt(rr_max_low), "-",
                         fmt(rr_max_high), ")")
   ) |>
   dplyr::mutate(
     desfecho_rotulo = factor(
       desfecho_rotulo,
-      levels = c("Óbitos totais (I60–I69)", "Óbitos I60–I64",
-                 "Internações totais (I60–I69)", "Internações I60–I64")
+      levels = c("Óbitos totais (I60-I69)", "Óbitos I60-I64",
+                 "Internações totais (I60-I69)", "Internações I60-I64")
     )
   ) |>
   dplyr::group_by(desfecho_rotulo) |>
@@ -79,7 +79,7 @@ p_forest <- ggplot(p, aes(x = rr_max, y = rotulo, colour = categoria_rotulo)) +
     x = "RR máximo (escala log, IC95%)",
     y = NULL,
     colour = "Categoria",
-    title = "Forest plot dos achados priorizados, 2010–2024",
+    title = "Forest plot dos achados priorizados, 2010-2024",
     subtitle = "RR máximo relativo ao MMT; FDR < 0,05 em todos os modelos"
   ) +
   theme_bw(base_size = 10) +
