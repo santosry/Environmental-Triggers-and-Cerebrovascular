@@ -21,6 +21,7 @@ scripts <- c(
   "04_estratificado_sexo_idade_2010_2024.R",
   "07_figura_forest_2010_2024.R",
   "08_sensibilidade_pm25_2010_2024.R",
+  "09_sensibilidade_mmt_2010_2024.R",
   "05_tabelas_figuras_2010_2024.R",
   "06_auditoria_territorial_raca_vinculacao.R"
 )

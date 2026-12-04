@@ -1,0 +1,13 @@
+modelo_id,macro_regiao,desfecho,exposicao,mmt_pct,rr_mmt,rr_p50,ratio_p50
+metropolitana_i_obitos_i60_i69_temp_med,Metropolitana I,obitos_i60_i69,temp_med,69.8,1.4666774212241636,1.4190549781927426,0.9675303905669504
+metropolitana_i_obitos_i60_i64_temp_med,Metropolitana I,obitos_i60_i64,temp_med,67.6,1.2982880657023061,1.2666644765889947,0.9756420859524695
+serrana_internacoes_i60_i69_temp_med,Serrana,internacoes_i60_i69,temp_med,99.9,2.3009989859122624,1.937289413088411,0.841934057750289
+norte_internacoes_i60_i69_temp_med,Norte,internacoes_i60_i69,temp_med,99.9,2.971525511228922,1.1349764115364736,0.38195075467048095
+serrana_internacoes_i60_i69_ur_med,Serrana,internacoes_i60_i69,ur_med,83.6,2.7868712072784665,1.8484456881052127,0.6632691468761206
+metropolitana_i_internacoes_i60_i64_temp_med,Metropolitana I,internacoes_i60_i64,temp_med,99.1,1.4230932133344976,1.2421447951818951,0.8728485130439094
+medio_paraiba_internacoes_i60_i69_ur_med,Medio Paraiba,internacoes_i60_i69,ur_med,0.1,2.5092767403512686,1.1408376795486406,0.45464801119901066
+medio_paraiba_internacoes_i60_i69_temp_med,Medio Paraiba,internacoes_i60_i69,temp_med,99.9,2.203777398598673,1.2824919067926996,0.5819516561011127
+norte_internacoes_i60_i69_ur_med,Norte,internacoes_i60_i69,ur_med,0.1,4.336409152032707,1.3716331062104619,0.31630620131117104
+metropolitana_ii_internacoes_i60_i69_ur_med,Metropolitana II,internacoes_i60_i69,ur_med,99.9,2.9165266078200056,2.483245704224728,0.8514394134332487
+medio_paraiba_obitos_i60_i64_temp_med,Medio Paraiba,obitos_i60_i64,temp_med,74.6,7.15930955889783,6.147526756899538,0.8586759248675294
+noroeste_internacoes_i60_i69_temp_med,Noroeste,internacoes_i60_i69,temp_med,98.4,2.2597685140586026,1.8881169103919542,0.835535542090038

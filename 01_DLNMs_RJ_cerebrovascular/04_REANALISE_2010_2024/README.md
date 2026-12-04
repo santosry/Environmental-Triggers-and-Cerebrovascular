@@ -17,6 +17,7 @@ Rscript scripts/03_priorizacao_2010_2024.R
 Rscript scripts/04_estratificado_sexo_idade_2010_2024.R
 Rscript scripts/07_figura_forest_2010_2024.R
 Rscript scripts/08_sensibilidade_pm25_2010_2024.R
+Rscript scripts/09_sensibilidade_mmt_2010_2024.R
 Rscript scripts/05_tabelas_figuras_2010_2024.R
 Rscript scripts/06_auditoria_territorial_raca_vinculacao.R
 ```
@@ -82,6 +83,7 @@ O achado de umidade na Serrana para internações tem RR máximo 2,79 (IC95% 1,2
 - `outputs/tables/tabela_modelos_resumo_2010_2024.csv`
 - `outputs/tables/sensibilidade_*_2010_2024.csv`
 - `outputs/tables/sensibilidade_pm25_2010_2024.csv`
+- `outputs/tables/sensibilidade_mmt_p50_2010_2024.csv`
 - `outputs/tables/sensibilidade_pm25_resumo_2010_2024.csv`
 - `outputs/tables/pm25_descritivo_geral_2010_2024.csv`
 - `outputs/tables/validacao_bayesiana_2010_2024.csv`
