@@ -1,0 +1,13 @@
+     n  eventos  prevalencia      auc   pr_auc    brier            modelo estado                    conjunto calibracao  intercepto  inclinacao
+ 18631     1952     0.104772 0.628025 0.173341 0.107863       so_paciente     ES             2022-2024 bruto      platt    0.176659    0.050858
+ 12501     1250     0.099992 0.634430 0.176174 0.087769       so_paciente     ES 2023-2024 recalibrado local      platt    0.275452    0.080320
+104259    12318     0.118148 0.627808 0.177452 0.114092       so_paciente     MG             2022-2024 bruto      platt    0.206841    0.062586
+ 69378     8105     0.116824 0.631021 0.176592 0.100799       so_paciente     MG 2023-2024 recalibrado local      platt    0.299413    0.087081
+178700    26983     0.150996 0.646277 0.241695 0.127601       so_paciente     SP             2022-2024 bruto      platt    0.283148    0.091605
+120206    17767     0.147805 0.644262 0.231157 0.121575       so_paciente     SP 2023-2024 recalibrado local  isotonica    0.225687    0.041453
+ 18631     1952     0.104772 0.582398 0.149160 0.127267 paciente_hospital     ES             2022-2024 bruto  isotonica    0.127115    0.016128
+ 12501     1250     0.099992 0.595335 0.142949 0.088747 paciente_hospital     ES 2023-2024 recalibrado local  isotonica    0.152205    0.024008
+104259    12318     0.118148 0.606320 0.161792 0.107378 paciente_hospital     MG             2022-2024 bruto  isotonica    0.154113    0.018246
+ 69378     8105     0.116824 0.611211 0.165713 0.101488 paciente_hospital     MG 2023-2024 recalibrado local      platt    0.328887    0.103667
+178700    26983     0.150996 0.621180 0.214026 0.126693 paciente_hospital     SP             2022-2024 bruto  isotonica    0.205960    0.028671
+120206    17767     0.147805 0.620425 0.210275 0.122888 paciente_hospital     SP 2023-2024 recalibrado local  isotonica    0.277505    0.071830
