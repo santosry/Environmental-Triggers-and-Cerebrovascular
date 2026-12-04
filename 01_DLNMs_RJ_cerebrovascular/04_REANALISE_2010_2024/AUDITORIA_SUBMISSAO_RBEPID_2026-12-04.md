@@ -22,7 +22,7 @@ O manuscrito atende aos requisitos formais centrais da EPIDEMIO para artigo orig
 | Requisito da revista | Situação | Evidência / observação |
 |---|---|---|
 | Artigo original com estrutura IMRD | Atende | Seções Introdução, Métodos, Resultados e Discussão presentes |
-| Limite de 3.400 palavras em IMRD | Atende | 3.383 palavras, incluindo subtítulos |
+| Limite de 3.400 palavras em IMRD | Atende | 3.190 palavras, incluindo subtítulos |
 | Resumo estruturado com até 250 palavras | Atende | 246 palavras |
 | Abstract estruturado com até 250 palavras | Atende | 248 palavras |
 | Resumo e abstract sem abreviaturas | Atende | Sem abreviaturas; códigos CID são códigos de classificação |
@@ -46,7 +46,7 @@ O manuscrito atende aos requisitos formais centrais da EPIDEMIO para artigo orig
 | Uso de inteligência artificial | Atende | Seção nos Métodos, com ferramenta, finalidade e responsabilidade |
 | Referências no estilo Vancouver | Atende | 35 referências numeradas, com DOI quando disponível |
 | Seis primeiros autores seguidos de et al. | Atende | Formato aplicado nas referências com mais de seis autores |
-| Tabelas e figuras no final do DOCX | Atende | 3 tabelas e 4 figuras após as referências |
+| Tabelas e figuras no final do DOCX | Atende | 2 tabelas e 1 figura em painel após as referências |
 | Parágrafos justificados com recuo de 1,25 cm | Atende | Corpo e resumos justificados; primeira linha com 1,25 cm |
 | Resumos separados do conteúdo | Atende | Quebra de página antes da Introdução; resumo sem recuo de primeira linha |
 | Subtítulos sem itálico | Atende | Títulos e subtítulos em negrito, sem itálico |
@@ -56,7 +56,7 @@ O manuscrito atende aos requisitos formais centrais da EPIDEMIO para artigo orig
 | Link do repositório na disponibilidade de dados | Atende | URL em texto simples na seção de Métodos |
 | Citações sobrescritas | Atende | Citações numéricas e intervalos convertidos em sobrescrito |
 | Ausência de hiperlinks | Atende | Zero elementos de hiperlink no DOCX |
-| Forest plot com os novos dados | Atende | Figura 2 refeita com os 12 achados priorizados |
+| Figura em painel | Atende | Figura 1 reúne curvas, forest plot, mapa de calor e sensibilidade ao MP2,5 |
 | Palavras estrangeiras e et al. em itálico | Atende | et al., case-crossover, spline, offset e forest plot em itálico |
 | MP2,5 mensal nos Resultados | Atende | 108 modelos GAM de sensibilidade, com medianas das razões de RR entre 0,99 e 1,02 |
 | Categorias CID-10 explicitadas | Atende | I65-I69 descrito como outras doenças cerebrovasculares e sequelas, não como AVC agudo |
@@ -87,7 +87,7 @@ A estimativa é de 7 páginas, dentro do limite. Como o Word não estava dispon�
 
 ### 3.3 Figuras em formato editável
 
-As figuras estão em PNG a 300 dpi e os scripts R que as geram estão no repositório. A Figura 2 é um forest plot dos 12 achados priorizados, com RR máximo e IC95%. A revista aceita figuras coloridas e em alta resolução; se a editora solicitar formato vetorial, converter os gráficos para PDF ou SVG a partir dos scripts.
+As figuras estão em PNG a 300 dpi e os scripts R que as geram estão no repositório. A Figura 1 é um painel com curvas, forest plot, RR máximo por macrorregião e razões de RR com e sem MP2,5. A revista aceita figuras coloridas e em alta resolução; se a editora solicitar formato vetorial, converter os gráficos para PDF ou SVG a partir dos scripts.
 
 ### 3.4 Formulários obrigatórios
 

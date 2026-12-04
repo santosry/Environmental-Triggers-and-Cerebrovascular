@@ -18,6 +18,8 @@ Rscript scripts/04_estratificado_sexo_idade_2010_2024.R
 Rscript scripts/07_figura_forest_2010_2024.R
 Rscript scripts/08_sensibilidade_pm25_2010_2024.R
 Rscript scripts/09_sensibilidade_mmt_2010_2024.R
+Rscript scripts/10_painel_d_pm25.R
+python scripts/11_compor_painel.py
 Rscript scripts/05_tabelas_figuras_2010_2024.R
 Rscript scripts/06_auditoria_territorial_raca_vinculacao.R
 ```
