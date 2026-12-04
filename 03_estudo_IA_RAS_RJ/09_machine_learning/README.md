@@ -14,6 +14,7 @@ Atenção à Saúde (RAS), não substituir julgamento clínico ou gestor.
 | `04_tabelas/` | Tabelas de desempenho, equidade, calibração e SHAP |
 | `05_figuras/` | Figuras em paleta viridis |
 | `06_relatorios/` | Model cards, relatório e configuração |
+| `07_literatura_externa/` | Comparação com 12 estudos, estratégia de busca e figura de benchmark |
 
 ## Scripts
 
@@ -30,6 +31,7 @@ python 02_scripts/08_validacao_externa.py
 python 02_scripts/09_recalibracao_protocolo.py
 python 02_scripts/10_avaliacao_economica.py
 python 02_scripts/11_figura_comparacao_modelos.py
+python 02_scripts/12_benchmark_literatura.py
 ```
 
 ## Desenhos
@@ -48,6 +50,7 @@ python 02_scripts/11_figura_comparacao_modelos.py
 - Robustez: XGBoost, Random Forest e EBM; curva de decisão; custo-consequência; UTI e diagnósticos secundários; imputação múltipla de raça/cor; calibração por subgrupo; recalibração em janelas móveis; protocolo de recalibração local com Platt, isotônica e beta-calibração.
 - Economia: custos deflacionados pelo IPCA, cenários de custo por óbito evitado e impacto orçamentário.
 - Figura comparativa: ROC de LightGBM, XGBoost, Random Forest e EBM; calibração; SHAP do LightGBM.
+- Comparação com 12 estudos: AUC de 0,86–0,91 em modelos clínicos de UTI; 0,71–0,82 em bases administrativas/registro; nosso AUC 0,678 e externo 0,628; figura de benchmark e material suplementar.
 - Validação externa: Espírito Santo, 2022–2024, com modelo transportável sem variáveis regionais.
 
 ### Demanda de internações

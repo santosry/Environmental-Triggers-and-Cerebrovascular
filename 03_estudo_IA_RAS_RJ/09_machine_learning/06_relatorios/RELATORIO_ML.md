@@ -73,6 +73,15 @@ O protocolo comparou Platt, isotônica e beta-calibração:
 - É análise de cenários, não custo-efetividade formal; o efeito de intervenção
   é assumido (5%, 10% ou 20%), não estimado.
 
+### Comparação com a literatura
+
+Foram selecionados 12 estudos (PubMed/Europe PMC, 2013–2026) com métodos e
+desfechos semelhantes. Modelos clínicos de UTI com NIHSS/exames reportam AUC
+de 0,86–0,91; modelos administrativos ou de registro, 0,71–0,82. Nosso AUC de
+0,678 e o externo de 0,628 ficam na faixa inferior, como esperado para dados
+de faturamento sem gravidade clínica. A comparação detalhada está em
+`07_literatura_externa/` e no material suplementar do evento.
+
 ### Robustez e validação externa
 
 - **Curva de decisão:** benefício líquido positivo até limiares de 0,40; no
@@ -178,5 +187,8 @@ número de hospitais.
 - `05_figuras/fig_ml_comparacao_modelos.png`
 - `05_figuras/fig_ml_recalibracao_protocolo.png`
 - `05_figuras/fig_ml_economia_custo_efetividade.png`
+- `05_figuras/fig_ml_validacao_externa_roc_calibracao.png`
+- `07_literatura_externa/estudos_comparacao.csv`
+- `07_literatura_externa/fig_benchmark_auc.png`
 - `05_figuras/fig_ml_mortalidade_desempenho.png`
 - `05_figuras/fig_ml_internacoes_demanda.png`

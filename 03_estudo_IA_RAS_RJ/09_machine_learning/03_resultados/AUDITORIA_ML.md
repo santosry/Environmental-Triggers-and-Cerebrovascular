@@ -66,6 +66,8 @@
 - Protocolo de recalibração local: Platt e beta-calibração tiveram Brier de 0,1446 no RJ; beta foi escolhida no ES (0,0876); inclinação entre 0,086 e 0,103 por ano.
 - Economia: custos deflacionados para dez/2024 (R$ 177,9 milhões); cenário base com 477 óbitos evitados, R$ 7,35 milhões de programa, R$ 15.390 por óbito evitado e 4,1% do custo da coorte.
 - Random Forest: AUC 0,654; Brier 0,142; figura comparativa com LightGBM, XGBoost, RF e EBM.
+- Comparação com a literatura: 12 estudos; AUC 0,86–0,91 em modelos clínicos de UTI, 0,71–0,82 em bases administrativas/registro; nosso AUC 0,678 e externo 0,628.
+- Material suplementar: 4 tabelas e 5 figuras, incluindo benchmark, recalibração, validação externa e economia.
 
 ## 10. Integridade
 - Arquivos com hash SHA-256 em `03_resultados/manifest_ml_sha256.csv`.

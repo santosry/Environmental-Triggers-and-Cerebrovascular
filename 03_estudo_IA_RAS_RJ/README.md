@@ -281,6 +281,7 @@ indicador tem pouco poder discriminante entre territórios.
 - **Recalibração local:** Platt e beta-calibração tiveram Brier de 0,1446 no RJ;
   beta foi escolhida no ES (0,0876); a inclinação ficou entre 0,086 e 0,103 por
   ano, mostrando que recalibrar melhora o Brier, mas não elimina a deriva.
+- **Comparação com a literatura:** 12 estudos no material suplementar; modelos clínicos de UTI reportam AUC de 0,86–0,91 e modelos administrativos/registro, 0,71–0,82; nosso AUC 0,678 e externo 0,628 são compatíveis com dados de faturamento sem gravidade clínica.
 - **Economia:** custos deflacionados para dez/2024 totalizaram R$ 177,9 milhões.
   No cenário base (top 20%, RRR de 10%), o programa custou R$ 7,35 milhões
   (4,1% do custo da coorte), com R$ 15.390 por óbito evitado. É análise de
