@@ -39,7 +39,7 @@ O manuscrito atende aos requisitos formais centrais da EPIDEMIO para artigo orig
 | Aprovação em comitê de ética | Atende | Não se aplica; dados secundários públicos e anonimizados |
 | Preprint | Atende | Não depositado |
 | Agradecimentos | Atende | CNPq |
-| Contribuições CRediT | Atende | Quatro autores descritos |
+| Contribuições CRediT | Atende | Quatro autores descritos integralmente em português |
 | Conflito de interesses | Atende | Declaração incluída na folha de rosto |
 | Originalidade e direitos autorais | Atende | Declaração incluída na folha de rosto |
 | Disponibilidade de dados e código | Atende | Seção nos Métodos, repositório, tag v1.1.0, manifesto SHA-256 |
@@ -48,7 +48,10 @@ O manuscrito atende aos requisitos formais centrais da EPIDEMIO para artigo orig
 | Seis primeiros autores seguidos de et al. | Atende | Formato aplicado nas referências com mais de seis autores |
 | Tabelas e figuras no final do DOCX | Atende | 3 tabelas e 4 figuras após as referências |
 | Parágrafos justificados com recuo de 1,25 cm | Atende | Corpo e resumos justificados; primeira linha com 1,25 cm |
-| Resumos separados do conteúdo | Atende | Quebra de página antes da Introdução |
+| Resumos separados do conteúdo | Atende | Quebra de página antes da Introdução; resumo sem recuo de primeira linha |
+| Subtítulos sem itálico | Atende | Títulos e subtítulos em negrito, sem itálico |
+| Ausência de travessão | Atende | Zero travessões e zero meias-riscas no texto e nas tabelas |
+| Conectivos textuais | Atende | Uso de adição, oposição, causa, conclusão, comparação, condição e exemplificação |
 | Numeração de páginas | Atende | Rodapé com campo PAGE; sem total de páginas |
 | Link do repositório na disponibilidade de dados | Atende | URL em texto simples na seção de Métodos |
 | Citações sobrescritas | Atende | Citações numéricas e intervalos convertidos em sobrescrito |
