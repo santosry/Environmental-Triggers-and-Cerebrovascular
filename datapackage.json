@@ -4,8 +4,8 @@
   "description": "Bases analíticas, scripts, tabelas e resultados da modelagem DLNM de exposições climáticas e doenças cardiovasculares e cerebrovasculares no Rio de Janeiro.",
   "version": "1.0.0",
   "created": "2026-11-30",
-  "homepage": "https://github.com/santosry/Environmental-Triggers-and-Cerebrovascular",
-  "repository": "https://github.com/santosry/Environmental-Triggers-and-Cerebrovascular",
+  "homepage": "https://github.com/santosry/gatilhos_ambientais_e_vasculares",
+  "repository": "https://github.com/santosry/gatilhos_ambientais_e_vasculares",
   "keywords": [
     "cardiovascular diseases",
     "cerebrovascular diseases",
@@ -135,5 +135,5 @@
   "integrity_relative": "02_DLNMs_RJ_cardiovascular/04_auditoria/manifest_sha256_relativo.csv",
   "manuscript_manifest": "Revista Brasileira de Epidemiologia/manifest_artefatos_sha256.csv",
   "softwareMetadata": "codemeta.json",
-  "identifier": "https://github.com/santosry/Environmental-Triggers-and-Cerebrovascular/tree/v1.0.0"
+  "identifier": "https://github.com/santosry/gatilhos_ambientais_e_vasculares/tree/v1.0.0"
 }

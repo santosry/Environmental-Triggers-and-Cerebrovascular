@@ -1,0 +1,37 @@
+# Log de robustez
+# O aviso de joblib ocorreu apenas no encerramento do processo, depois da gravação dos resultados.
+
+Comparação de modelos:
+           modelo      auc   pr_auc    brier  inclinacao
+     lightgbm_sdh 0.677711 0.312188 0.139675    0.033962
+      xgboost_sdh 0.677459 0.314191 0.139159    0.036420
+random_forest_sdh 0.654120 0.278991 0.141927    0.040805
+          ebm_sdh 0.665512 0.301747 0.140851    0.043654
+
+Sensibilidade clínica:
+     modelo      auc   pr_auc    brier  inclinacao
+    com_uti 0.735155 0.399096 0.133596    0.115935
+com_diagsec 0.713815 0.333028 0.139344    0.035322
+
+Missingness raça:
+raca_ausente     n  obitos  prevalencia  idade_media  volume_medio
+   informada 94083   16466     0.175016    65.947967   3366.952776
+     ausente 36847    8649     0.234727    64.291088   2817.642549
+
+Imputação raça (média):
+auc       0.677230
+pr_auc    0.311249
+brier     0.140199
+
+Custo-consequência:
+ decil     n  prob_media  obitos  custo_medio  custo_total  permanencia_media  share_custo
+     1 14004    0.048684     315  3327.822899  46602831.88          21.155741     0.230236
+     2  3875    0.069542     250  2783.528359  10786172.39          12.250839     0.053288
+     3  8840    0.093637     672  1964.862571  17369385.13          12.191063     0.085811
+     4  7912    0.134881     886  2185.892764  17294783.55           9.524393     0.085443
+     5 13623    0.175486    1944  2147.204833  29251371.44           9.985172     0.144513
+     6  3477    0.198007     601  1948.282505   6774178.27           7.837791     0.033467
+     7 10485    0.235855    1995  1980.240898  20762825.82           8.424988     0.102576
+     8  5771    0.251034    1147  2054.053970  11853945.46           8.919598     0.058563
+     9  8945    0.302675    2358  2253.559354  20158088.42           8.986473     0.099589
+    10  7333    0.487304    2870  2940.092153  21559695.76          10.233602     0.106513

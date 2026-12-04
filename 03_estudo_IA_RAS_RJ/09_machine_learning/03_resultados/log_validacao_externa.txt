@@ -1,0 +1,7 @@
+           modelo                         conjunto     n  eventos  prevalencia      auc   pr_auc    brier  intercepto  inclinacao
+      so_paciente                     RJ 2022-2024 71623    12902     0.180138 0.627882 0.268696 0.144640    0.310363    0.091439
+      so_paciente                     ES 2022-2024 18631     1952     0.104772 0.628025 0.173341 0.107863    0.176659    0.050858
+      so_paciente ES 2023-2024 (recalibrado local) 12501     1250     0.099992 0.634430 0.176174 0.087769    0.275452    0.080320
+paciente_hospital                     RJ 2022-2024 71623    12902     0.180138 0.675455 0.307754 0.140561    0.253933    0.047373
+paciente_hospital                     ES 2022-2024 18631     1952     0.104772 0.582398 0.149160 0.127267    0.127115    0.016128
+paciente_hospital ES 2023-2024 (recalibrado local) 12501     1250     0.099992 0.595335 0.142949 0.088747    0.152205    0.024008

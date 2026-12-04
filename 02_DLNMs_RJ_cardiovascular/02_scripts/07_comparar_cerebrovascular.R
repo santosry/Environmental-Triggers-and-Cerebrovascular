@@ -314,10 +314,10 @@ p1 <- ggplot2::ggplot(
   ggplot2::scale_y_continuous(trans = "log",
                               labels = scales::number_format(accuracy = 0.01,
                                                              decimal.mark = ",")) +
-  ggplot2::scale_color_manual(values = c(Cardiovascular = "#C43E3E",
-                                         Cerebrovascular = "#2A6F97")) +
-  ggplot2::scale_fill_manual(values = c(Cardiovascular = "#C43E3E",
-                                        Cerebrovascular = "#2A6F97")) +
+  ggplot2::scale_color_manual(values = c(Cardiovascular = "#FDE725",
+                                         Cerebrovascular = "#3B528B")) +
+  ggplot2::scale_fill_manual(values = c(Cardiovascular = "#FDE725",
+                                        Cerebrovascular = "#3B528B")) +
   ggplot2::labs(
     title = "Curvas exposição-resposta comparáveis: cardiovascular vs. cerebrovascular",
     subtitle = paste0("Metropolitana I — temperatura média — RR relativo ao P50 ",
@@ -376,10 +376,10 @@ p2 <- ggplot2::ggplot(
   ggplot2::geom_line(linewidth = 0.8) +
   ggplot2::geom_hline(yintercept = 1, linetype = "dashed", color = "gray45") +
   ggplot2::facet_grid(percentil ~ desfecho_rotulo, scales = "free_y") +
-  ggplot2::scale_color_manual(values = c(Cardiovascular = "#C43E3E",
-                                         Cerebrovascular = "#2A6F97")) +
-  ggplot2::scale_fill_manual(values = c(Cardiovascular = "#C43E3E",
-                                        Cerebrovascular = "#2A6F97")) +
+  ggplot2::scale_color_manual(values = c(Cardiovascular = "#FDE725",
+                                         Cerebrovascular = "#3B528B")) +
+  ggplot2::scale_fill_manual(values = c(Cardiovascular = "#FDE725",
+                                        Cerebrovascular = "#3B528B")) +
   ggplot2::labs(
     title = "Curvas lag-resposta comparáveis: cardiovascular vs. cerebrovascular",
     subtitle = paste0("Metropolitana I — temperatura média — RR relativo ao P50 ",

@@ -6,9 +6,9 @@
   "version": "1.0.0",
   "datePublished": "2026-11-30",
   "dateModified": "2026-11-30",
-  "identifier": "https://github.com/santosry/Environmental-Triggers-and-Cerebrovascular/tree/v1.0.0",
-  "codeRepository": "https://github.com/santosry/Environmental-Triggers-and-Cerebrovascular",
-  "readme": "https://github.com/santosry/Environmental-Triggers-and-Cerebrovascular/blob/main/README.md",
+  "identifier": "https://github.com/santosry/gatilhos_ambientais_e_vasculares/tree/v1.0.0",
+  "codeRepository": "https://github.com/santosry/gatilhos_ambientais_e_vasculares",
+  "readme": "https://github.com/santosry/gatilhos_ambientais_e_vasculares/blob/main/README.md",
   "license": "https://opensource.org/licenses/MIT",
   "applicationCategory": "Research",
   "developmentStatus": "active",
@@ -85,7 +85,7 @@
     "name": "Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq)",
     "identifier": "170192/2026-1"
   },
-  "citation": "https://github.com/santosry/Environmental-Triggers-and-Cerebrovascular/blob/main/CITATION.cff",
+  "citation": "https://github.com/santosry/gatilhos_ambientais_e_vasculares/blob/main/CITATION.cff",
   "softwareRequirements": [
     "R >= 4.6",
     "dlnm 2.4.10",

@@ -54,8 +54,8 @@ Cada frente ataca a pergunta com um desenho próprio:
   não cerebrovasculares** e realiza a **comparação formal** entre os dois grupos;
 - a Frente **03** descreve a **morbimortalidade cerebrovascular e a rede
   assistencial** (estudo ecológico + modelo logístico multinível);
-- o **Anexo 04** explora a estrutura das variáveis com técnicas não
-  supervisionadas de aprendizado de máquina.
+- a Frente **03** também desenvolve modelos de **IA explicável** (LightGBM + SHAP)
+  para predição de óbito hospitalar e demanda de internações.
 
 ### English abstract
 
@@ -66,8 +66,8 @@ of cardiovascular and cerebrovascular diseases in Rio de Janeiro, Brazil. Front
 cardiovascular outcomes (ICD-10 I00–I59 and I70–I99) and formally compares the
 exposure–lag–response surfaces between the two disease groups; Front 03 is an
 ecological time-series study with multilevel modelling of in-hospital mortality
-and analysis of the SUS health-care network; Annex 04 explores variable structure
-with unsupervised machine learning.*
+and analysis of the SUS health-care network; Front 03 also develops explainable AI
+models (LightGBM + SHAP) for in-hospital mortality and admission demand.*
 
 ---
 
@@ -121,7 +121,7 @@ formalmente os padrões de associação com os desfechos cerebrovasculares.
 
 ### 03 — Vulnerabilidade climática e RAS
 
-📁 **[`03_estudo_RAS_RJ/`](03_estudo_RAS_RJ/README.md)**
+📁 **[`03_estudo_IA_RAS_RJ/`](03_estudo_IA_RAS_RJ/README.md)**
 
 Estudo ecológico de séries temporais (2010–2024) com modelagem logística
 multinível da mortalidade intra-hospitalar cerebrovascular e análise territorial.
@@ -135,17 +135,19 @@ multinível da mortalidade intra-hospitalar cerebrovascular e análise territori
 - Índice de **Swaroop-Uemura**, tendências de **Mann-Kendall**, custos
   deflacionados pelo **IPCA** e concentração assistencial por **CNES**.
 
-### Anexo — exploração de variáveis com ML
+### Machine learning — Frente 03
 
-📁 **[`04_machine_learning/`](04_machine_learning/README.md)**
+📁 **[`03_estudo_IA_RAS_RJ/09_machine_learning/`](03_estudo_IA_RAS_RJ/09_machine_learning/README.md)**
 
-Anexo metodológico separado das frentes principais. Explora a estrutura, os
-padrões e as associações entre as variáveis da coorte com técnicas **não
-supervisionadas** (FAMD/MCA, clustering, regras de associação e estabilidade).
+A Frente 03 passou a incluir modelos supervisionados de **IA explicável** para
+predição de óbito hospitalar e de demanda mensal de internações. O desenho usa
+validação temporal, validação cruzada agrupada por hospital, LightGBM, SHAP,
+calibração, auditoria de equidade e model cards.
 
-**Não é um estudo de predição:** não há treino/teste, AUC, calibração, curva de
-decisão ou model card. O plano completo está em
-[`04_machine_learning/PLANO_EXPLORACAO_ML.md`](04_machine_learning/PLANO_EXPLORACAO_ML.md).
+- **Óbito hospitalar:** ajuste 2014–2020, calibração 2021, teste 2022–2024.
+- **Demanda de internações:** painel região × mês, treino 2015–2021, teste 2022–2024.
+- **Governança:** TRIPOD+AI, PROBAST+AI, FUTURE-AI, prevenção de vazamento,
+  model cards, auditoria e manifesto SHA-256.
 
 > **Revisão sistemática:** a antiga frente de revisão sistemática e meta-análise
 > não está presente neste checkout. O material histórico permanece no histórico
@@ -181,7 +183,7 @@ DLNM/                                    # raiz do monorepo
 │   ├── 04_auditoria/                    # auditoria, benchmark, manifesto SHA-256
 │   └── 05_documentacao/                 # notas metodológicas
 │
-├── 03_estudo_RAS_RJ/                    # Frente 3 — estudo ecológico + GLMM + RAS
+├── 03_estudo_IA_RAS_RJ/                 # Frente 3 — estudo ecológico + GLMM + IA
 │   ├── README.md
 │   ├── 01_dados/
 │   ├── 02_scripts/
@@ -190,20 +192,18 @@ DLNM/                                    # raiz do monorepo
 │   ├── 05_tabelas/
 │   ├── 06_figuras/
 │   ├── 07_literatura/
+│   ├── 08_manuscrito/
+│   ├── 09_machine_learning/             # IA: óbito e demanda, SHAP, model cards
+│   │   ├── 01_dados/
+│   │   ├── 02_scripts/
+│   │   ├── 03_resultados/
+│   │   ├── 04_tabelas/
+│   │   ├── 05_figuras/
+│   │   └── 06_relatorios/
 │   ├── 10_auditoria/
 │   ├── 11_reprodutibilidade/
 │   ├── 12_relatorios/
 │   └── 13_documentos_referencia/
-│
-├── 04_machine_learning/                 # Anexo — exploração de variáveis
-│   ├── README.md
-│   ├── PLANO_EXPLORACAO_ML.md
-│   ├── 01_dados/
-│   ├── 02_scripts/
-│   ├── 03_resultados/
-│   ├── 04_tabelas/
-│   ├── 05_figuras/
-│   └── 06_relatorios/
 │
 ├── .gitignore
 ├── CITATION.cff
@@ -308,12 +308,16 @@ modelo agrupado); há gradiente regional favorável ao interior (ex.: OR ajustad
 | 01 | Modelagem de séries temporais | **DLNM** (clima × DCV cerebrovasculares), defasagens, FDR, AUC de excesso de RR, validação bayesiana hierárquica, *case-crossover* |
 | 02 | Modelagem de séries temporais + comparação | **DLNM** (clima × doenças cardiovasculares não cerebrovasculares), mesma especificação da Frente 01; **contrastes P50**, **teste formal de interação** em modelo empilhado com vcov clusterizada por data; FDR; sensibilidade de lag, pandemia, dow e df; **superfícies 3D** |
 | 03 | Estudo ecológico (2010–2024) | **GLMM logístico de 3 níveis** (`glmmTMB`, conferido em `lme4`), VPC/ICC, MOR, **FDR (BH)**, 18 cenários de robustez, **Mann-Kendall**, **Cochran-Armitage**, **Kruskal-Wallis/Dunn**, **Swaroop-Uemura**, deflação por **IPCA**, concentração por CNES |
-| Anexo 04 | Exploração não supervisionada | FAMD/MCA, clustering, regras de associação, estabilidade |
+| 03 — IA | Predição e explainability | **LightGBM + SHAP**, validação temporal, GroupKFold por CNES, calibração, auditoria de equidade, model cards, TRIPOD+AI/PROBAST+AI/FUTURE-AI |
 
 **Ética:** dados secundários, agregados/anonimizados e de domínio público
 (Resolução CNS 510/2016 — dispensa de CEP), em conformidade com a LGPD.
 
 ---
+
+## Padrão de figuras
+
+Todas as figuras dos estudos deste repositório usam a paleta **viridis**, conforme o padrão descrito em [`PADRAO_FIGURAS_VIRIDIS.md`](PADRAO_FIGURAS_VIRIDIS.md).
 
 ## Reprodutibilidade
 
@@ -346,7 +350,7 @@ Rscript 02_scripts/13_sensibilidade_pm25.R
 Rscript 02_scripts/11_validar_benchmark.R
 
 # Frente 03 — pipeline GLMM
-cd ../03_estudo_RAS_RJ
+cd ../03_estudo_IA_RAS_RJ
 Rscript 02_scripts/01_baixar_microdatasus.R   # aquisição (~38 min)
 Rscript 02_scripts/02_montar_coorte.R         # coorte
 Rscript 02_scripts/05_glmm_principal.R        # GLMM + FDR (~3 min)
@@ -373,7 +377,7 @@ Sugere-se citar a versão do repositório e, quando disponível, o artigo:
 > implicações para a organização da Rede de Atenção à Saúde.** Repositório de
 > pesquisa, versão 1.0.0, 2026.
 > Versão 1.0.0, tag `v1.0.0`, commit `fdd2c42`. Disponível em:
-> <https://github.com/santosry/Environmental-Triggers-and-Cerebrovascular>.
+> <https://github.com/santosry/gatilhos_ambientais_e_vasculares>.
 
 > **Nota:** o repositório ainda não possui DOI persistente. Ao reutilizar os
 > dados derivados, cite também as fontes originais (DATASUS, IBGE, INMET e

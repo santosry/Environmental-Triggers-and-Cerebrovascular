@@ -39,7 +39,7 @@ if (nzchar(.env_root)) {
 MONOREPO_ROOT <- normalizePath(file.path(PROJECT_ROOT, ".."),
                                winslash = "/", mustWork = TRUE)
 CEREBRO_ROOT  <- file.path(MONOREPO_ROOT, "01_DLNMs_RJ_cerebrovascular")
-ESTUDO_RAS_ROOT <- file.path(MONOREPO_ROOT, "03_estudo_RAS_RJ")
+ESTUDO_RAS_ROOT <- file.path(MONOREPO_ROOT, "03_estudo_IA_RAS_RJ")
 
 # Semente e opções
 SEED <- 20260619

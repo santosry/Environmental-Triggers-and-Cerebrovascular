@@ -1,0 +1,96 @@
+{
+  "random_state": 20261203,
+  "features_paciente": [
+    "idade_anos",
+    "sexo",
+    "raca_cor",
+    "cid4",
+    "car_int",
+    "fluxo_inter",
+    "pandemia"
+  ],
+  "features_completas": [
+    "idade_anos",
+    "sexo",
+    "raca_cor",
+    "cid4",
+    "car_int",
+    "fluxo_inter",
+    "pandemia",
+    "regiao_saude",
+    "nat_jur_lab",
+    "complex_lab",
+    "log_hospital_volume"
+  ],
+  "features_sdh": [
+    "idade_anos",
+    "sexo",
+    "raca_cor",
+    "cid4",
+    "car_int",
+    "fluxo_inter",
+    "pandemia",
+    "regiao_saude",
+    "nat_jur_lab",
+    "complex_lab",
+    "log_hospital_volume",
+    "alfabetizacao_2022",
+    "log_renda_media",
+    "log_renda_mediana",
+    "log_densidade"
+  ],
+  "categoricas_paciente": [
+    "sexo",
+    "raca_cor",
+    "cid4",
+    "car_int"
+  ],
+  "categoricas_completas": [
+    "sexo",
+    "raca_cor",
+    "cid4",
+    "car_int",
+    "regiao_saude",
+    "nat_jur_lab",
+    "complex_lab"
+  ],
+  "ajuste": "2014-2020",
+  "calibracao": "2021",
+  "teste": "2022-2024",
+  "validacao_cruzada": "GroupKFold(5) por CNES",
+  "hiperparametros": {
+    "num_leaves": 15,
+    "learning_rate": 0.03,
+    "n_estimators": 400,
+    "min_child_samples": 100
+  },
+  "calibracao_escolhida": {
+    "logistica": {
+      "metodo": "nenhum"
+    },
+    "lgbm_paciente_calibrado": {
+      "brier_cv_platt": 0.15839951046492728,
+      "brier_cv_isotonic": 0.15840709774119105,
+      "escolhido": "platt"
+    },
+    "lgbm_completo_calibrado": {
+      "brier_cv_platt": 0.1538071159292787,
+      "brier_cv_isotonic": 0.1536870745504682,
+      "escolhido": "isotonic"
+    },
+    "lgbm_completo_sdh_calibrado": {
+      "brier_cv_platt": 0.15401917733632464,
+      "brier_cv_isotonic": 0.15377182971329417,
+      "escolhido": "isotonic"
+    }
+  },
+  "versoes": {
+    "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+    "plataforma": "Windows-11-10.0.26340-SP0",
+    "pandas": "2.3.3",
+    "numpy": "2.4.6",
+    "sklearn": "1.9.0",
+    "lightgbm": "4.7.0",
+    "shap": "0.54.1"
+  }
+}

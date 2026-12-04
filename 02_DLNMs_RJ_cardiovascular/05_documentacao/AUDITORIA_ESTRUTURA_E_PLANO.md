@@ -9,8 +9,7 @@
   estavam nessa pasta; estavam no repositório irmão
   `exposome-cerebrovascular-rj` (módulos `R/dlnm_models.R`,
   `R/preprocessing.R`, `R/exposure_processing.R`, `config/config.R`).
-- `03_estudo_RAS_RJ/` (à época `02_estudo_RAS_RJ`): estudo ecológico + GLMM.
-- `04_machine_learning/` (à época `04_machine_learning_exploratorio`): anexo.
+- `03_estudo_IA_RAS_RJ/`: estudo ecológico + GLMM + machine learning aplicado.
 - `README.md`: visão do monorepo.
 
 ### 1.2 Dados disponíveis

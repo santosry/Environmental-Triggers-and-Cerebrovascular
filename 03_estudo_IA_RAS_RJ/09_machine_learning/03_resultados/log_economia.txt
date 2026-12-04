@@ -1,0 +1,37 @@
+CUSTOS DEFLACIONADOS
+    n  obitos  custo_corrente_total  custo_deflacionado_total  custo_deflacionado_medio  custo_deflacionado_mediano  ano_referencia
+71623   12902          167000318.44              1.778783e+08               2483.536101                  806.406881            2024
+
+CENARIO BASE
+                                          0
+q                              2.000000e-01
+rrr                            1.000000e-01
+custo_auditoria_paciente       5.000000e+02
+manutencao_ano                 1.000000e+05
+implantacao                    2.500000e+05
+anos_vida_por_obito            1.000000e+01
+n                              7.162300e+04
+n_auditados                    1.432500e+04
+obitos_total                   1.290200e+04
+obitos_no_alvo                 4.773000e+03
+obitos_esperados_aleatorio     2.580400e+03
+obitos_adicionais_detectados   2.192600e+03
+obitos_evitados                4.773000e+02
+custo_programa                 7.345833e+06
+custo_por_obito_evitado        1.539039e+04
+custo_por_ano_de_vida          1.539039e+03
+icer_vs_auditoria_aleatoria    8.361458e+02
+percentual_custo_total_coorte  4.129696e-02
+fracao_obitos_capturados       3.699426e-01
+
+CENARIOS
+  q  rrr  obitos_no_alvo  obitos_evitados  custo_programa  custo_por_obito_evitado  custo_por_ano_de_vida  icer_vs_auditoria_aleatoria  percentual_custo_total_coorte
+0.1 0.05          2828.0           141.40    3.764333e+06             26621.876473            2662.187647                  2384.358608                       0.021162
+0.1 0.10          2828.0           282.80    3.764333e+06             13310.938237            1331.093824                  1192.179304                       0.021162
+0.1 0.20          2828.0           565.60    3.764333e+06              6655.469118             665.546912                   596.089652                       0.021162
+0.2 0.05          4773.0           238.65    7.345833e+06             30780.780781            3078.078078                  1672.291648                       0.041297
+0.2 0.10          4773.0           477.30    7.345833e+06             15390.390390            1539.039039                   836.145824                       0.041297
+0.2 0.20          4773.0           954.60    7.345833e+06              7695.195195             769.519520                   418.072912                       0.041297
+0.3 0.05          6320.0           316.00    1.092683e+07             34578.586498            3457.858650                  1496.965243                       0.061429
+0.3 0.10          6320.0           632.00    1.092683e+07             17289.293249            1728.929325                   748.482622                       0.061429
+0.3 0.20          6320.0          1264.00    1.092683e+07              8644.646624             864.464662                   374.241311                       0.061429

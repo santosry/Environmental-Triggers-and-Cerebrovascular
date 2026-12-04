@@ -1,0 +1,15 @@
+coorte    metodo  brier_cv    brier  intercepto  inclinacao metodo_escolhido
+    RJ     platt  0.158400 0.144640    0.310363    0.091439            platt
+    RJ isotonica  0.158407 0.144918    0.261088    0.055861            platt
+    RJ      beta  0.158425 0.144625    0.313652    0.093890            platt
+    ES     platt  0.099675 0.087769    0.275452    0.080320             beta
+    ES isotonica  0.099764 0.087410    0.247066    0.066655             beta
+    ES      beta  0.099669 0.087643    0.304221    0.093865             beta
+
+Periodos:
+coorte  periodo    brier  inclinacao
+    RJ   2022.0 0.149290    0.103285
+    RJ   2023.0 0.142649    0.085871
+    RJ   2024.0 0.142114    0.085969
+    ES   2023.0 0.091891    0.086461
+    ES   2024.0 0.083321    0.102942

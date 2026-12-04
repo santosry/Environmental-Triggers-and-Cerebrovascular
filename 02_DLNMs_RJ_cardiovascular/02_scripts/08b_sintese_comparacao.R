@@ -137,7 +137,7 @@ p <- ggplot2::ggplot(
   ggplot2::geom_text(ggplot2::aes(label = sig), vjust = 0.75, size = 4) +
   ggplot2::facet_grid(exposicao_rotulo ~ rotulo_par) +
   ggplot2::scale_fill_gradient2(
-    low = "#2A6F97", mid = "white", high = "#C43E3E", midpoint = 0,
+    low = "#3B528B", mid = "white", high = "#FDE725", midpoint = 0,
     labels = scales::number_format(accuracy = 0.1, decimal.mark = ",")
   ) +
   ggplot2::labs(

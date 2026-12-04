@@ -96,8 +96,8 @@ for (outc in outcomes_plot) {
     ) +
       ggplot2::geom_ribbon(ggplot2::aes(ymin = rr_rel_low,
                                         ymax = rr_rel_high),
-                           fill = "#2A6F97", alpha = 0.15) +
-      ggplot2::geom_line(color = "#2A6F97", linewidth = 0.7) +
+                           fill = "#3B528B", alpha = 0.15) +
+      ggplot2::geom_line(color = "#3B528B", linewidth = 0.7) +
       ggplot2::geom_hline(yintercept = 1, linetype = "dashed",
                           color = "gray45") +
       ggplot2::facet_wrap(~macro_regiao, scales = "free_x", ncol = 3) +
@@ -171,8 +171,8 @@ for (outc in outcomes_lag) {
         labels = scales::number_format(accuracy = 0.01, decimal.mark = ",")
       ) +
       ggplot2::coord_cartesian(ylim = c(0.5, 3)) +
-      ggplot2::scale_color_manual(values = c(P01 = "#2A6F97", P99 = "#C43E3E")) +
-      ggplot2::scale_fill_manual(values = c(P01 = "#2A6F97", P99 = "#C43E3E")) +
+      ggplot2::scale_color_manual(values = c(P01 = "#3B528B", P99 = "#FDE725")) +
+      ggplot2::scale_fill_manual(values = c(P01 = "#3B528B", P99 = "#FDE725")) +
       ggplot2::labs(
         title = paste0("Lag-resposta: ", rotulo_desfecho(outc)),
         subtitle = paste0(rotulo_exposicao(expo),
@@ -224,7 +224,7 @@ for (i in seq_len(nrow(top_modelos))) {
   ) +
     ggplot2::geom_tile() +
     ggplot2::scale_fill_gradient2(
-      low = "#2A6F97", mid = "white", high = "#C43E3E", midpoint = 0,
+      low = "#3B528B", mid = "white", high = "#FDE725", midpoint = 0,
       limits = c(-0.7, 0.7), oob = scales::squish,
       labels = scales::number_format(accuracy = 0.1, decimal.mark = ",")
     ) +
@@ -261,7 +261,7 @@ for (i in seq_len(nrow(top_modelos))) {
     y = sort(unique(d$lag)),
     z = t(z),
     type = "surface",
-    colorscale = list(c(0, "#2A6F97"), c(0.5, "#F7F7F7"), c(1, "#C43E3E")),
+    colorscale = list(c(0, "#3B528B"), c(0.5, "#F7F7F7"), c(1, "#FDE725")),
     contours = list(z = list(show = TRUE, project = list(z = TRUE)))
   ) |>
     plotly::layout(
@@ -321,7 +321,7 @@ p_forest <- ggplot2::ggplot(
   ggplot2::scale_x_log10(
     labels = scales::number_format(accuracy = 0.1, decimal.mark = ",")
   ) +
-  ggplot2::scale_color_manual(values = c(P01 = "#2A6F97", P99 = "#C43E3E")) +
+  ggplot2::scale_color_manual(values = c(P01 = "#3B528B", P99 = "#FDE725")) +
   ggplot2::labs(
     title = "Resultados cardiovasculares priorizados (FDR < 0,05)",
     subtitle = "RR em P01 e P99 (centrado no MMT); forma = categoria de robustez",
@@ -347,8 +347,8 @@ p_auc <- auc |>
   ggplot2::ggplot(ggplot2::aes(x = auc_excesso_rr, y = rotulo,
                                fill = exposicao)) +
   ggplot2::geom_col(width = 0.7) +
-  ggplot2::scale_fill_manual(values = c(temp_med = "#C43E3E",
-                                        ur_med = "#2A6F97")) +
+  ggplot2::scale_fill_manual(values = c(temp_med = "#FDE725",
+                                        ur_med = "#3B528B")) +
   ggplot2::labs(
     title = "Top 25 modelos por AUC de excesso de RR",
     subtitle = "AUC do excesso de RR ao longo da faixa de exposição",
@@ -431,8 +431,8 @@ p_diag <- ggplot2::ggplot(
   diag,
   ggplot2::aes(x = dispersao)
 ) +
-  ggplot2::geom_histogram(bins = 30, fill = "#2A6F97", color = "white") +
-  ggplot2::geom_vline(xintercept = 3, linetype = "dashed", color = "#C43E3E") +
+  ggplot2::geom_histogram(bins = 30, fill = "#3B528B", color = "white") +
+  ggplot2::geom_vline(xintercept = 3, linetype = "dashed", color = "#FDE725") +
   ggplot2::labs(
     title = "Distribuição da dispersão dos modelos Quasi-Poisson",
     subtitle = "Linha tracejada: limiar de 3 para fallback binomial negativa",

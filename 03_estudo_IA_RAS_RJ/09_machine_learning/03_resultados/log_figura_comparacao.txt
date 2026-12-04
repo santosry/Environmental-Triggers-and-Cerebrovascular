@@ -1,0 +1,8 @@
+# Log da figura comparativa
+# O aviso de joblib ocorreu no encerramento, apos a gravacao da figura.
+
+             modelo metodo_calibracao      auc    brier
+     LightGBM + SDH         isotonica 0.677711 0.139675
+      XGBoost + SDH         isotonica 0.677459 0.139159
+Random Forest + SDH         isotonica 0.654120 0.141927
+          EBM + SDH         isotonica 0.665512 0.140851

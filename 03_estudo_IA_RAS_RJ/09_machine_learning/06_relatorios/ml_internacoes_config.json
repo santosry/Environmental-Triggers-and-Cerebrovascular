@@ -1,0 +1,30 @@
+{
+  "random_state": 20261203,
+  "features": [
+    "regiao_saude",
+    "mes_sin",
+    "mes_cos",
+    "log_populacao",
+    "hospitais_lag1",
+    "taxa_lag1",
+    "taxa_ma3",
+    "taxa_lag12",
+    "taxa_ma12",
+    "pandemia"
+  ],
+  "categoricas": [
+    "regiao_saude"
+  ],
+  "treino": "2015-2021",
+  "teste": "2022-2024",
+  "alvo": "log1p(taxa_internacao por 100 mil)",
+  "versoes": {
+    "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+    "plataforma": "Windows-11-10.0.26340-SP0",
+    "pandas": "2.3.3",
+    "numpy": "2.4.6",
+    "sklearn": "1.9.0",
+    "lightgbm": "4.7.0",
+    "shap": "0.54.1"
+  }
+}
