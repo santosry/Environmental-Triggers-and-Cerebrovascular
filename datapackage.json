@@ -2,8 +2,8 @@
   "name": "dlnm-rj-cardio-cerebro",
   "title": "Environmental Triggers and Cardiovascular and Cerebrovascular Diseases in Rio de Janeiro",
   "description": "Bases analíticas, scripts, tabelas e resultados da modelagem DLNM de exposições climáticas e doenças cardiovasculares e cerebrovasculares no Rio de Janeiro.",
-  "version": "1.0.0",
-  "created": "2026-11-30",
+  "version": "1.1.0",
+  "created": "2026-12-04",
   "homepage": "https://github.com/santosry/gatilhos_ambientais_e_vasculares",
   "repository": "https://github.com/santosry/gatilhos_ambientais_e_vasculares",
   "keywords": [
@@ -135,5 +135,5 @@
   "integrity_relative": "02_DLNMs_RJ_cardiovascular/04_auditoria/manifest_sha256_relativo.csv",
   "manuscript_manifest": "Revista Brasileira de Epidemiologia/manifest_artefatos_sha256.csv",
   "softwareMetadata": "codemeta.json",
-  "identifier": "https://github.com/santosry/gatilhos_ambientais_e_vasculares/tree/v1.0.0"
+  "identifier": "https://github.com/santosry/gatilhos_ambientais_e_vasculares/tree/v1.1.0"
 }

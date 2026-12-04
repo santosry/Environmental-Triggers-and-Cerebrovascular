@@ -1,0 +1,141 @@
+2026-12-04 10:07:54 [INFO] Configuração carregada 
+2026-12-04 10:07:54 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/01_DLNMs_RJ_cerebrovascular 
+2026-12-04 10:07:54 [INFO] Período principal:  2010-2024 
+2026-12-04 10:07:54 [INFO] Referência: MMT | HAC:  TRUE  | lag_max:  14 
+2026-12-04 10:07:54 [INFO] Lendo base analítica 
+2026-12-04 10:07:54 [INFO] Linhas 2010–2024:  49311  | óbitos SIM:  147259 
+2026-12-04 10:07:55 [INFO] Combinações a ajustar:  128 
+2026-12-04 10:07:56 [INFO] Ajustando  1 / 128 :  baia_da_ilha_grande_internacoes_i60_i69_temp_med 
+2026-12-04 10:08:10 [INFO] Ajustando  2 / 128 :  baia_da_ilha_grande_internacoes_i60_i69_ur_med 
+2026-12-04 10:08:27 [INFO] Ajustando  3 / 128 :  baia_da_ilha_grande_obitos_i60_i69_temp_med 
+2026-12-04 10:08:45 [INFO] Ajustando  4 / 128 :  baia_da_ilha_grande_obitos_i60_i69_ur_med 
+2026-12-04 10:09:06 [INFO] Ajustando  5 / 128 :  baia_da_ilha_grande_internacoes_i60_i64_temp_med 
+2026-12-04 10:09:21 [INFO] Ajustando  6 / 128 :  baia_da_ilha_grande_internacoes_i60_i64_ur_med 
+2026-12-04 10:09:31 [INFO] Ajustando  7 / 128 :  baia_da_ilha_grande_obitos_i60_i64_temp_med 
+2026-12-04 10:09:43 [INFO] Ajustando  8 / 128 :  baia_da_ilha_grande_obitos_i60_i64_ur_med 
+2026-12-04 10:09:55 [INFO] Ajustando  9 / 128 :  baia_da_ilha_grande_internacoes_i60_i62_temp_med 
+2026-12-04 10:10:04 [INFO] Ajustando  10 / 128 :  baia_da_ilha_grande_internacoes_i60_i62_ur_med 
+2026-12-04 10:10:17 [INFO] Ajustando  11 / 128 :  baia_da_ilha_grande_obitos_i60_i62_temp_med 
+2026-12-04 10:10:32 [INFO] Ajustando  12 / 128 :  baia_da_ilha_grande_obitos_i60_i62_ur_med 
+2026-12-04 10:10:41 [INFO] Ajustando  13 / 128 :  baia_da_ilha_grande_internacoes_i63_temp_med 
+2026-12-04 10:10:52 [INFO] Ajustando  14 / 128 :  baia_da_ilha_grande_internacoes_i63_ur_med 
+2026-12-04 10:11:20 [INFO] Ajustando  15 / 128 :  baia_da_ilha_grande_obitos_i63_temp_med 
+2026-12-04 10:11:20 [INFO] Ajustando  16 / 128 :  baia_da_ilha_grande_obitos_i63_ur_med 
+2026-12-04 10:11:20 [INFO] Ajustando  17 / 128 :  baixada_litoranea_internacoes_i60_i69_temp_med 
+2026-12-04 10:11:37 [INFO] Ajustando  18 / 128 :  baixada_litoranea_internacoes_i60_i69_ur_med 
+2026-12-04 10:11:48 [INFO] Ajustando  19 / 128 :  baixada_litoranea_obitos_i60_i69_temp_med 
+2026-12-04 10:12:01 [INFO] Ajustando  20 / 128 :  baixada_litoranea_obitos_i60_i69_ur_med 
+2026-12-04 10:12:11 [INFO] Ajustando  21 / 128 :  baixada_litoranea_internacoes_i60_i64_temp_med 
+2026-12-04 10:12:19 [INFO] Ajustando  22 / 128 :  baixada_litoranea_internacoes_i60_i64_ur_med 
+2026-12-04 10:12:26 [INFO] Ajustando  23 / 128 :  baixada_litoranea_obitos_i60_i64_temp_med 
+2026-12-04 10:12:33 [INFO] Ajustando  24 / 128 :  baixada_litoranea_obitos_i60_i64_ur_med 
+2026-12-04 10:12:41 [INFO] Ajustando  25 / 128 :  baixada_litoranea_internacoes_i60_i62_temp_med 
+2026-12-04 10:12:48 [INFO] Ajustando  26 / 128 :  baixada_litoranea_internacoes_i60_i62_ur_med 
+2026-12-04 10:13:00 [INFO] Ajustando  27 / 128 :  baixada_litoranea_obitos_i60_i62_temp_med 
+2026-12-04 10:13:08 [INFO] Ajustando  28 / 128 :  baixada_litoranea_obitos_i60_i62_ur_med 
+2026-12-04 10:13:15 [INFO] Ajustando  29 / 128 :  baixada_litoranea_obitos_i63_ur_med 
+2026-12-04 10:13:15 [INFO] Ajustando  30 / 128 :  centro_sul_internacoes_i60_i69_temp_med 
+2026-12-04 10:13:23 [INFO] Ajustando  31 / 128 :  centro_sul_internacoes_i60_i69_ur_med 
+2026-12-04 10:13:29 [INFO] Ajustando  32 / 128 :  centro_sul_obitos_i60_i69_temp_med 
+2026-12-04 10:13:37 [INFO] Ajustando  33 / 128 :  centro_sul_obitos_i60_i69_ur_med 
+2026-12-04 10:13:46 [INFO] Ajustando  34 / 128 :  centro_sul_internacoes_i60_i64_temp_med 
+2026-12-04 10:13:58 [INFO] Ajustando  35 / 128 :  centro_sul_internacoes_i60_i64_ur_med 
+2026-12-04 10:14:07 [INFO] Ajustando  36 / 128 :  centro_sul_obitos_i60_i64_temp_med 
+2026-12-04 10:14:15 [INFO] Ajustando  37 / 128 :  centro_sul_obitos_i60_i64_ur_med 
+2026-12-04 10:14:22 [INFO] Ajustando  38 / 128 :  centro_sul_internacoes_i60_i62_temp_med 
+2026-12-04 10:14:27 [INFO] Ajustando  39 / 128 :  centro_sul_internacoes_i60_i62_ur_med 
+2026-12-04 10:14:29 [INFO] Ajustando  40 / 128 :  centro_sul_obitos_i60_i62_temp_med 
+2026-12-04 10:14:33 [INFO] Ajustando  41 / 128 :  centro_sul_obitos_i60_i62_ur_med 
+2026-12-04 10:14:37 [INFO] Ajustando  42 / 128 :  centro_sul_internacoes_i63_temp_med 
+2026-12-04 10:14:46 [INFO] Ajustando  43 / 128 :  centro_sul_internacoes_i63_ur_med 
+2026-12-04 10:14:53 [INFO] Ajustando  44 / 128 :  centro_sul_obitos_i63_ur_med 
+2026-12-04 10:14:53 [INFO] Ajustando  45 / 128 :  medio_paraiba_internacoes_i60_i69_temp_med 
+2026-12-04 10:14:59 [INFO] Ajustando  46 / 128 :  medio_paraiba_internacoes_i60_i69_ur_med 
+2026-12-04 10:15:05 [INFO] Ajustando  47 / 128 :  medio_paraiba_obitos_i60_i69_temp_med 
+2026-12-04 10:15:07 [INFO] Ajustando  48 / 128 :  medio_paraiba_obitos_i60_i69_ur_med 
+2026-12-04 10:15:11 [INFO] Ajustando  49 / 128 :  medio_paraiba_internacoes_i60_i64_temp_med 
+2026-12-04 10:15:15 [INFO] Ajustando  50 / 128 :  medio_paraiba_internacoes_i60_i64_ur_med 
+2026-12-04 10:15:19 [INFO] Ajustando  51 / 128 :  medio_paraiba_obitos_i60_i64_temp_med 
+2026-12-04 10:15:23 [INFO] Ajustando  52 / 128 :  medio_paraiba_obitos_i60_i64_ur_med 
+2026-12-04 10:15:25 [INFO] Ajustando  53 / 128 :  medio_paraiba_internacoes_i60_i62_temp_med 
+2026-12-04 10:15:28 [INFO] Ajustando  54 / 128 :  medio_paraiba_internacoes_i60_i62_ur_med 
+2026-12-04 10:15:31 [INFO] Ajustando  55 / 128 :  medio_paraiba_obitos_i60_i62_temp_med 
+2026-12-04 10:15:33 [INFO] Ajustando  56 / 128 :  medio_paraiba_internacoes_i63_temp_med 
+2026-12-04 10:15:36 [INFO] Ajustando  57 / 128 :  medio_paraiba_internacoes_i63_ur_med 
+2026-12-04 10:15:39 [INFO] Ajustando  58 / 128 :  metropolitana_i_internacoes_i60_i69_temp_med 
+2026-12-04 10:15:47 [INFO] Ajustando  59 / 128 :  metropolitana_i_internacoes_i60_i69_ur_med 
+2026-12-04 10:16:12 [INFO] Ajustando  60 / 128 :  metropolitana_i_obitos_i60_i69_temp_med 
+2026-12-04 10:16:18 [INFO] Ajustando  61 / 128 :  metropolitana_i_obitos_i60_i69_ur_med 
+2026-12-04 10:16:25 [INFO] Ajustando  62 / 128 :  metropolitana_i_internacoes_i60_i64_temp_med 
+2026-12-04 10:16:31 [INFO] Ajustando  63 / 128 :  metropolitana_i_internacoes_i60_i64_ur_med 
+2026-12-04 10:16:37 [INFO] Ajustando  64 / 128 :  metropolitana_i_obitos_i60_i64_temp_med 
+2026-12-04 10:16:45 [INFO] Ajustando  65 / 128 :  metropolitana_i_obitos_i60_i64_ur_med 
+2026-12-04 10:16:51 [INFO] Ajustando  66 / 128 :  metropolitana_i_internacoes_i60_i62_temp_med 
+2026-12-04 10:16:59 [INFO] Ajustando  67 / 128 :  metropolitana_i_internacoes_i60_i62_ur_med 
+2026-12-04 10:17:06 [INFO] Ajustando  68 / 128 :  metropolitana_i_internacoes_i63_temp_med 
+2026-12-04 10:17:14 [INFO] Ajustando  69 / 128 :  metropolitana_i_internacoes_i63_ur_med 
+2026-12-04 10:17:22 [INFO] Ajustando  70 / 128 :  metropolitana_i_obitos_i63_temp_med 
+2026-12-04 10:17:30 [INFO] Ajustando  71 / 128 :  metropolitana_i_obitos_i63_ur_med 
+2026-12-04 10:17:38 [INFO] Ajustando  72 / 128 :  metropolitana_ii_internacoes_i60_i69_temp_med 
+2026-12-04 10:17:44 [INFO] Ajustando  73 / 128 :  metropolitana_ii_internacoes_i60_i69_ur_med 
+2026-12-04 10:17:50 [INFO] Ajustando  74 / 128 :  metropolitana_ii_obitos_i60_i69_temp_med 
+2026-12-04 10:18:00 [INFO] Ajustando  75 / 128 :  metropolitana_ii_obitos_i60_i69_ur_med 
+2026-12-04 10:18:12 [INFO] Ajustando  76 / 128 :  metropolitana_ii_internacoes_i60_i64_temp_med 
+2026-12-04 10:18:24 [INFO] Ajustando  77 / 128 :  metropolitana_ii_internacoes_i60_i64_ur_med 
+2026-12-04 10:18:36 [INFO] Ajustando  78 / 128 :  metropolitana_ii_obitos_i60_i64_temp_med 
+2026-12-04 10:18:47 [INFO] Ajustando  79 / 128 :  metropolitana_ii_obitos_i60_i64_ur_med 
+2026-12-04 10:18:59 [INFO] Ajustando  80 / 128 :  metropolitana_ii_internacoes_i60_i62_temp_med 
+2026-12-04 10:19:19 [INFO] Ajustando  81 / 128 :  metropolitana_ii_internacoes_i60_i62_ur_med 
+2026-12-04 10:19:38 [INFO] Ajustando  82 / 128 :  metropolitana_ii_obitos_i60_i62_temp_med 
+2026-12-04 10:19:54 [INFO] Ajustando  83 / 128 :  metropolitana_ii_obitos_i60_i62_ur_med 
+2026-12-04 10:20:07 [INFO] Ajustando  84 / 128 :  metropolitana_ii_internacoes_i63_temp_med 
+2026-12-04 10:20:32 [INFO] Ajustando  85 / 128 :  metropolitana_ii_internacoes_i63_ur_med 
+2026-12-04 10:20:53 [INFO] Ajustando  86 / 128 :  metropolitana_ii_obitos_i63_temp_med 
+2026-12-04 10:21:14 [INFO] Ajustando  87 / 128 :  metropolitana_ii_obitos_i63_ur_med 
+2026-12-04 10:21:31 [INFO] Ajustando  88 / 128 :  noroeste_internacoes_i60_i69_temp_med 
+2026-12-04 10:21:47 [INFO] Ajustando  89 / 128 :  noroeste_internacoes_i60_i69_ur_med 
+2026-12-04 10:22:10 [INFO] Ajustando  90 / 128 :  noroeste_obitos_i60_i69_temp_med 
+2026-12-04 10:22:26 [INFO] Ajustando  91 / 128 :  noroeste_obitos_i60_i69_ur_med 
+2026-12-04 10:22:44 [INFO] Ajustando  92 / 128 :  noroeste_internacoes_i60_i64_temp_med 
+2026-12-04 10:23:03 [INFO] Ajustando  93 / 128 :  noroeste_internacoes_i60_i64_ur_med 
+2026-12-04 10:23:24 [INFO] Ajustando  94 / 128 :  noroeste_obitos_i60_i64_temp_med 
+2026-12-04 10:23:41 [INFO] Ajustando  95 / 128 :  noroeste_obitos_i60_i64_ur_med 
+2026-12-04 10:24:00 [INFO] Ajustando  96 / 128 :  noroeste_internacoes_i60_i62_temp_med 
+2026-12-04 10:24:15 [INFO] Ajustando  97 / 128 :  noroeste_internacoes_i60_i62_ur_med 
+2026-12-04 10:24:28 [INFO] Ajustando  98 / 128 :  noroeste_obitos_i60_i62_ur_med 
+2026-12-04 10:24:44 [INFO] Ajustando  99 / 128 :  noroeste_internacoes_i63_temp_med 
+2026-12-04 10:24:55 [ERROR] Quasi-Poisson não convergiu:  internacoes_i63  /  temp_med  —  NA/NaN/Inf in 'x' 
+2026-12-04 10:24:55 [INFO] Ajustando  100 / 128 :  noroeste_internacoes_i63_ur_med 
+2026-12-04 10:25:06 [ERROR] Quasi-Poisson não convergiu:  internacoes_i63  /  ur_med  —  loop interno 1; não é possível corrigir o tamanho do passo 
+2026-12-04 10:25:06 [INFO] Ajustando  101 / 128 :  noroeste_obitos_i63_ur_med 
+2026-12-04 10:25:06 [INFO] Ajustando  102 / 128 :  norte_internacoes_i60_i69_temp_med 
+2026-12-04 10:25:22 [INFO] Ajustando  103 / 128 :  norte_internacoes_i60_i69_ur_med 
+2026-12-04 10:25:36 [INFO] Ajustando  104 / 128 :  norte_obitos_i60_i69_temp_med 
+2026-12-04 10:25:49 [INFO] Ajustando  105 / 128 :  norte_obitos_i60_i69_ur_med 
+2026-12-04 10:26:08 [INFO] Ajustando  106 / 128 :  norte_internacoes_i60_i64_temp_med 
+2026-12-04 10:26:20 [INFO] Ajustando  107 / 128 :  norte_internacoes_i60_i64_ur_med 
+2026-12-04 10:26:28 [INFO] Ajustando  108 / 128 :  norte_obitos_i60_i64_temp_med 
+2026-12-04 10:26:35 [INFO] Ajustando  109 / 128 :  norte_obitos_i60_i64_ur_med 
+2026-12-04 10:26:44 [INFO] Ajustando  110 / 128 :  norte_internacoes_i60_i62_temp_med 
+2026-12-04 10:26:50 [INFO] Ajustando  111 / 128 :  norte_internacoes_i60_i62_ur_med 
+2026-12-04 10:27:02 [INFO] Ajustando  112 / 128 :  norte_obitos_i60_i62_temp_med 
+2026-12-04 10:27:14 [INFO] Ajustando  113 / 128 :  norte_obitos_i60_i62_ur_med 
+2026-12-04 10:27:16 [INFO] Ajustando  114 / 128 :  norte_internacoes_i63_temp_med 
+2026-12-04 10:27:19 [INFO] Ajustando  115 / 128 :  norte_internacoes_i63_ur_med 
+2026-12-04 10:27:22 [INFO] Ajustando  116 / 128 :  serrana_internacoes_i60_i69_temp_med 
+2026-12-04 10:27:40 [INFO] Ajustando  117 / 128 :  serrana_internacoes_i60_i69_ur_med 
+2026-12-04 10:28:02 [INFO] Ajustando  118 / 128 :  serrana_obitos_i60_i69_temp_med 
+2026-12-04 10:28:08 [INFO] Ajustando  119 / 128 :  serrana_obitos_i60_i69_ur_med 
+2026-12-04 10:28:15 [INFO] Ajustando  120 / 128 :  serrana_internacoes_i60_i64_temp_med 
+2026-12-04 10:28:22 [INFO] Ajustando  121 / 128 :  serrana_internacoes_i60_i64_ur_med 
+2026-12-04 10:28:30 [INFO] Ajustando  122 / 128 :  serrana_obitos_i60_i64_temp_med 
+2026-12-04 10:28:37 [INFO] Ajustando  123 / 128 :  serrana_obitos_i60_i64_ur_med 
+2026-12-04 10:28:44 [INFO] Ajustando  124 / 128 :  serrana_internacoes_i60_i62_temp_med 
+2026-12-04 10:28:51 [INFO] Ajustando  125 / 128 :  serrana_internacoes_i60_i62_ur_med 
+2026-12-04 10:29:00 [INFO] Ajustando  126 / 128 :  serrana_internacoes_i63_temp_med 
+2026-12-04 10:29:09 [INFO] Ajustando  127 / 128 :  serrana_internacoes_i63_ur_med 
+2026-12-04 10:29:18 [INFO] Ajustando  128 / 128 :  serrana_obitos_i63_ur_med 
+2026-12-04 10:29:20 [INFO] Modelos ajustados:  120  de  128 
+2026-12-04 10:29:20 [INFO] FDR < 0,05:  14 
+2026-12-04 10:29:20 [INFO] Falhas:  8 
+2026-12-04 10:29:20 [INFO] Fim do ajuste 

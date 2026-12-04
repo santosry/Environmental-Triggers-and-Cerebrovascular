@@ -1,0 +1,355 @@
+2026-12-04 10:30:06 [INFO] Configuração carregada 
+2026-12-04 10:30:06 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/01_DLNMs_RJ_cerebrovascular 
+2026-12-04 10:30:06 [INFO] Período principal:  2010-2024 
+2026-12-04 10:30:06 [INFO] Referência: MMT | HAC:  TRUE  | lag_max:  14 
+2026-12-04 10:30:06 [INFO] Lendo base analítica 
+2026-12-04 10:30:07 [INFO] Modelos no conjunto de sensibilidade:  72 
+2026-12-04 10:30:07 [INFO] Sensibilidade de lag:  7 
+2026-12-04 10:30:07 [INFO]   [ lag_7 ]  Serrana  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:30:32 [INFO]   [ lag_7 ]  Norte  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:30:41 [INFO]   [ lag_7 ]  Serrana  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:31:08 [INFO]   [ lag_7 ]  Metropolitana I  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:31:11 [INFO]   [ lag_7 ]  Metropolitana I  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:31:15 [INFO]   [ lag_7 ]  Medio Paraiba  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:31:51 [INFO]   [ lag_7 ]  Metropolitana I  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:31:54 [INFO]   [ lag_7 ]  Medio Paraiba  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:32:12 [INFO]   [ lag_7 ]  Metropolitana I  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:32:14 [INFO]   [ lag_7 ]  Norte  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:32:19 [INFO]   [ lag_7 ]  Metropolitana I  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:32:59 [INFO]   [ lag_7 ]  Metropolitana II  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:33:03 [INFO]   [ lag_7 ]  Medio Paraiba  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:33:13 [INFO]   [ lag_7 ]  Noroeste  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:33:25 [INFO]   [ lag_7 ]  Noroeste  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:33:30 [INFO]   [ lag_7 ]  Metropolitana I  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:34:06 [INFO]   [ lag_7 ]  Metropolitana II  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:34:10 [INFO]   [ lag_7 ]  Medio Paraiba  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:34:19 [INFO]   [ lag_7 ]  Noroeste  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:34:31 [INFO]   [ lag_7 ]  Metropolitana II  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:34:40 [INFO]   [ lag_7 ]  Metropolitana II  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:34:48 [INFO]   [ lag_7 ]  Serrana  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:34:55 [INFO]   [ lag_7 ]  Medio Paraiba  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:34:59 [INFO]   [ lag_7 ]  Medio Paraiba  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:35:10 [INFO]   [ lag_7 ]  Metropolitana I  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:35:17 [INFO]   [ lag_7 ]  Medio Paraiba  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:35:26 [INFO]   [ lag_7 ]  Metropolitana I  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:35:28 [INFO]   [ lag_7 ]  Baixada Litoranea  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:35:37 [INFO]   [ lag_7 ]  Baia da Ilha Grande  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:35:48 [INFO]   [ lag_7 ]  Norte  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:35:58 [INFO]   [ lag_7 ]  Norte  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:36:09 [INFO]   [ lag_7 ]  Norte  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:36:16 [INFO]   [ lag_7 ]  Norte  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:36:22 [INFO]   [ lag_7 ]  Serrana  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:36:29 [INFO]   [ lag_7 ]  Noroeste  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:36:32 [INFO]   [ lag_7 ]  Baia da Ilha Grande  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:36:43 [INFO]   [ lag_7 ]  Baia da Ilha Grande  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:36:54 [INFO]   [ lag_7 ]  Baixada Litoranea  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:37:01 [INFO]   [ lag_7 ]  Centro-Sul  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:37:08 [INFO]   [ lag_7 ]  Baia da Ilha Grande  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:37:18 [INFO]   [ lag_7 ]  Baixada Litoranea  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:37:27 [INFO]   [ lag_7 ]  Metropolitana II  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:37:30 [INFO]   [ lag_7 ]  Serrana  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:37:34 [INFO]   [ lag_7 ]  Norte  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:37:44 [INFO]   [ lag_7 ]  Centro-Sul  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:37:54 [INFO]   [ lag_7 ]  Medio Paraiba  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:38:01 [INFO]   [ lag_7 ]  Noroeste  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:38:09 [INFO]   [ lag_7 ]  Baia da Ilha Grande  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:38:20 [INFO]   [ lag_7 ]  Baia da Ilha Grande  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:38:28 [INFO]   [ lag_7 ]  Centro-Sul  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:38:33 [INFO]   [ lag_7 ]  Centro-Sul  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:38:36 [INFO]   [ lag_7 ]  Centro-Sul  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:38:40 [INFO]   [ lag_7 ]  Baia da Ilha Grande  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:38:50 [INFO]   [ lag_7 ]  Baixada Litoranea  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:39:00 [INFO]   [ lag_7 ]  Serrana  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:39:06 [INFO]   [ lag_7 ]  Baixada Litoranea  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:39:16 [INFO]   [ lag_7 ]  Baixada Litoranea  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:39:21 [INFO]   [ lag_7 ]  Serrana  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:39:24 [INFO]   [ lag_7 ]  Baia da Ilha Grande  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:39:28 [INFO]   [ lag_7 ]  Baixada Litoranea  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:39:31 [INFO]   [ lag_7 ]  Baixada Litoranea  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:39:34 [INFO]   [ lag_7 ]  Metropolitana II  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:39:37 [INFO]   [ lag_7 ]  Noroeste  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:39:49 [INFO]   [ lag_7 ]  Noroeste  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:39:59 [INFO]   [ lag_7 ]  Serrana  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:40:06 [INFO]   [ lag_7 ]  Centro-Sul  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:40:18 [INFO]   [ lag_7 ]  Norte  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:40:30 [INFO]   [ lag_7 ]  Metropolitana II  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:40:45 [INFO]   [ lag_7 ]  Centro-Sul  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:41:00 [INFO]   [ lag_7 ]  Noroeste  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:41:10 [INFO]   [ lag_7 ]  Metropolitana II  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:41:26 [INFO]   [ lag_7 ]  Centro-Sul  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:41:41 [INFO] Sensibilidade de lag:  14 
+2026-12-04 10:41:41 [INFO]   [ lag_14 ]  Serrana  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:42:18 [INFO]   [ lag_14 ]  Norte  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:42:33 [INFO]   [ lag_14 ]  Serrana  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:43:20 [INFO]   [ lag_14 ]  Metropolitana I  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:43:26 [INFO]   [ lag_14 ]  Metropolitana I  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:43:30 [INFO]   [ lag_14 ]  Medio Paraiba  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:43:52 [INFO]   [ lag_14 ]  Metropolitana I  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:43:56 [INFO]   [ lag_14 ]  Medio Paraiba  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:44:19 [INFO]   [ lag_14 ]  Metropolitana I  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:44:22 [INFO]   [ lag_14 ]  Norte  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:44:26 [INFO]   [ lag_14 ]  Metropolitana I  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:44:40 [INFO]   [ lag_14 ]  Metropolitana II  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:44:43 [INFO]   [ lag_14 ]  Medio Paraiba  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:44:45 [INFO]   [ lag_14 ]  Noroeste  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:44:47 [INFO]   [ lag_14 ]  Noroeste  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:44:49 [INFO]   [ lag_14 ]  Metropolitana I  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:45:05 [INFO]   [ lag_14 ]  Metropolitana II  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:45:06 [INFO]   [ lag_14 ]  Medio Paraiba  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:45:09 [INFO]   [ lag_14 ]  Noroeste  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:45:11 [INFO]   [ lag_14 ]  Metropolitana II  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:45:13 [INFO]   [ lag_14 ]  Metropolitana II  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:45:15 [INFO]   [ lag_14 ]  Serrana  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:45:17 [INFO]   [ lag_14 ]  Medio Paraiba  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:45:19 [INFO]   [ lag_14 ]  Medio Paraiba  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:45:21 [INFO]   [ lag_14 ]  Metropolitana I  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:45:23 [INFO]   [ lag_14 ]  Medio Paraiba  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:45:25 [INFO]   [ lag_14 ]  Metropolitana I  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:45:27 [INFO]   [ lag_14 ]  Baixada Litoranea  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:45:29 [INFO]   [ lag_14 ]  Baia da Ilha Grande  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:45:31 [INFO]   [ lag_14 ]  Norte  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:45:34 [INFO]   [ lag_14 ]  Norte  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:45:36 [INFO]   [ lag_14 ]  Norte  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:45:37 [INFO]   [ lag_14 ]  Norte  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:45:38 [INFO]   [ lag_14 ]  Serrana  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:45:39 [INFO]   [ lag_14 ]  Noroeste  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:45:40 [INFO]   [ lag_14 ]  Baia da Ilha Grande  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:45:41 [INFO]   [ lag_14 ]  Baia da Ilha Grande  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:45:42 [INFO]   [ lag_14 ]  Baixada Litoranea  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:45:43 [INFO]   [ lag_14 ]  Centro-Sul  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:45:44 [INFO]   [ lag_14 ]  Baia da Ilha Grande  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:45:46 [INFO]   [ lag_14 ]  Baixada Litoranea  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:45:48 [INFO]   [ lag_14 ]  Metropolitana II  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:45:50 [INFO]   [ lag_14 ]  Serrana  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:45:52 [INFO]   [ lag_14 ]  Norte  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:45:54 [INFO]   [ lag_14 ]  Centro-Sul  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:45:57 [INFO]   [ lag_14 ]  Medio Paraiba  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:45:58 [INFO]   [ lag_14 ]  Noroeste  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:46:01 [INFO]   [ lag_14 ]  Baia da Ilha Grande  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:46:03 [INFO]   [ lag_14 ]  Baia da Ilha Grande  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:46:05 [INFO]   [ lag_14 ]  Centro-Sul  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:46:08 [INFO]   [ lag_14 ]  Centro-Sul  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:46:10 [INFO]   [ lag_14 ]  Centro-Sul  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:46:11 [INFO]   [ lag_14 ]  Baia da Ilha Grande  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:46:14 [INFO]   [ lag_14 ]  Baixada Litoranea  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:46:15 [INFO]   [ lag_14 ]  Serrana  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:46:17 [INFO]   [ lag_14 ]  Baixada Litoranea  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:46:19 [INFO]   [ lag_14 ]  Baixada Litoranea  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:46:21 [INFO]   [ lag_14 ]  Serrana  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:46:22 [INFO]   [ lag_14 ]  Baia da Ilha Grande  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:46:25 [INFO]   [ lag_14 ]  Baixada Litoranea  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:46:27 [INFO]   [ lag_14 ]  Baixada Litoranea  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:46:29 [INFO]   [ lag_14 ]  Metropolitana II  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:46:31 [INFO]   [ lag_14 ]  Noroeste  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:46:33 [INFO]   [ lag_14 ]  Noroeste  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:46:35 [INFO]   [ lag_14 ]  Serrana  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:46:37 [INFO]   [ lag_14 ]  Centro-Sul  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:46:39 [INFO]   [ lag_14 ]  Norte  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:46:41 [INFO]   [ lag_14 ]  Metropolitana II  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:46:43 [INFO]   [ lag_14 ]  Centro-Sul  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:46:45 [INFO]   [ lag_14 ]  Noroeste  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:46:47 [INFO]   [ lag_14 ]  Metropolitana II  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:46:49 [INFO]   [ lag_14 ]  Centro-Sul  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:46:51 [INFO] Sensibilidade de lag:  21 
+2026-12-04 10:46:51 [INFO]   [ lag_21 ]  Serrana  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:47:09 [INFO]   [ lag_21 ]  Norte  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:47:12 [INFO]   [ lag_21 ]  Serrana  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:47:27 [INFO]   [ lag_21 ]  Metropolitana I  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:47:29 [INFO]   [ lag_21 ]  Metropolitana I  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:47:30 [INFO]   [ lag_21 ]  Medio Paraiba  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:47:41 [INFO]   [ lag_21 ]  Metropolitana I  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:47:43 [INFO]   [ lag_21 ]  Medio Paraiba  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:47:49 [INFO]   [ lag_21 ]  Metropolitana I  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:47:50 [INFO]   [ lag_21 ]  Norte  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:47:52 [INFO]   [ lag_21 ]  Metropolitana I  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:48:01 [INFO]   [ lag_21 ]  Metropolitana II  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:48:02 [INFO]   [ lag_21 ]  Medio Paraiba  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:48:03 [INFO]   [ lag_21 ]  Noroeste  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:48:05 [INFO]   [ lag_21 ]  Noroeste  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:48:06 [INFO]   [ lag_21 ]  Metropolitana I  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:48:13 [INFO]   [ lag_21 ]  Metropolitana II  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:48:14 [INFO]   [ lag_21 ]  Medio Paraiba  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:48:15 [INFO]   [ lag_21 ]  Noroeste  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:48:16 [INFO]   [ lag_21 ]  Metropolitana II  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:48:17 [INFO]   [ lag_21 ]  Metropolitana II  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:48:18 [INFO]   [ lag_21 ]  Serrana  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:48:20 [INFO]   [ lag_21 ]  Medio Paraiba  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:48:21 [INFO]   [ lag_21 ]  Medio Paraiba  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:48:22 [INFO]   [ lag_21 ]  Metropolitana I  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:48:23 [INFO]   [ lag_21 ]  Medio Paraiba  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:48:24 [INFO]   [ lag_21 ]  Metropolitana I  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:48:25 [INFO]   [ lag_21 ]  Baixada Litoranea  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:48:26 [INFO]   [ lag_21 ]  Baia da Ilha Grande  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:48:28 [INFO]   [ lag_21 ]  Norte  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:48:30 [INFO]   [ lag_21 ]  Norte  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:48:33 [INFO]   [ lag_21 ]  Norte  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:48:35 [INFO]   [ lag_21 ]  Norte  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:48:38 [INFO]   [ lag_21 ]  Serrana  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:48:40 [INFO]   [ lag_21 ]  Noroeste  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:48:43 [INFO]   [ lag_21 ]  Baia da Ilha Grande  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:48:45 [INFO]   [ lag_21 ]  Baia da Ilha Grande  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:48:48 [INFO]   [ lag_21 ]  Baixada Litoranea  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:48:50 [INFO]   [ lag_21 ]  Centro-Sul  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:48:52 [INFO]   [ lag_21 ]  Baia da Ilha Grande  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:48:55 [INFO]   [ lag_21 ]  Baixada Litoranea  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:48:57 [INFO]   [ lag_21 ]  Metropolitana II  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:48:59 [INFO]   [ lag_21 ]  Serrana  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:49:02 [INFO]   [ lag_21 ]  Norte  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:49:04 [INFO]   [ lag_21 ]  Centro-Sul  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:49:07 [INFO]   [ lag_21 ]  Medio Paraiba  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:49:09 [INFO]   [ lag_21 ]  Noroeste  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:49:12 [INFO]   [ lag_21 ]  Baia da Ilha Grande  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:49:15 [INFO]   [ lag_21 ]  Baia da Ilha Grande  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:49:17 [INFO]   [ lag_21 ]  Centro-Sul  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:49:19 [INFO]   [ lag_21 ]  Centro-Sul  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:49:22 [INFO]   [ lag_21 ]  Centro-Sul  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:49:24 [INFO]   [ lag_21 ]  Baia da Ilha Grande  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:49:27 [INFO]   [ lag_21 ]  Baixada Litoranea  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:49:29 [INFO]   [ lag_21 ]  Serrana  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:49:31 [INFO]   [ lag_21 ]  Baixada Litoranea  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:49:34 [INFO]   [ lag_21 ]  Baixada Litoranea  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:49:36 [INFO]   [ lag_21 ]  Serrana  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:49:38 [INFO]   [ lag_21 ]  Baia da Ilha Grande  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:49:41 [INFO]   [ lag_21 ]  Baixada Litoranea  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:49:44 [INFO]   [ lag_21 ]  Baixada Litoranea  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:49:46 [INFO]   [ lag_21 ]  Metropolitana II  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:49:48 [INFO]   [ lag_21 ]  Noroeste  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:49:51 [INFO]   [ lag_21 ]  Noroeste  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:49:53 [INFO]   [ lag_21 ]  Serrana  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:49:55 [INFO]   [ lag_21 ]  Centro-Sul  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:49:58 [INFO]   [ lag_21 ]  Norte  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:49:59 [INFO]   [ lag_21 ]  Metropolitana II  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:50:02 [INFO]   [ lag_21 ]  Centro-Sul  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:50:04 [INFO]   [ lag_21 ]  Noroeste  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:50:06 [INFO]   [ lag_21 ]  Metropolitana II  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:50:08 [INFO]   [ lag_21 ]  Centro-Sul  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:50:10 [INFO] Sensibilidade: exclusão da pandemia 
+2026-12-04 10:50:10 [INFO]   [ sem_pandemia ]  Serrana  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:50:20 [INFO]   [ sem_pandemia ]  Norte  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:50:22 [INFO]   [ sem_pandemia ]  Serrana  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:50:31 [INFO]   [ sem_pandemia ]  Metropolitana I  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:50:33 [INFO]   [ sem_pandemia ]  Metropolitana I  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:50:34 [INFO]   [ sem_pandemia ]  Medio Paraiba  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:50:41 [INFO]   [ sem_pandemia ]  Metropolitana I  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:50:42 [INFO]   [ sem_pandemia ]  Medio Paraiba  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:50:50 [INFO]   [ sem_pandemia ]  Metropolitana I  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:50:51 [INFO]   [ sem_pandemia ]  Norte  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:50:53 [INFO]   [ sem_pandemia ]  Metropolitana I  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:51:03 [INFO]   [ sem_pandemia ]  Metropolitana II  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:51:04 [INFO]   [ sem_pandemia ]  Medio Paraiba  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:51:06 [INFO]   [ sem_pandemia ]  Noroeste  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:51:07 [INFO]   [ sem_pandemia ]  Noroeste  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:51:09 [INFO]   [ sem_pandemia ]  Metropolitana I  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:51:19 [INFO]   [ sem_pandemia ]  Metropolitana II  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:51:21 [INFO]   [ sem_pandemia ]  Medio Paraiba  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:51:22 [INFO]   [ sem_pandemia ]  Noroeste  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:51:24 [INFO]   [ sem_pandemia ]  Metropolitana II  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:51:25 [INFO]   [ sem_pandemia ]  Metropolitana II  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:51:26 [INFO]   [ sem_pandemia ]  Serrana  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:51:28 [INFO]   [ sem_pandemia ]  Medio Paraiba  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:51:30 [INFO]   [ sem_pandemia ]  Medio Paraiba  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:51:31 [INFO]   [ sem_pandemia ]  Metropolitana I  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:51:32 [INFO]   [ sem_pandemia ]  Medio Paraiba  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:51:34 [INFO]   [ sem_pandemia ]  Metropolitana I  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:51:35 [INFO]   [ sem_pandemia ]  Baixada Litoranea  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:51:36 [INFO]   [ sem_pandemia ]  Baia da Ilha Grande  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:51:37 [INFO]   [ sem_pandemia ]  Norte  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:51:39 [INFO]   [ sem_pandemia ]  Norte  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:51:41 [INFO]   [ sem_pandemia ]  Norte  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:51:42 [INFO]   [ sem_pandemia ]  Norte  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:51:44 [INFO]   [ sem_pandemia ]  Serrana  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:51:45 [INFO]   [ sem_pandemia ]  Noroeste  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:51:46 [INFO]   [ sem_pandemia ]  Baia da Ilha Grande  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:51:48 [INFO]   [ sem_pandemia ]  Baia da Ilha Grande  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:51:50 [INFO]   [ sem_pandemia ]  Baixada Litoranea  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:51:51 [INFO]   [ sem_pandemia ]  Centro-Sul  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:51:53 [INFO]   [ sem_pandemia ]  Baia da Ilha Grande  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:51:54 [INFO]   [ sem_pandemia ]  Baixada Litoranea  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:51:56 [INFO]   [ sem_pandemia ]  Metropolitana II  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:51:57 [INFO]   [ sem_pandemia ]  Serrana  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:51:58 [INFO]   [ sem_pandemia ]  Norte  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:52:00 [INFO]   [ sem_pandemia ]  Centro-Sul  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:52:02 [INFO]   [ sem_pandemia ]  Medio Paraiba  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:52:03 [INFO]   [ sem_pandemia ]  Noroeste  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:52:05 [INFO]   [ sem_pandemia ]  Baia da Ilha Grande  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:52:07 [INFO]   [ sem_pandemia ]  Baia da Ilha Grande  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:52:08 [INFO]   [ sem_pandemia ]  Centro-Sul  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:52:09 [INFO]   [ sem_pandemia ]  Centro-Sul  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:52:11 [INFO]   [ sem_pandemia ]  Centro-Sul  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:52:12 [INFO]   [ sem_pandemia ]  Baia da Ilha Grande  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:52:13 [INFO]   [ sem_pandemia ]  Baixada Litoranea  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:52:15 [INFO]   [ sem_pandemia ]  Serrana  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:52:16 [INFO]   [ sem_pandemia ]  Baixada Litoranea  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:52:17 [INFO]   [ sem_pandemia ]  Baixada Litoranea  /  internacoes_i60_i69  /  ur_med 
+2026-12-04 10:52:18 [INFO]   [ sem_pandemia ]  Serrana  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:52:19 [INFO]   [ sem_pandemia ]  Baia da Ilha Grande  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:52:19 [INFO]   [ sem_pandemia ]  Baixada Litoranea  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:52:20 [INFO]   [ sem_pandemia ]  Baixada Litoranea  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:52:20 [INFO]   [ sem_pandemia ]  Metropolitana II  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:52:21 [INFO]   [ sem_pandemia ]  Noroeste  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:52:22 [INFO]   [ sem_pandemia ]  Noroeste  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:52:22 [INFO]   [ sem_pandemia ]  Serrana  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:52:23 [INFO]   [ sem_pandemia ]  Centro-Sul  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:52:24 [INFO]   [ sem_pandemia ]  Norte  /  internacoes_i60_i64  /  ur_med 
+2026-12-04 10:52:25 [INFO]   [ sem_pandemia ]  Metropolitana II  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:52:27 [INFO]   [ sem_pandemia ]  Centro-Sul  /  internacoes_i60_i69  /  temp_med 
+2026-12-04 10:52:29 [INFO]   [ sem_pandemia ]  Noroeste  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:52:30 [INFO]   [ sem_pandemia ]  Metropolitana II  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:52:32 [INFO]   [ sem_pandemia ]  Centro-Sul  /  internacoes_i60_i64  /  temp_med 
+2026-12-04 10:52:34 [INFO] Índice de calor:  18  modelos 
+2026-12-04 10:52:34 [INFO]   [ heat_index ]  Serrana  /  internacoes_i60_i69  /  heat_index 
+2026-12-04 10:52:49 [INFO]   [ heat_index ]  Norte  /  internacoes_i60_i69  /  heat_index 
+2026-12-04 10:52:52 [INFO]   [ heat_index ]  Metropolitana I  /  obitos_i60_i69  /  heat_index 
+2026-12-04 10:52:54 [INFO]   [ heat_index ]  Medio Paraiba  /  internacoes_i60_i69  /  heat_index 
+2026-12-04 10:53:06 [INFO]   [ heat_index ]  Metropolitana I  /  internacoes_i60_i69  /  heat_index 
+2026-12-04 10:53:40 [INFO]   [ heat_index ]  Noroeste  /  internacoes_i60_i69  /  heat_index 
+2026-12-04 10:53:45 [INFO]   [ heat_index ]  Metropolitana II  /  internacoes_i60_i69  /  heat_index 
+2026-12-04 10:53:49 [INFO]   [ heat_index ]  Norte  /  obitos_i60_i69  /  heat_index 
+2026-12-04 10:53:54 [INFO]   [ heat_index ]  Baia da Ilha Grande  /  obitos_i60_i69  /  heat_index 
+2026-12-04 10:53:58 [INFO]   [ heat_index ]  Centro-Sul  /  obitos_i60_i69  /  heat_index 
+2026-12-04 10:54:01 [INFO]   [ heat_index ]  Baixada Litoranea  /  obitos_i60_i69  /  heat_index 
+2026-12-04 10:54:04 [INFO]   [ heat_index ]  Medio Paraiba  /  obitos_i60_i69  /  heat_index 
+2026-12-04 10:54:06 [INFO]   [ heat_index ]  Baia da Ilha Grande  /  internacoes_i60_i69  /  heat_index 
+2026-12-04 10:54:09 [INFO]   [ heat_index ]  Serrana  /  obitos_i60_i69  /  heat_index 
+2026-12-04 10:54:11 [INFO]   [ heat_index ]  Baixada Litoranea  /  internacoes_i60_i69  /  heat_index 
+2026-12-04 10:54:14 [INFO]   [ heat_index ]  Noroeste  /  obitos_i60_i69  /  heat_index 
+2026-12-04 10:54:16 [INFO]   [ heat_index ]  Centro-Sul  /  internacoes_i60_i69  /  heat_index 
+2026-12-04 10:54:20 [INFO]   [ heat_index ]  Metropolitana II  /  obitos_i60_i69  /  heat_index 
+2026-12-04 10:54:23 [INFO] Sensibilidade 2025 (fallback SIH):  36  modelos 
+2026-12-04 10:54:23 [INFO]   [ com_fallback_2025 ]  Metropolitana I  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:54:26 [INFO]   [ com_fallback_2025 ]  Metropolitana I  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:54:29 [INFO]   [ com_fallback_2025 ]  Medio Paraiba  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:54:32 [INFO]   [ com_fallback_2025 ]  Medio Paraiba  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:54:36 [INFO]   [ com_fallback_2025 ]  Serrana  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:54:39 [INFO]   [ com_fallback_2025 ]  Medio Paraiba  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:54:43 [INFO]   [ com_fallback_2025 ]  Metropolitana I  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:54:46 [INFO]   [ com_fallback_2025 ]  Metropolitana I  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:54:49 [INFO]   [ com_fallback_2025 ]  Baixada Litoranea  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:54:52 [INFO]   [ com_fallback_2025 ]  Norte  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:54:57 [INFO]   [ com_fallback_2025 ]  Norte  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:55:02 [INFO]   [ com_fallback_2025 ]  Norte  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:55:06 [INFO]   [ com_fallback_2025 ]  Serrana  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:55:09 [INFO]   [ com_fallback_2025 ]  Baia da Ilha Grande  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:55:13 [INFO]   [ com_fallback_2025 ]  Baixada Litoranea  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:55:15 [INFO]   [ com_fallback_2025 ]  Centro-Sul  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:55:18 [INFO]   [ com_fallback_2025 ]  Baixada Litoranea  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:55:21 [INFO]   [ com_fallback_2025 ]  Metropolitana II  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:55:24 [INFO]   [ com_fallback_2025 ]  Norte  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:55:26 [INFO]   [ com_fallback_2025 ]  Centro-Sul  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:55:31 [INFO]   [ com_fallback_2025 ]  Medio Paraiba  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:55:35 [INFO]   [ com_fallback_2025 ]  Noroeste  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:55:38 [INFO]   [ com_fallback_2025 ]  Baia da Ilha Grande  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:55:42 [INFO]   [ com_fallback_2025 ]  Centro-Sul  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:55:45 [INFO]   [ com_fallback_2025 ]  Baia da Ilha Grande  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:55:48 [INFO]   [ com_fallback_2025 ]  Serrana  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:55:50 [INFO]   [ com_fallback_2025 ]  Baixada Litoranea  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:55:53 [INFO]   [ com_fallback_2025 ]  Baia da Ilha Grande  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:55:56 [INFO]   [ com_fallback_2025 ]  Metropolitana II  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:55:59 [INFO]   [ com_fallback_2025 ]  Noroeste  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:56:02 [INFO]   [ com_fallback_2025 ]  Noroeste  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:56:07 [INFO]   [ com_fallback_2025 ]  Serrana  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:56:09 [INFO]   [ com_fallback_2025 ]  Centro-Sul  /  obitos_i60_i64  /  temp_med 
+2026-12-04 10:56:12 [INFO]   [ com_fallback_2025 ]  Metropolitana II  /  obitos_i60_i64  /  ur_med 
+2026-12-04 10:56:15 [INFO]   [ com_fallback_2025 ]  Noroeste  /  obitos_i60_i69  /  ur_med 
+2026-12-04 10:56:19 [INFO]   [ com_fallback_2025 ]  Metropolitana II  /  obitos_i60_i69  /  temp_med 
+2026-12-04 10:56:24 [INFO] Fim da sensibilidade 

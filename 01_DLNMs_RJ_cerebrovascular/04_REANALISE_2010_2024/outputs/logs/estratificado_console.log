@@ -1,0 +1,166 @@
+2026-12-04 10:57:41 [INFO] Configuração carregada 
+2026-12-04 10:57:41 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/01_DLNMs_RJ_cerebrovascular 
+2026-12-04 10:57:41 [INFO] Período principal:  2010-2024 
+2026-12-04 10:57:41 [INFO] Referência: MMT | HAC:  TRUE  | lag_max:  14 
+2026-12-04 10:57:55 [INFO] Séries estratificadas:  394488  linhas 
+2026-12-04 10:57:55 [INFO] Totais SIH/SIM no período: 
+      outcome      n
+1 internacoes 535548
+2      obitos 294380
+2026-12-04 10:57:55 [INFO] Estratificado  1 :  Baia da Ilha Grande  /  internacoes  /  sexo   Feminino  /  temp_med 
+2026-12-04 10:57:59 [INFO] Estratificado  2 :  Baia da Ilha Grande  /  internacoes  /  sexo   Feminino  /  ur_med 
+2026-12-04 10:58:03 [INFO] Estratificado  3 :  Baia da Ilha Grande  /  internacoes  /  sexo   Masculino  /  temp_med 
+2026-12-04 10:58:08 [INFO] Estratificado  4 :  Baia da Ilha Grande  /  internacoes  /  sexo   Masculino  /  ur_med 
+2026-12-04 10:58:13 [INFO] Estratificado  5 :  Baia da Ilha Grande  /  internacoes  /  idade   65+  /  temp_med 
+2026-12-04 10:58:19 [INFO] Estratificado  6 :  Baia da Ilha Grande  /  internacoes  /  idade   65+  /  ur_med 
+2026-12-04 10:58:23 [INFO] Estratificado  7 :  Baia da Ilha Grande  /  internacoes  /  idade   <=64  /  temp_med 
+2026-12-04 10:58:27 [INFO] Estratificado  8 :  Baia da Ilha Grande  /  internacoes  /  idade   <=64  /  ur_med 
+2026-12-04 10:58:31 [INFO] Estratificado  9 :  Baia da Ilha Grande  /  obitos  /  sexo   Feminino  /  temp_med 
+2026-12-04 10:58:34 [INFO] Estratificado  10 :  Baia da Ilha Grande  /  obitos  /  sexo   Feminino  /  ur_med 
+2026-12-04 10:58:37 [INFO] Estratificado  11 :  Baia da Ilha Grande  /  obitos  /  sexo   Masculino  /  temp_med 
+2026-12-04 10:58:39 [INFO] Estratificado  12 :  Baia da Ilha Grande  /  obitos  /  sexo   Masculino  /  ur_med 
+2026-12-04 10:58:42 [INFO] Estratificado  13 :  Baia da Ilha Grande  /  obitos  /  idade   65+  /  temp_med 
+2026-12-04 10:58:45 [INFO] Estratificado  14 :  Baia da Ilha Grande  /  obitos  /  idade   65+  /  ur_med 
+2026-12-04 10:58:48 [INFO] Estratificado  15 :  Baia da Ilha Grande  /  obitos  /  idade   <=64  /  temp_med 
+2026-12-04 10:58:51 [INFO] Estratificado  16 :  Baia da Ilha Grande  /  obitos  /  idade   <=64  /  ur_med 
+2026-12-04 10:58:53 [INFO] Estratificado  17 :  Baixada Litoranea  /  internacoes  /  sexo   Feminino  /  temp_med 
+2026-12-04 10:58:56 [INFO] Estratificado  18 :  Baixada Litoranea  /  internacoes  /  sexo   Feminino  /  ur_med 
+2026-12-04 10:58:59 [INFO] Estratificado  19 :  Baixada Litoranea  /  internacoes  /  sexo   Masculino  /  temp_med 
+2026-12-04 10:59:02 [INFO] Estratificado  20 :  Baixada Litoranea  /  internacoes  /  sexo   Masculino  /  ur_med 
+2026-12-04 10:59:04 [INFO] Estratificado  21 :  Baixada Litoranea  /  internacoes  /  idade   65+  /  temp_med 
+2026-12-04 10:59:07 [INFO] Estratificado  22 :  Baixada Litoranea  /  internacoes  /  idade   65+  /  ur_med 
+2026-12-04 10:59:10 [INFO] Estratificado  23 :  Baixada Litoranea  /  internacoes  /  idade   <=64  /  temp_med 
+2026-12-04 10:59:12 [INFO] Estratificado  24 :  Baixada Litoranea  /  internacoes  /  idade   <=64  /  ur_med 
+2026-12-04 10:59:14 [INFO] Estratificado  25 :  Baixada Litoranea  /  obitos  /  sexo   Feminino  /  temp_med 
+2026-12-04 10:59:16 [INFO] Estratificado  26 :  Baixada Litoranea  /  obitos  /  sexo   Feminino  /  ur_med 
+2026-12-04 10:59:19 [INFO] Estratificado  27 :  Baixada Litoranea  /  obitos  /  sexo   Masculino  /  temp_med 
+2026-12-04 10:59:21 [INFO] Estratificado  28 :  Baixada Litoranea  /  obitos  /  sexo   Masculino  /  ur_med 
+2026-12-04 10:59:24 [INFO] Estratificado  29 :  Baixada Litoranea  /  obitos  /  idade   65+  /  temp_med 
+2026-12-04 10:59:26 [INFO] Estratificado  30 :  Baixada Litoranea  /  obitos  /  idade   65+  /  ur_med 
+2026-12-04 10:59:28 [INFO] Estratificado  31 :  Baixada Litoranea  /  obitos  /  idade   <=64  /  temp_med 
+2026-12-04 10:59:30 [INFO] Estratificado  32 :  Baixada Litoranea  /  obitos  /  idade   <=64  /  ur_med 
+2026-12-04 10:59:33 [INFO] Estratificado  33 :  Centro-Sul  /  internacoes  /  sexo   Feminino  /  temp_med 
+2026-12-04 10:59:35 [INFO] Estratificado  34 :  Centro-Sul  /  internacoes  /  sexo   Feminino  /  ur_med 
+2026-12-04 10:59:37 [INFO] Estratificado  35 :  Centro-Sul  /  internacoes  /  sexo   Masculino  /  temp_med 
+2026-12-04 10:59:39 [INFO] Estratificado  36 :  Centro-Sul  /  internacoes  /  sexo   Masculino  /  ur_med 
+2026-12-04 10:59:42 [INFO] Estratificado  37 :  Centro-Sul  /  internacoes  /  idade   65+  /  temp_med 
+2026-12-04 10:59:44 [INFO] Estratificado  38 :  Centro-Sul  /  internacoes  /  idade   65+  /  ur_med 
+2026-12-04 10:59:46 [INFO] Estratificado  39 :  Centro-Sul  /  internacoes  /  idade   <=64  /  temp_med 
+2026-12-04 10:59:48 [INFO] Estratificado  40 :  Centro-Sul  /  internacoes  /  idade   <=64  /  ur_med 
+2026-12-04 10:59:51 [INFO] Estratificado  41 :  Centro-Sul  /  obitos  /  sexo   Feminino  /  temp_med 
+2026-12-04 10:59:53 [INFO] Estratificado  42 :  Centro-Sul  /  obitos  /  sexo   Feminino  /  ur_med 
+2026-12-04 10:59:55 [INFO] Estratificado  43 :  Centro-Sul  /  obitos  /  sexo   Masculino  /  temp_med 
+2026-12-04 10:59:58 [INFO] Estratificado  44 :  Centro-Sul  /  obitos  /  sexo   Masculino  /  ur_med 
+2026-12-04 11:00:00 [INFO] Estratificado  45 :  Centro-Sul  /  obitos  /  idade   65+  /  temp_med 
+2026-12-04 11:00:03 [INFO] Estratificado  46 :  Centro-Sul  /  obitos  /  idade   65+  /  ur_med 
+2026-12-04 11:00:05 [INFO] Estratificado  47 :  Centro-Sul  /  obitos  /  idade   <=64  /  temp_med 
+2026-12-04 11:00:07 [INFO] Estratificado  48 :  Centro-Sul  /  obitos  /  idade   <=64  /  ur_med 
+2026-12-04 11:00:08 [INFO] Estratificado  49 :  Medio Paraiba  /  internacoes  /  sexo   Feminino  /  temp_med 
+2026-12-04 11:00:10 [INFO] Estratificado  50 :  Medio Paraiba  /  internacoes  /  sexo   Feminino  /  ur_med 
+2026-12-04 11:00:12 [INFO] Estratificado  51 :  Medio Paraiba  /  internacoes  /  sexo   Masculino  /  temp_med 
+2026-12-04 11:00:22 [INFO] Estratificado  52 :  Medio Paraiba  /  internacoes  /  sexo   Masculino  /  ur_med 
+2026-12-04 11:00:32 [INFO] Estratificado  53 :  Medio Paraiba  /  internacoes  /  idade   65+  /  temp_med 
+2026-12-04 11:00:40 [INFO] Estratificado  54 :  Medio Paraiba  /  internacoes  /  idade   65+  /  ur_med 
+2026-12-04 11:00:47 [INFO] Estratificado  55 :  Medio Paraiba  /  internacoes  /  idade   <=64  /  temp_med 
+2026-12-04 11:00:49 [INFO] Estratificado  56 :  Medio Paraiba  /  internacoes  /  idade   <=64  /  ur_med 
+2026-12-04 11:00:51 [INFO] Estratificado  57 :  Medio Paraiba  /  obitos  /  sexo   Feminino  /  temp_med 
+2026-12-04 11:00:52 [INFO] Estratificado  58 :  Medio Paraiba  /  obitos  /  sexo   Feminino  /  ur_med 
+2026-12-04 11:00:54 [INFO] Estratificado  59 :  Medio Paraiba  /  obitos  /  sexo   Masculino  /  temp_med 
+2026-12-04 11:00:55 [INFO] Estratificado  60 :  Medio Paraiba  /  obitos  /  sexo   Masculino  /  ur_med 
+2026-12-04 11:00:57 [INFO] Estratificado  61 :  Medio Paraiba  /  obitos  /  idade   65+  /  temp_med 
+2026-12-04 11:00:59 [INFO] Estratificado  62 :  Medio Paraiba  /  obitos  /  idade   65+  /  ur_med 
+2026-12-04 11:01:00 [INFO] Estratificado  63 :  Medio Paraiba  /  obitos  /  idade   <=64  /  temp_med 
+2026-12-04 11:01:02 [INFO] Estratificado  64 :  Medio Paraiba  /  obitos  /  idade   <=64  /  ur_med 
+2026-12-04 11:01:04 [INFO] Estratificado  65 :  Metropolitana I  /  internacoes  /  sexo   Feminino  /  temp_med 
+2026-12-04 11:01:21 [INFO] Estratificado  66 :  Metropolitana I  /  internacoes  /  sexo   Feminino  /  ur_med 
+2026-12-04 11:01:38 [INFO] Estratificado  67 :  Metropolitana I  /  internacoes  /  sexo   Masculino  /  temp_med 
+2026-12-04 11:01:53 [INFO] Estratificado  68 :  Metropolitana I  /  internacoes  /  sexo   Masculino  /  ur_med 
+2026-12-04 11:02:08 [INFO] Estratificado  69 :  Metropolitana I  /  internacoes  /  idade   65+  /  temp_med 
+2026-12-04 11:02:21 [INFO] Estratificado  70 :  Metropolitana I  /  internacoes  /  idade   65+  /  ur_med 
+2026-12-04 11:02:33 [INFO] Estratificado  71 :  Metropolitana I  /  internacoes  /  idade   <=64  /  temp_med 
+2026-12-04 11:02:48 [INFO] Estratificado  72 :  Metropolitana I  /  internacoes  /  idade   <=64  /  ur_med 
+2026-12-04 11:03:03 [INFO] Estratificado  73 :  Metropolitana I  /  obitos  /  sexo   Feminino  /  temp_med 
+2026-12-04 11:03:05 [INFO] Estratificado  74 :  Metropolitana I  /  obitos  /  sexo   Feminino  /  ur_med 
+2026-12-04 11:03:07 [INFO] Estratificado  75 :  Metropolitana I  /  obitos  /  sexo   Masculino  /  temp_med 
+2026-12-04 11:03:09 [INFO] Estratificado  76 :  Metropolitana I  /  obitos  /  sexo   Masculino  /  ur_med 
+2026-12-04 11:03:11 [INFO] Estratificado  77 :  Metropolitana I  /  obitos  /  idade   65+  /  temp_med 
+2026-12-04 11:03:13 [INFO] Estratificado  78 :  Metropolitana I  /  obitos  /  idade   65+  /  ur_med 
+2026-12-04 11:03:15 [INFO] Estratificado  79 :  Metropolitana I  /  obitos  /  idade   <=64  /  temp_med 
+2026-12-04 11:03:17 [INFO] Estratificado  80 :  Metropolitana I  /  obitos  /  idade   <=64  /  ur_med 
+2026-12-04 11:03:19 [INFO] Estratificado  81 :  Metropolitana II  /  internacoes  /  sexo   Feminino  /  temp_med 
+2026-12-04 11:03:22 [INFO] Estratificado  82 :  Metropolitana II  /  internacoes  /  sexo   Feminino  /  ur_med 
+2026-12-04 11:03:25 [INFO] Estratificado  83 :  Metropolitana II  /  internacoes  /  sexo   Masculino  /  temp_med 
+2026-12-04 11:03:27 [INFO] Estratificado  84 :  Metropolitana II  /  internacoes  /  sexo   Masculino  /  ur_med 
+2026-12-04 11:03:30 [INFO] Estratificado  85 :  Metropolitana II  /  internacoes  /  idade   65+  /  temp_med 
+2026-12-04 11:03:32 [INFO] Estratificado  86 :  Metropolitana II  /  internacoes  /  idade   65+  /  ur_med 
+2026-12-04 11:03:35 [INFO] Estratificado  87 :  Metropolitana II  /  internacoes  /  idade   <=64  /  temp_med 
+2026-12-04 11:03:38 [INFO] Estratificado  88 :  Metropolitana II  /  internacoes  /  idade   <=64  /  ur_med 
+2026-12-04 11:03:41 [INFO] Estratificado  89 :  Metropolitana II  /  obitos  /  sexo   Feminino  /  temp_med 
+2026-12-04 11:03:44 [INFO] Estratificado  90 :  Metropolitana II  /  obitos  /  sexo   Feminino  /  ur_med 
+2026-12-04 11:03:47 [INFO] Estratificado  91 :  Metropolitana II  /  obitos  /  sexo   Masculino  /  temp_med 
+2026-12-04 11:03:50 [INFO] Estratificado  92 :  Metropolitana II  /  obitos  /  sexo   Masculino  /  ur_med 
+2026-12-04 11:03:53 [INFO] Estratificado  93 :  Metropolitana II  /  obitos  /  idade   65+  /  temp_med 
+2026-12-04 11:03:56 [INFO] Estratificado  94 :  Metropolitana II  /  obitos  /  idade   65+  /  ur_med 
+2026-12-04 11:03:59 [INFO] Estratificado  95 :  Metropolitana II  /  obitos  /  idade   <=64  /  temp_med 
+2026-12-04 11:04:01 [INFO] Estratificado  96 :  Metropolitana II  /  obitos  /  idade   <=64  /  ur_med 
+2026-12-04 11:04:04 [INFO] Estratificado  97 :  Noroeste  /  internacoes  /  sexo   Feminino  /  temp_med 
+2026-12-04 11:04:09 [INFO] Estratificado  98 :  Noroeste  /  internacoes  /  sexo   Feminino  /  ur_med 
+2026-12-04 11:04:12 [INFO] Estratificado  99 :  Noroeste  /  internacoes  /  sexo   Masculino  /  temp_med 
+2026-12-04 11:04:16 [INFO] Estratificado  100 :  Noroeste  /  internacoes  /  sexo   Masculino  /  ur_med 
+2026-12-04 11:04:19 [INFO] Estratificado  101 :  Noroeste  /  internacoes  /  idade   65+  /  temp_med 
+2026-12-04 11:04:23 [INFO] Estratificado  102 :  Noroeste  /  internacoes  /  idade   65+  /  ur_med 
+2026-12-04 11:04:26 [INFO] Estratificado  103 :  Noroeste  /  internacoes  /  idade   <=64  /  temp_med 
+2026-12-04 11:04:30 [INFO] Estratificado  104 :  Noroeste  /  internacoes  /  idade   <=64  /  ur_med 
+2026-12-04 11:04:33 [INFO] Estratificado  105 :  Noroeste  /  obitos  /  sexo   Feminino  /  temp_med 
+2026-12-04 11:04:37 [INFO] Estratificado  106 :  Noroeste  /  obitos  /  sexo   Feminino  /  ur_med 
+2026-12-04 11:04:42 [INFO] Estratificado  107 :  Noroeste  /  obitos  /  sexo   Masculino  /  temp_med 
+2026-12-04 11:04:45 [INFO] Estratificado  108 :  Noroeste  /  obitos  /  sexo   Masculino  /  ur_med 
+2026-12-04 11:04:48 [INFO] Estratificado  109 :  Noroeste  /  obitos  /  idade   65+  /  temp_med 
+2026-12-04 11:04:50 [INFO] Estratificado  110 :  Noroeste  /  obitos  /  idade   65+  /  ur_med 
+2026-12-04 11:04:53 [INFO] Estratificado  111 :  Noroeste  /  obitos  /  idade   <=64  /  temp_med 
+2026-12-04 11:04:56 [INFO] Estratificado  112 :  Noroeste  /  obitos  /  idade   <=64  /  ur_med 
+2026-12-04 11:04:59 [INFO] Estratificado  113 :  Norte  /  internacoes  /  sexo   Feminino  /  temp_med 
+2026-12-04 11:05:02 [INFO] Estratificado  114 :  Norte  /  internacoes  /  sexo   Feminino  /  ur_med 
+2026-12-04 11:05:05 [INFO] Estratificado  115 :  Norte  /  internacoes  /  sexo   Masculino  /  temp_med 
+2026-12-04 11:05:08 [INFO] Estratificado  116 :  Norte  /  internacoes  /  sexo   Masculino  /  ur_med 
+2026-12-04 11:05:11 [INFO] Estratificado  117 :  Norte  /  internacoes  /  idade   65+  /  temp_med 
+2026-12-04 11:05:15 [INFO] Estratificado  118 :  Norte  /  internacoes  /  idade   65+  /  ur_med 
+2026-12-04 11:05:18 [INFO] Estratificado  119 :  Norte  /  internacoes  /  idade   <=64  /  temp_med 
+2026-12-04 11:05:21 [INFO] Estratificado  120 :  Norte  /  internacoes  /  idade   <=64  /  ur_med 
+2026-12-04 11:05:25 [INFO] Estratificado  121 :  Norte  /  obitos  /  sexo   Feminino  /  temp_med 
+2026-12-04 11:05:28 [INFO] Estratificado  122 :  Norte  /  obitos  /  sexo   Feminino  /  ur_med 
+2026-12-04 11:05:30 [INFO] Estratificado  123 :  Norte  /  obitos  /  sexo   Masculino  /  temp_med 
+2026-12-04 11:05:33 [INFO] Estratificado  124 :  Norte  /  obitos  /  sexo   Masculino  /  ur_med 
+2026-12-04 11:05:35 [INFO] Estratificado  125 :  Norte  /  obitos  /  idade   65+  /  temp_med 
+2026-12-04 11:05:37 [INFO] Estratificado  126 :  Norte  /  obitos  /  idade   65+  /  ur_med 
+2026-12-04 11:05:39 [INFO] Estratificado  127 :  Norte  /  obitos  /  idade   <=64  /  temp_med 
+2026-12-04 11:05:42 [INFO] Estratificado  128 :  Norte  /  obitos  /  idade   <=64  /  ur_med 
+2026-12-04 11:05:44 [INFO] Estratificado  129 :  Serrana  /  internacoes  /  sexo   Feminino  /  temp_med 
+2026-12-04 11:06:07 [INFO] Estratificado  130 :  Serrana  /  internacoes  /  sexo   Feminino  /  ur_med 
+2026-12-04 11:06:25 [INFO] Estratificado  131 :  Serrana  /  internacoes  /  sexo   Masculino  /  temp_med 
+2026-12-04 11:06:39 [INFO] Estratificado  132 :  Serrana  /  internacoes  /  sexo   Masculino  /  ur_med 
+2026-12-04 11:06:54 [INFO] Estratificado  133 :  Serrana  /  internacoes  /  idade   65+  /  temp_med 
+2026-12-04 11:07:14 [INFO] Estratificado  134 :  Serrana  /  internacoes  /  idade   65+  /  ur_med 
+2026-12-04 11:07:32 [INFO] Estratificado  135 :  Serrana  /  internacoes  /  idade   <=64  /  temp_med 
+2026-12-04 11:07:45 [INFO] Estratificado  136 :  Serrana  /  internacoes  /  idade   <=64  /  ur_med 
+2026-12-04 11:07:58 [INFO] Estratificado  137 :  Serrana  /  obitos  /  sexo   Feminino  /  temp_med 
+2026-12-04 11:08:02 [INFO] Estratificado  138 :  Serrana  /  obitos  /  sexo   Feminino  /  ur_med 
+2026-12-04 11:08:05 [INFO] Estratificado  139 :  Serrana  /  obitos  /  sexo   Masculino  /  temp_med 
+2026-12-04 11:08:07 [INFO] Estratificado  140 :  Serrana  /  obitos  /  sexo   Masculino  /  ur_med 
+2026-12-04 11:08:10 [INFO] Estratificado  141 :  Serrana  /  obitos  /  idade   65+  /  temp_med 
+2026-12-04 11:08:12 [INFO] Estratificado  142 :  Serrana  /  obitos  /  idade   65+  /  ur_med 
+2026-12-04 11:08:14 [INFO] Estratificado  143 :  Serrana  /  obitos  /  idade   <=64  /  temp_med 
+2026-12-04 11:08:17 [INFO] Estratificado  144 :  Serrana  /  obitos  /  idade   <=64  /  ur_med 
+
+Resumo estratificado:
+    desfecho stratum_type fdr_significativo  n
+ internacoes        idade             FALSE 18
+ internacoes        idade              TRUE 18
+ internacoes         sexo             FALSE 18
+ internacoes         sexo              TRUE 18
+      obitos        idade             FALSE 35
+      obitos        idade              TRUE  1
+      obitos         sexo             FALSE 34
+      obitos         sexo              TRUE  2
+2026-12-04 11:08:23 [INFO] Modelos estratificados com estimativa:  144  de  144 
+2026-12-04 11:08:23 [INFO] FDR < 0,05:  39 

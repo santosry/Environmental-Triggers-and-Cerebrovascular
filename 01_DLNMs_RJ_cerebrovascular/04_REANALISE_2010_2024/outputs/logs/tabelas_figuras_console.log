@@ -1,0 +1,14 @@
+2026-12-04 11:10:26 [INFO] Configuração carregada 
+2026-12-04 11:10:26 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/01_DLNMs_RJ_cerebrovascular 
+2026-12-04 11:10:26 [INFO] Período principal:  2010-2024 
+2026-12-04 11:10:26 [INFO] Referência: MMT | HAC:  TRUE  | lag_max:  14 
+2026-12-04 11:10:27 [INFO] Tabela 1: SIH  535548  internações; SIM  294518  óbitos 
+ℹ Using year/date 2022
+Downloading  42% ■■■■■■■■■■■■■■                    1s
+Downloading 100% ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■   0s
+duckdb is storing downloaded extensions and secrets under ~/.duckdb:
+ℹ C:\Users\oorie/.duckdb
+This persists across sessions and is shared with the DuckDB CLI and other clients.
+ℹ Run duckdb(shared_home = FALSE) to use a temporary directory instead.
+ℹ See ?duckdb_storage for details and alternatives.
+2026-12-04 11:11:04 [INFO] Tabelas e figuras concluídas 

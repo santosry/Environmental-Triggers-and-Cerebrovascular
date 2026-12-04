@@ -57,20 +57,6 @@ Cada frente ataca a pergunta com um desenho próprio:
 - a Frente **03** também desenvolve modelos de **IA explicável** (LightGBM + SHAP)
   para predição de óbito hospitalar e demanda de internações.
 
-### English abstract
-
-*This monorepo hosts complementary research fronts on environmental determinants
-of cardiovascular and cerebrovascular diseases in Rio de Janeiro, Brazil. Front
-01 applies distributed lag non-linear models (DLNM) to cerebrovascular outcomes
-(ICD-10 I60–I69); Front 02 applies the same DLNM framework to non-cerebrovascular
-cardiovascular outcomes (ICD-10 I00–I59 and I70–I99) and formally compares the
-exposure–lag–response surfaces between the two disease groups; Front 03 is an
-ecological time-series study with multilevel modelling of in-hospital mortality
-and analysis of the SUS health-care network; Front 03 also develops explainable AI
-models (LightGBM + SHAP) for in-hospital mortality and admission demand.*
-
----
-
 ## As frentes
 
 ### 01 — DLNM cerebrovascular
@@ -231,8 +217,8 @@ DLNM/                                    # raiz do monorepo
 | Modelos DLNM ajustados | **250** |
 | Modelos com FDR < 0,05 | **35** |
 | Achados robustos / com cautela | **8 / 7** |
-| Internações cerebrovasculares (refit) | **288.395** |
-| Óbitos cerebrovasculares (refit) | **151.017** |
+| Internações cerebrovasculares (refit da Frente 02) | **288.395** |
+| Óbitos cerebrovasculares (refit da Frente 02) | **151.017** |
 | Testes formais de interação (FDR < 0,05) | **41 de 90** |
 | Diferenças de magnitude >20% com suporte formal | **33 de 126** |
 | Validação do refit cerebrovascular (recentrado) | **r = 0,9915** |
@@ -246,18 +232,25 @@ Metropolitana I). A comparação formal mostra que as superfícies
 exposição–defasagem diferem em muitas combinações (41/90), mas as diferenças de
 magnitude são, em geral, moderadas e heterogêneas por região e subtipo.
 
-### Frente 01 — DLNM cerebrovascular (original)
+### Frente 01 — DLNM cerebrovascular (reanálise 2010–2024)
 
 | Indicador | Valor |
 |---|---|
-| Modelos DLNM ajustados | **128** |
-| Achados principais robustos | 2 |
-| Achados principais com cautela | 8 |
-| Exploratórios por magnitude | 9 |
-| Validação bayesiana (linhas) | 72 |
+| Internações 2010–2024 | **267.774** |
+| Óbitos SIM 2010–2024 | **147.259** |
+| Combinações avaliadas | **128** |
+| Modelos estimáveis | **120** |
+| FDR < 0,05 | **14** |
+| Achados principais robustos | **2** |
+| Achados principais com cautela | **10** |
+| Exploratórios por magnitude | **51** |
+| Modelos estratificados por sexo e idade | **144** |
+| Estratificados com FDR < 0,05 | **39** |
 
-Saídas em `01_DLNMs_RJ_cerebrovascular/outputs/` (figuras 3D interativas de RR
-temperatura/umidade × defasagem).
+A reanálise principal está em `01_DLNMs_RJ_cerebrovascular/04_REANALISE_2010_2024/`.
+O fallback hospitalar de 2025 foi excluído da análise principal e mantido apenas
+como sensibilidade separada. Saídas antigas de 2010–2025 permanecem em
+`01_DLNMs_RJ_cerebrovascular/outputs/` para histórico.
 
 ### Frente 03 — Vulnerabilidade climática e RAS (2010–2024)
 
@@ -366,7 +359,7 @@ Rscript 02_scripts/08_glmm_robustez.R         # 18 cenários (~40 min)
 
 O repositório adota os princípios FAIR para dados, metadados, códigos e resultados, com lacunas declaradas. A documentação está em [`FAIR.md`](FAIR.md), o pacote de dados em [`datapackage.json`](datapackage.json), a citação sugerida em [`CITATION.cff`](CITATION.cff) e a cadeia de proveniência em [`PROVENIENCIA_E_AUDITABILIDADE.md`](02_DLNMs_RJ_cardiovascular/05_documentacao/PROVENIENCIA_E_AUDITABILIDADE.md). As bases derivadas usam formatos abertos, os metadados estão descritos no dicionário de variáveis, e a integridade é verificada por manifesto SHA-256 e validação computacional (40/40 verificações).
 
-**Lacunas declaradas:** não há DOI persistente nesta versão; o identificador versionado é a tag `v1.0.0` (commit `fdd2c42046a38f08058705328b93816e136bcd3b`). Não há contêiner reprodutível nem revisão independente de código. Os dados brutos não são redistribuídos e podem ser atualizados pelas fontes.
+**Lacunas declaradas:** não há DOI persistente nesta versão; o identificador versionado é a tag `v1.1.0`. Não há contêiner reprodutível nem revisão independente de código. Os dados brutos não são redistribuídos e podem ser atualizados pelas fontes.
 
 ## Como citar
 

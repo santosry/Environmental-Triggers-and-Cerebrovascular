@@ -2,15 +2,15 @@
 
 Este repositório adota os princípios FAIR para os dados derivados, os metadados, os códigos e os resultados. A tabela abaixo resume o que foi implementado, onde está a evidência e quais lacunas permanecem.
 
-**Versão de referência:** 1.0.0 (tag `v1.0.0`; commit `fdd2c42`)
+**Versão de referência:** 1.1.0 (tag `v1.1.0`)
 
-**Pipeline de modelagem:** commit `fdd2c42046a38f08058705328b93816e136bcd3b`
+**Pipeline de modelagem:** tag `v1.1.0`
 
 **Data de referência:** 30/11/2026
 
 | Princípio | Implementação | Evidência | Lacuna declarada |
 |---|---|---|---|
-| **Findable** | Título, descrição, palavras-chave, autoria, ORCID, versão, fontes originais e citação do conjunto de dados. Arquivos com nomes descritivos e identificação por data e macrorregião. | `README.md`, `CITATION.cff`, `datapackage.json`, `02_DLNMs_RJ_cardiovascular/05_documentacao/DICIONARIO_DADOS.md` | Não há DOI persistente nesta versão; o identificador versionado é a tag `v1.0.0` (commit `fdd2c42`). O depósito com DOI será feito na submissão. |
+| **Findable** | Título, descrição, palavras-chave, autoria, ORCID, versão, fontes originais e citação do conjunto de dados. Arquivos com nomes descritivos e identificação por data e macrorregião. | `README.md`, `CITATION.cff`, `datapackage.json`, `02_DLNMs_RJ_cardiovascular/05_documentacao/DICIONARIO_DADOS.md` | Não há DOI persistente nesta versão; o identificador versionado é a tag `v1.1.0` (tag `v1.1.0`). O depósito com DOI será feito na submissão. |
 | **Accessible** | Repositório público no GitHub. Dados brutos provenientes de fontes públicas. Condições de acesso, ética e limitações documentadas. | `README.md`, `02_DLNMs_RJ_cardiovascular/README.md`, `02_DLNMs_RJ_cardiovascular/05_documentacao/PM25_DLNM_METODOLOGIA.md` | A disponibilidade depende da plataforma GitHub. Dados brutos volumosos não são redistribuídos. |
 | **Interoperable** | CSV (aberto) e RDS, codificação UTF-8, datas ISO 8601, códigos CID-10, códigos IBGE e unidades explícitas. Dicionário de variáveis disponível. | `02_DLNMs_RJ_cardiovascular/01_dados/processados/`, `02_DLNMs_RJ_cardiovascular/05_documentacao/DICIONARIO_DADOS.md`, `datapackage.json` | RDS exige R; as versões CSV cobrem leitura por outras linguagens. |
 | **Reusable** | Licença MIT, scripts reproduzíveis, semente, manifestos SHA-256, validação computacional, relatórios técnicos, controle de versão e proveniência. | `LICENSE`, `02_DLNMs_RJ_cardiovascular/02_scripts/`, `02_DLNMs_RJ_cardiovascular/04_auditoria/manifest_sha256.csv`, `02_DLNMs_RJ_cardiovascular/04_auditoria/validacao_benchmark.csv` | Não há contêiner reprodutível nem revisão independente de código. |

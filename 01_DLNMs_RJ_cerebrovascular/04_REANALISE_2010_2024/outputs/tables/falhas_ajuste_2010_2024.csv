@@ -1,0 +1,9 @@
+modelo_id,macro_regiao,desfecho,exposicao,erro
+baia_da_ilha_grande_obitos_i63_temp_med,Baia da Ilha Grande,obitos_i63,temp_med,modelo não elegível ou não estimável
+baia_da_ilha_grande_obitos_i63_ur_med,Baia da Ilha Grande,obitos_i63,ur_med,modelo não elegível ou não estimável
+baixada_litoranea_obitos_i63_ur_med,Baixada Litoranea,obitos_i63,ur_med,modelo não elegível ou não estimável
+centro_sul_obitos_i63_ur_med,Centro-Sul,obitos_i63,ur_med,modelo não elegível ou não estimável
+noroeste_internacoes_i63_temp_med,Noroeste,internacoes_i63,temp_med,modelo não elegível ou não estimável
+noroeste_internacoes_i63_ur_med,Noroeste,internacoes_i63,ur_med,modelo não elegível ou não estimável
+noroeste_obitos_i63_ur_med,Noroeste,obitos_i63,ur_med,modelo não elegível ou não estimável
+serrana_obitos_i63_ur_med,Serrana,obitos_i63,ur_med,modelo não elegível ou não estimável

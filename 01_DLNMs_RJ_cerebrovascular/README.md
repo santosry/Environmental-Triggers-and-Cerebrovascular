@@ -92,6 +92,11 @@ Contributor Role Taxonomy (CRediT)
 │   ├── nota_validacao_bayesiana_dlnm.csv
 │   └── relatorios/                # relatórios técnicos em Markdown
 │
+├── 04_REANALISE_2010_2024/        # Reanálise principal sem o fallback de 2025
+│   ├── scripts/                   # ajuste, sensibilidade, priorização, tabelas, figuras
+│   ├── outputs/tables/            # Tabelas 1–3, priorização, sensibilidades, auditorias
+│   └── outputs/figures/           # Figuras 1–4 e mapa suplementar com geobr
+│
 └── outputs/
     ├── figures/                   # Fig01–Fig07, suplementares e superfícies 3D interativas
     ├── tables/                    # RR, AUC, sensibilidade, priorização, estratificações
@@ -107,7 +112,7 @@ Contributor Role Taxonomy (CRediT)
 | Fonte | Conteúdo | Escala | Observações |
 |---|---|---|---|
 | **SIH-RD/SUS** | Internações por DCV (I60–I69 + G45/G46) | diária, município/macrorregião | Desfecho primário de morbidade |
-| **SIM-DO** | Óbitos por DCV (causa básica I60–I69) | diária, município/macrorregião | Óbitos hospitalares do SIH usados quando o SIM anual não estava válido |
+| **SIM-DO** | Óbitos por DCV (causa básica I60–I69) | diária, município/macrorregião | Fonte da análise principal de 2010–2024; o fallback hospitalar de 2025 é usado apenas em sensibilidade separada |
 | **INMET** | Temperatura média, umidade relativa, índice de calor | diária, macrorregião | Preenchimento por estação mais próxima quando necessário |
 | **MonitorAr/VIGIAR** | PM2,5 | mensal, município/macrorregião | Extraído via API do Power BI (`extrair_mp25_rj.py`) |
 | **IBGE/SIDRA** | População residente | anual, município | Offset/denominador |
@@ -124,34 +129,41 @@ Contributor Role Taxonomy (CRediT)
   defasagem, controlando **sazonalidade**, **tendência temporal** e **dia da semana**.
 - Estratificação por **desfecho** (internações/óbitos), **macrorregião**, **tipo de
   exposição** (temperatura média, umidade média, índice de calor) e **subtipo CID**.
-- **Priorização robusta dos 128 modelos** por:
+- **Priorização robusta dos 128 modelos avaliados em 2010–2024** por:
   1. **FDR** (Benjamini-Hochberg) como critério primário de credibilidade;
   2. magnitude do **RR** e **AUC de excesso de RR**;
   3. **robustez** nas análises de sensibilidade (defasagens, priors, splines,
      exclusão da pandemia, estratificações).
 - **Análises de sensibilidade:** lags, graus de liberdade do spline, sazonalidade,
   exclusão da pandemia e priors bayesianos.
-- **Validação bayesiana hierárquica** (normal-normal; integração em grade, sem MCMC)
-  e **case-crossover**.
+- **Validação bayesiana hierárquica** (normal-normal; integração em grade, sem MCMC). O case-crossover não foi reexecutado na reanálise de 2010–2024.
 - **Diagnósticos:** resíduos, autocorrelação e **Moran espacial**.
 
 ---
 
 ## Resultados
 
-Extraídos de `outputs/reports/sumario_priorizacao_robusta_dlnm.md`:
+Extraídos da reanálise de 2010–2024 em `04_REANALISE_2010_2024/`:
 
 | Indicador | Valor |
 |---|---|
-| Modelos avaliados | **128** |
+| Internações 2010–2024 | **267.774** |
+| Óbitos SIM 2010–2024 | **147.259** |
+| Combinações avaliadas | **128** |
+| Modelos estimáveis | **120** |
+| FDR < 0,05 | **14** |
 | Achados principais robustos | **2** |
-| Achados principais com cautela | **8** |
-| Exploratórios por magnitude alta | **9** |
-| Validação bayesiana — linhas geradas | 72 |
-| Probabilidades posteriores para RR > 1,10 | 72 |
+| Achados principais com cautela | **10** |
+| Exploratórios por magnitude alta | **51** |
+| Falhas de modelo | **2** |
+| Modelos estratificados por sexo e idade | **144** |
+| Estratificados com FDR < 0,05 | **39** |
+| Validação bayesiana — achados priorizados | 12 |
 
-**Relatório técnico** (`03_AUDITORIA/relatorios/relatorio_tecnico_completo.md`):
-período 2010–2025, 9 macrorregiões, 5.844 dias por macrorregião, 128 modelos DLNM.
+**Reanálise principal** (`04_REANALISE_2010_2024/`): período 2010–2024,
+9 macrorregiões, 5.479 dias por macrorregião, referência no MMT, 128 combinações
+avaliadas e 120 modelos estimáveis. O fallback hospitalar de 2025 foi excluído da
+análise principal e reavaliado apenas em sensibilidade separada.
 
 ### Figuras principais (`outputs/figures/`)
 
@@ -202,9 +214,10 @@ Em `03_AUDITORIA/` e `outputs/audits/`:
 
 ## Reprodutibilidade
 
-Os scripts de modelagem estão no repositório
-**[dlnm-gam-cerebrovascular-rj](https://github.com/santosry/dlnm-gam-cerebrovascular-rj)**
-(arquivos como `run_dlnm_analysis.R`, `phaseB_corrections.R`).
+A reanálise de 2010–2024 é reproduzível localmente em
+`04_REANALISE_2010_2024/`, com scripts numerados, `run_all.R`, logs, tabelas,
+figuras e manifesto SHA-256. A versão anterior do pipeline está no repositório
+**[dlnm-gam-cerebrovascular-rj](https://github.com/santosry/dlnm-gam-cerebrovascular-rj)**.
 
 A extração de PM2,5 é reproduzível localmente:
 
@@ -221,8 +234,8 @@ Requisitos: **Python ≥ 3.10** (`pandas`, `numpy`, `requests`) e **R ≥ 4.2**
 ## Limitações
 
 - PM2,5 com granularidade **mensal derivada** (não diária).
-- Óbitos hospitalares do SIH usados como substitutos quando o SIM anual não estava
-  validamente disponível.
+- O SIM de 2025 não estava disponível; o fallback hospitalar do SIH foi excluído da
+  análise principal e mantido apenas como sensibilidade separada.
 - Predomínio de **I64** (AVC não especificado), limitando a validade por subtipo.
 - 9 macrorregiões como unidade espacial → poder limitado para testes espaciais.
 - Resultados **não revisados por pares** e sujeitos a atualização.

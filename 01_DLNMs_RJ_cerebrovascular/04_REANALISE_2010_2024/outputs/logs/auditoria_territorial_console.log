@@ -1,0 +1,31 @@
+2026-12-04 11:15:22 [INFO] Configuração carregada 
+2026-12-04 11:15:22 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/01_DLNMs_RJ_cerebrovascular 
+2026-12-04 11:15:22 [INFO] Período principal:  2010-2024 
+2026-12-04 11:15:22 [INFO] Referência: MMT | HAC:  TRUE  | lag_max:  14 
+2026-12-04 11:16:13 [INFO] SIH auditado:  24 / 180 
+2026-12-04 11:16:55 [INFO] SIH auditado:  48 / 180 
+2026-12-04 11:17:36 [INFO] SIH auditado:  72 / 180 
+2026-12-04 11:18:20 [INFO] SIH auditado:  96 / 180 
+2026-12-04 11:19:04 [INFO] SIH auditado:  120 / 180 
+2026-12-04 11:19:53 [INFO] SIH auditado:  144 / 180 
+2026-12-04 11:20:54 [INFO] SIH auditado:  168 / 180 
+2026-12-04 11:23:00 [INFO] SIM auditado:  24 / 103 
+2026-12-04 11:24:52 [INFO] SIM auditado:  48 / 103 
+2026-12-04 11:26:42 [INFO] SIM auditado:  72 / 103 
+2026-12-04 11:28:17 [INFO] SIM auditado:  96 / 103 
+
+Residência versus internação (SIH, I60–I69, 2010–2024):
+                  destino      n percentual
+       Mesma macrorregião 256299  94.893573
+ Outra macrorregião do RJ  13792   5.106427
+
+Incompletude de raça/cor:
+ fonte eventos raca_ignorada percentual_ignorado
+   SIH  270091         68866           25.497332
+   SIM 1006299          7197            0.715195
+
+SIH versus SIM (agregado, sem vinculação individual):
+                        fonte obitos proporcao_do_sim
+   SIM (causa básica I60–I69) 147259        1.0000000
+ SIH (MORTE=1 em AIH I60–I69)  52432        0.3560529
+2026-12-04 11:28:46 [INFO] Auditoria territorial/raça/vinculação concluída 

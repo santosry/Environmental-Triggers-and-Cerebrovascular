@@ -1,0 +1,151 @@
+2026-12-04 11:13:48 [INFO] Configuração carregada 
+2026-12-04 11:13:48 [INFO] PROJECT_ROOT:  C:/Users/oorie/OneDrive/Documentos/TRABALHOS/DLNM/01_DLNMs_RJ_cerebrovascular 
+2026-12-04 11:13:48 [INFO] Período principal:  2010-2024 
+2026-12-04 11:13:48 [INFO] Referência: MMT | HAC:  TRUE  | lag_max:  14 
+
+Categorias:
+              categoria_final  n
+              nao_prioritario 55
+  exploratorio_magnitude_alta 51
+ achado_principal_com_cautela 10
+     achado_principal_robusto  2
+                 falha_modelo  2
+
+Achados robustos:
+                               modelo_id               p_fdr   rr_max
+ metropolitana_i_obitos_i60_i69_temp_med 0.00000000008496438 1.466677
+ metropolitana_i_obitos_i60_i64_temp_med 0.00000456054637551 1.298288
+ rr_max_low rr_max_high cen_percentil_mmt n_eventos
+   1.222673    1.759377              69.8     89135
+   1.038166    1.623586              67.6     58729
+
+Achados com cautela:
+                                    modelo_id                         p_fdr
+           serrana_internacoes_i60_i69_ur_med 0.000000000000217603712826531
+         serrana_internacoes_i60_i69_temp_med 0.000000000000000000000000000
+           norte_internacoes_i60_i69_temp_med 0.000000000000000000000356277
+ metropolitana_i_internacoes_i60_i64_temp_med 0.000000000309730113992234352
+     medio_paraiba_internacoes_i60_i69_ur_med 0.000000624056586406851465654
+   medio_paraiba_internacoes_i60_i69_temp_med 0.000010235597446284215277911
+             norte_internacoes_i60_i69_ur_med 0.001987359620086850096887243
+  metropolitana_ii_internacoes_i60_i69_ur_med 0.016159540844506641715794260
+        medio_paraiba_obitos_i60_i64_temp_med 0.020419270786322531174850070
+        noroeste_internacoes_i60_i69_temp_med 0.020419270786322531174850070
+   rr_max rr_max_low rr_max_high cen_percentil_mmt n_flags_cautela
+ 2.786871   1.225960    6.335158              83.6               1
+ 2.300999   1.094207    4.838751              99.9               2
+ 2.971526   1.309759    6.741668              99.9               2
+ 1.423093   1.153044    1.756390              99.1               1
+ 2.509277   1.041725    6.044275               0.1               1
+ 2.203777   1.111282    4.370300              99.9               1
+ 4.336409   1.604644   11.718766               0.1               3
+ 2.916527   1.769138    4.808063              99.9               2
+ 7.159310   3.021165   16.965547              74.6               2
+ 2.259769   1.446407    3.530510              98.4               3
+
+Exploratórios por magnitude:
+                                        modelo_id      p_fdr   rr_max
+        metropolitana_ii_internacoes_i63_temp_med 0.23031255 1.804435
+      metropolitana_ii_internacoes_i60_i62_ur_med 0.05193912 1.921009
+            noroeste_internacoes_i60_i64_temp_med 0.05897035 2.453677
+         metropolitana_i_internacoes_i63_temp_med 0.06099542 2.741331
+              medio_paraiba_obitos_i60_i69_ur_med 0.06665216 2.581095
+      metropolitana_ii_internacoes_i60_i64_ur_med 0.08339119 1.879692
+                    serrana_obitos_i60_i64_ur_med 0.09192573 3.238816
+              medio_paraiba_obitos_i60_i64_ur_med 0.10146313 3.095890
+    metropolitana_ii_internacoes_i60_i62_temp_med 0.11172641 1.837370
+         medio_paraiba_internacoes_i60_i64_ur_med 0.18331152 3.081111
+   baia_da_ilha_grande_internacoes_i60_i69_ur_med 0.33096014 3.816127
+                      norte_obitos_i60_i64_ur_med 0.33096014 3.410338
+                      norte_obitos_i60_i69_ur_med 0.45205946 3.220241
+   baia_da_ilha_grande_internacoes_i60_i64_ur_med 0.48739085 3.606247
+                    norte_obitos_i60_i64_temp_med 0.49879301 3.921900
+            medio_paraiba_obitos_i60_i69_temp_med 0.49879301 2.503037
+                 noroeste_obitos_i60_i64_temp_med 0.51857846 1.687301
+            noroeste_internacoes_i60_i62_temp_med 0.52267592 2.160608
+   baixada_litoranea_internacoes_i60_i64_temp_med 0.59345128 2.659640
+                  serrana_obitos_i60_i69_temp_med 0.62202298 2.164860
+   baixada_litoranea_internacoes_i60_i69_temp_med 0.66606703 2.552454
+          centro_sul_internacoes_i60_i62_temp_med 0.71779124 2.295256
+                     norte_internacoes_i63_ur_med 0.74151824 4.940416
+                  serrana_obitos_i60_i64_temp_med 0.82821140 3.526267
+       metropolitana_i_internacoes_i60_i69_ur_med 0.06099542 1.771533
+              noroeste_internacoes_i60_i69_ur_med 0.07216365 2.629239
+         medio_paraiba_internacoes_i60_i62_ur_med 0.26197168 2.596744
+                    norte_obitos_i60_i69_temp_med 0.33096014 1.727851
+             serrana_internacoes_i60_i62_temp_med 0.39818165 3.071977
+               norte_internacoes_i60_i64_temp_med 0.44456171 1.685484
+                    serrana_obitos_i60_i69_ur_med 0.45205946 1.799963
+           metropolitana_i_internacoes_i63_ur_med 0.45205946 1.556715
+              noroeste_internacoes_i60_i64_ur_med 0.48667805 1.682389
+      baia_da_ilha_grande_obitos_i60_i69_temp_med 0.48739085 2.793251
+          baixada_litoranea_obitos_i60_i69_ur_med 0.48739085 2.531167
+               centro_sul_obitos_i60_i69_temp_med 0.48739085 2.207299
+ baia_da_ilha_grande_internacoes_i60_i64_temp_med 0.48739085 1.845618
+        baixada_litoranea_obitos_i60_i69_temp_med 0.48739085 1.814369
+ baia_da_ilha_grande_internacoes_i60_i69_temp_med 0.52267592 1.622163
+         metropolitana_ii_obitos_i60_i62_temp_med 0.52988544 2.540852
+            centro_sul_internacoes_i60_i64_ur_med 0.52988544 2.362180
+            centro_sul_internacoes_i60_i69_ur_med 0.52988544 2.029747
+        baixada_litoranea_obitos_i60_i64_temp_med 0.62853745 2.356036
+     baixada_litoranea_internacoes_i60_i69_ur_med 0.63147792 2.150693
+          metropolitana_ii_internacoes_i63_ur_med 0.64950325 2.965791
+     baixada_litoranea_internacoes_i60_i64_ur_med 0.67814795 2.070663
+                   norte_internacoes_i63_temp_med 0.69866413 1.540151
+               centro_sul_obitos_i60_i64_temp_med 0.84836498 2.451265
+               norte_internacoes_i60_i62_temp_med 0.84836498 1.508521
+           metropolitana_ii_obitos_i60_i64_ur_med 0.90617754 1.572324
+           metropolitana_ii_obitos_i60_i62_ur_med 0.96877481 1.669186
+ rr_max_low rr_max_high cen_percentil_mmt
+  1.1819989    2.754644              52.8
+  0.8503269    4.339832              54.0
+  1.1255573    5.348933              99.9
+  1.2901326    5.824904              99.9
+  1.4237238    4.679316              80.4
+  1.1960664    2.954051              99.9
+  1.3317947    7.876536              99.9
+  1.4023012    6.834860              77.7
+  1.0010344    3.372440              99.9
+  1.5558122    6.101792               0.1
+  1.1662305   12.487089               9.5
+  1.2104325    9.608469              99.9
+  1.1659127    8.894279               0.1
+  1.0658889   12.201101               9.5
+  1.5292366   10.058155              99.9
+  1.3035755    4.806160              74.6
+  1.0256226    2.775861              51.3
+  0.7707582    6.056667              92.0
+  1.1904918    5.941816              99.9
+  1.0470852    4.475872              99.9
+  1.1670664    5.582390              99.9
+  0.5240120   10.053582              80.2
+  1.1369811   21.467121              99.9
+  1.4003916    8.879345              99.9
+  0.9218200    3.404492              99.9
+  0.7190930    9.613358               0.1
+  0.8964041    7.522364               3.6
+  0.8647591    3.452369              99.9
+  0.9827208    9.602973              99.9
+  0.8814851    3.222805              99.9
+  0.8865076    3.654640              99.9
+  0.5815625    4.166983              99.9
+  0.7103142    3.984763               0.1
+  0.6257956   12.467726              57.9
+  0.9329959    6.866918              72.5
+  0.8885291    5.483411              82.7
+  0.7391814    4.608214              89.3
+  0.6849638    4.806000              99.9
+  0.5638776    4.666636              85.9
+  0.9241630    6.985703              99.9
+  0.7733627    7.215105             100.0
+  0.5624883    7.324372             100.0
+  0.7792361    7.123524              99.9
+  0.4912575    9.415590              77.7
+  0.7401015   11.884743               0.1
+  0.8445744    5.076694              77.7
+  0.4473622    5.302336               0.1
+  0.8384556    7.166391              77.9
+  0.6145041    3.703208               0.1
+  0.7245727    3.411945              99.9
+  0.5185107    5.373434               0.1
+2026-12-04 11:13:49 [INFO] Priorização concluída 
