@@ -47,12 +47,15 @@ O manuscrito atende aos requisitos formais centrais da EPIDEMIO para artigo orig
 | Referências no estilo Vancouver | Atende | 35 referências numeradas, com DOI quando disponível |
 | Seis primeiros autores seguidos de et al. | Atende | Formato aplicado nas referências com mais de seis autores |
 | Tabelas e figuras no final do DOCX | Atende | 2 tabelas e 1 figura em painel após as referências |
-| Parágrafos justificados com recuo de 1,25 cm | Atende | Corpo e resumos justificados; primeira linha com 1,25 cm |
+| Parágrafos justificados com recuo de 1,25 cm | Atende | Corpo justificado, primeira linha com 1,25 cm e sem espaço extra entre parágrafos |
+| Títulos de seção em caixa alta e negrito | Atende | Seções em caixa alta e negrito |
+| Subtítulos em negrito | Atende | Subtítulos em negrito, sem itálico |
+| Sem quebra de página entre seções | Atende | Quebras mantidas apenas antes das tabelas e da figura |
 | Resumos separados do conteúdo | Atende | Quebra de página antes da Introdução; resumo sem recuo de primeira linha |
 | Subtítulos sem itálico | Atende | Títulos e subtítulos em negrito, sem itálico |
 | Ausência de travessão | Atende | Zero travessões e zero meias-riscas no texto e nas tabelas |
 | Conectivos textuais | Atende | Uso de adição, oposição, causa, conclusão, comparação, condição e exemplificação |
-| Numeração de páginas | Atende | Rodapé com campo PAGE; sem total de páginas |
+| Sem numeração de páginas | Atende | Rodapé removido por completo |
 | Link do repositório na disponibilidade de dados | Atende | URL em texto simples na seção de Métodos |
 | Citações sobrescritas | Atende | Citações numéricas e intervalos convertidos em sobrescrito |
 | Ausência de hiperlinks | Atende | Zero elementos de hiperlink no DOCX |
