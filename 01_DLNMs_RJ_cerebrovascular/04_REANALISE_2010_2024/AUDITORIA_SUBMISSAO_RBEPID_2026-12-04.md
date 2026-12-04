@@ -1,0 +1,108 @@
+# Auditoria de submissão à Revista Brasileira de Epidemiologia
+
+**Manuscrito:** `paper_rbepid.md` / `paper_rbepid.docx`  
+**Suplemento único:** `paper_rbepid_suplementar.md` / `paper_rbepid_suplementar.docx`  
+**Data:** 04/12/2026  
+**Versão:** 1.1.0 (tag `v1.1.0`, commit `2a28abf`)  
+**Tipo de artigo:** artigo original  
+**Revista:** Revista Brasileira de Epidemiologia (EPIDEMIO)
+
+---
+
+## 1. Resultado geral
+
+O manuscrito atende aos requisitos formais centrais da EPIDEMIO para artigo original. Foram identificadas três pendências de plataforma ou de arquivo que não impedem a submissão, mas devem ser conferidas antes do envio.
+
+**Situação:** apto para submissão após conferência final dos autores e envio dos formulários obrigatórios.
+
+---
+
+## 2. Checklist de requisitos
+
+| Requisito da revista | Situação | Evidência / observação |
+|---|---|---|
+| Artigo original com estrutura IMRD | Atende | Seções Introdução, Métodos, Resultados e Discussão presentes |
+| Limite de 3.400 palavras em IMRD | Atende | 3.369 palavras, incluindo subtítulos |
+| Resumo estruturado com até 250 palavras | Atende | 246 palavras |
+| Abstract estruturado com até 250 palavras | Atende | 248 palavras |
+| Resumo e abstract sem abreviaturas | Atende | Sem abreviaturas; códigos CID são códigos de classificação |
+| Quatro a seis palavras-chave em português | Atende | Seis descritores |
+| Quatro a seis palavras-chave em inglês | Atende | Seis descritores |
+| Descritores DeCS/MeSH | Atende | Transtornos cerebrovasculares, Temperatura, Umidade, Poluição do ar, Epidemiologia, Bioestatística; equivalentes em inglês |
+| Título em português com até 25 palavras | Atende | 16 palavras |
+| Título em inglês com até 25 palavras | Atende | 16 palavras |
+| Título resumido com até 10 palavras | Atende | 9 palavras em português e 9 em inglês |
+| Folha de rosto com dados dos autores | Atende | Nomes, e-mails, ORCID e instituições com cidade, estado e país |
+| Autor para correspondência com endereço e e-mail | Atende com ressalva | Endereço institucional e logradouro incluídos; confirmar CEP no ScholarOne |
+| Financiamento com número de processo | Atende | CNPq 170192/2026-1 |
+| Papel da fonte financiadora | Atende | Declarado que a fonte não teve papel no desenho, análise, interpretação ou decisão |
+| Aprovação em comitê de ética | Atende | Não se aplica; dados secundários públicos e anonimizados |
+| Preprint | Atende | Não depositado |
+| Agradecimentos | Atende | CNPq |
+| Contribuições CRediT | Atende | Quatro autores descritos |
+| Conflito de interesses | Atende | Declaração incluída na folha de rosto |
+| Originalidade e direitos autorais | Atende | Declaração incluída na folha de rosto |
+| Disponibilidade de dados e código | Atende | Seção nos Métodos, repositório, tag v1.1.0, manifesto SHA-256 |
+| Uso de inteligência artificial | Atende | Seção nos Métodos, com ferramenta, finalidade e responsabilidade |
+| Referências no estilo Vancouver | Atende | 35 referências numeradas, com DOI quando disponível |
+| Seis primeiros autores seguidos de et al. | Atende | Formato aplicado nas referências com mais de seis autores |
+| Tabelas e figuras no final do DOCX | Atende | 3 tabelas e 4 figuras após as referências |
+| Quebra de página entre tabelas e figuras | Atende | Gerador DOCX insere quebra antes de cada tabela e figura |
+| Tabelas nativas do Word | Atende | Tabelas construídas com o recurso de tabela do Word |
+| Figuras com até 15 cm de largura | Atende | 14,986 cm |
+| Limite de 7 páginas para tabelas e figuras | Atende com ressalva | Estimativa de 7 páginas; confirmar no Word antes do envio |
+| Material suplementar em arquivo único | Atende | `paper_rbepid_suplementar.docx` reúne S1 e S2 |
+| Material suplementar mencionado no texto | Atende | S1 e S2 citados nos Métodos e Resultados |
+| Formulário de ciência aberta | Pendente de plataforma | Anexar formulário preenchido no ScholarOne |
+| Declaração de direitos autorais | Pendente de plataforma | Anexar formulário assinado |
+| Declaração de conflito de interesses | Pendente de plataforma | Anexar formulário assinado, além da declaração no texto |
+| Declaração de originalidade | Pendente de plataforma | Anexar formulário assinado, além da declaração no texto |
+| Comprovante de CEP | Não aplicável | Estudo com dados secundários públicos e anonimizados |
+| Anuência de pessoas nos agradecimentos | Não aplicável | Não há pessoas externas mencionadas |
+| Registro de ensaio clínico | Não aplicável | Não é ensaio clínico |
+
+---
+
+## 3. Pendências e recomendações
+
+### 3.1 CEP do endereço correspondente
+
+O logradouro foi incluído. O CEP deve ser confirmado no ScholarOne ou acrescentado à folha de rosto antes do envio.
+
+### 3.2 Página de tabelas e figuras
+
+A estimativa é de 7 páginas, dentro do limite. Como o Word não estava disponível para contar páginas com precisão, recomenda-se abrir o DOCX e conferir a paginação final. Se houver uma página extra, reduzir a altura da Figura 1 ou a fonte da Tabela 2.
+
+### 3.3 Figuras em formato editável
+
+As figuras estão em PNG a 300 dpi e os scripts R que as geram estão no repositório. A revista aceita figuras coloridas e em alta resolução; se a editora solicitar formato vetorial, converter os gráficos para PDF ou SVG a partir dos scripts.
+
+### 3.4 Formulários obrigatórios
+
+Os formulários de ciência aberta, direitos autorais, conflito de interesses e originalidade devem ser preenchidos e assinados no ScholarOne. O texto do manuscrito já contém as declarações de conflito, originalidade e direitos autorais, mas os formulários são documentos separados.
+
+### 3.5 Checklist STROBE/RECORD
+
+A revista recomenda STROBE para estudos observacionais e RECORD para bases secundárias. O manuscrito cita as duas diretrizes. Recomenda-se anexar o checklist preenchido como material suplementar, embora não seja exigência formal.
+
+### 3.6 Aprovação dos autores
+
+A versão submetida deve ser aprovada pelos quatro autores. O arquivo atual está pronto para essa conferência.
+
+---
+
+## 4. Arquivos renomeados
+
+| Antes | Depois |
+|---|---|
+| `MANUSCRITO_CEREBRO_RBEPID.md` | `paper_rbepid.md` |
+| `MANUSCRITO_CEREBRO_RBEPID.docx` | `paper_rbepid.docx` |
+| S1 e S2 separados | `paper_rbepid_suplementar.md` e `paper_rbepid_suplementar.docx` |
+
+Os arquivos antigos foram preservados em `Revista Brasileira de Epidemiologia/_arquivo/`.
+
+---
+
+## 5. Conclusão
+
+O manuscrito está formalmente adequado à submissão na Revista Brasileira de Epidemiologia. As únicas pendências são de plataforma e de conferência final: formulários assinados, CEP do endereço, paginação das tabelas/figuras e aprovação dos autores. Não há bloqueio científico ou de reprodutibilidade.

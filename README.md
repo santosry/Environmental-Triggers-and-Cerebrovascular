@@ -1,7 +1,5 @@
 # Gatilhos Ambientais e Doenças Cardiovasculares e Cerebrovasculares no Rio de Janeiro
 
-**Environmental Triggers and Cardiovascular/Cerebrovascular Diseases in Rio de Janeiro, Brazil**
-
 [![Licença](https://img.shields.io/badge/licença-MIT-blue.svg)](LICENSE)
 [![Linguagens](https://img.shields.io/badge/linguagens-R%20%7C%20Python-276DC3.svg)](#)
 [![Dados](https://img.shields.io/badge/dados-fontes%20públicas%20(DATASUS%2FIBGE%2FINMET)-green.svg)](#fontes-de-dados)
@@ -67,13 +65,16 @@ Quantifica a associação entre variáveis climáticas diárias (temperatura mé
 umidade relativa e índice de calor) e internações/óbitos cerebrovasculares
 (CID-10 **I60–I69**, além de **G45–G46**), com defasagens de exposição.
 
-- **128 modelos** DLNM ajustados por macrorregião, desfecho (internações/óbitos),
-  exposição e subtipo CID.
-- Priorização por **FDR**, magnitude de RR, AUC de excesso de RR, resíduos e
-  robustez; validação bayesiana hierárquica e *case-crossover*.
+- **128 combinações avaliadas** na reanálise de 2010–2024, com **120 modelos
+  estimáveis**, 14 com FDR < 0,05 e 12 priorizados.
+- Priorização por **FDR**, magnitude de RR, AUC de excesso de RR, IC95%, MMT e
+  robustez; validação bayesiana hierárquica exploratória. O *case-crossover* não
+  foi reexecutado nesta versão.
 - Inclui extração de **PM2,5** (MonitorAr/VIGIAR), auditoria de qualidade
   (INMET, SIH, SIM) e superfícies 3D interativas de RR.
-- **Scripts de modelagem** em repositório próprio:
+- **Scripts da reanálise** em
+  `01_DLNMs_RJ_cerebrovascular/04_REANALISE_2010_2024/`. A versão anterior do
+  pipeline permanece em
   <https://github.com/santosry/dlnm-gam-cerebrovascular-rj>.
 
 ### 02 — DLNM cardiovascular e comparação
@@ -121,7 +122,7 @@ multinível da mortalidade intra-hospitalar cerebrovascular e análise territori
 - Índice de **Swaroop-Uemura**, tendências de **Mann-Kendall**, custos
   deflacionados pelo **IPCA** e concentração assistencial por **CNES**.
 
-### Machine learning — Frente 03
+### Aprendizado de máquina — Frente 03
 
 📁 **[`03_estudo_IA_RAS_RJ/09_machine_learning/`](03_estudo_IA_RAS_RJ/09_machine_learning/README.md)**
 
@@ -152,6 +153,10 @@ DLNM/                                    # raiz do monorepo
 │   ├── data_processed/                  # datasets analíticos DLNM
 │   ├── 02_MP25_RJ_exposicao/            # extração/agregação de PM2,5
 │   ├── 03_AUDITORIA/                    # auditorias INMET/SIH/SIM/DLNM
+│   ├── 04_REANALISE_2010_2024/          # reanálise sem fallback de 2025
+│   │   ├── scripts/                     # ajuste, sensibilidade, priorização
+│   │   ├── outputs/tables/              # Tabelas 1–3 e auditorias
+│   │   └── outputs/figures/             # Figuras 1–4 e mapa com geobr
 │   └── outputs/                         # figuras, tabelas, relatórios, 3D
 │
 ├── 02_DLNMs_RJ_cardiovascular/          # Frente 2 — DLNM cardiovascular + comparação
@@ -298,7 +303,7 @@ modelo agrupado); há gradiente regional favorável ao interior (ex.: OR ajustad
 
 | Frente | Desenho | Métodos-chave |
 |---|---|---|
-| 01 | Modelagem de séries temporais | **DLNM** (clima × DCV cerebrovasculares), defasagens, FDR, AUC de excesso de RR, validação bayesiana hierárquica, *case-crossover* |
+| 01 | Modelagem de séries temporais | **DLNM** (clima × DCV cerebrovasculares), 2010–2024, referência no **MMT**, defasagens, FDR, AUC de excesso de RR, IC95%, validação bayesiana hierárquica exploratória |
 | 02 | Modelagem de séries temporais + comparação | **DLNM** (clima × doenças cardiovasculares não cerebrovasculares), mesma especificação da Frente 01; **contrastes P50**, **teste formal de interação** em modelo empilhado com vcov clusterizada por data; FDR; sensibilidade de lag, pandemia, dow e df; **superfícies 3D** |
 | 03 | Estudo ecológico (2010–2024) | **GLMM logístico de 3 níveis** (`glmmTMB`, conferido em `lme4`), VPC/ICC, MOR, **FDR (BH)**, 18 cenários de robustez, **Mann-Kendall**, **Cochran-Armitage**, **Kruskal-Wallis/Dunn**, **Swaroop-Uemura**, deflação por **IPCA**, concentração por CNES |
 | 03 — IA | Predição e explainability | **LightGBM + SHAP**, validação temporal, GroupKFold por CNES, calibração, auditoria de equidade, model cards, TRIPOD+AI/PROBAST+AI/FUTURE-AI |
@@ -322,7 +327,9 @@ Cada frente traz o seu próprio README com a cadeia de execução.
   `pymannkendall`, `matplotlib`, `requests`.
 
 ```bash
-# Frente 01 — dados/resultados (scripts de modelagem no repo dlnm-gam-cerebrovascular-rj)
+# Frente 01 — reanálise 2010–2024
+cd 01_DLNMs_RJ_cerebrovascular/04_REANALISE_2010_2024
+Rscript scripts/run_all.R
 
 # Frente 02 — pipeline DLNM cardiovascular (executar na raiz da frente)
 cd 02_DLNMs_RJ_cardiovascular
@@ -368,8 +375,8 @@ Sugere-se citar a versão do repositório e, quando disponível, o artigo:
 > Santos RP, Nunes CH, Sales DS, Medina-Acosta E. **Gatilhos ambientais e
 > doenças cardiovasculares e cerebrovasculares no Rio de Janeiro e suas
 > implicações para a organização da Rede de Atenção à Saúde.** Repositório de
-> pesquisa, versão 1.0.0, 2026.
-> Versão 1.0.0, tag `v1.0.0`, commit `fdd2c42`. Disponível em:
+> pesquisa, versão 1.1.0, 2026.
+> Versão 1.1.0, tag `v1.1.0`, commit `2a28abf`. Disponível em:
 > <https://github.com/santosry/gatilhos_ambientais_e_vasculares>.
 
 > **Nota:** o repositório ainda não possui DOI persistente. Ao reutilizar os
