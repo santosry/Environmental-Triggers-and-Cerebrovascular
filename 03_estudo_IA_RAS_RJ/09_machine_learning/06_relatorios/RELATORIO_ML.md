@@ -99,8 +99,7 @@ de faturamento sem gravidade clínica. A comparação detalhada está em
 - **Validação externa no ES:** 18.631 internações e 1.952 óbitos
   (prevalência de 10,5%). O modelo só-paciente manteve AUC de 0,628; a
   calibração bruta foi insuficiente (inclinação de 0,051), mas a
-  recalibração local reduziu o Brier de 0,108 para 0,088 e manteve AUC de
-  0,634. O modelo com variáveis do hospital caiu para AUC de 0,582.
+  no subconjunto 2023–2024, a recalibração local reduziu o Brier bruto de 0,104 para 0,088 e manteve AUC de 0,634. O modelo com variáveis do hospital caiu para AUC de 0,582.
 - **Recalibração em janelas móveis:** melhorou AUC e Brier em 2021–2024,
   mas não eliminou a deriva; a inclinação de calibração permaneceu baixa.
 

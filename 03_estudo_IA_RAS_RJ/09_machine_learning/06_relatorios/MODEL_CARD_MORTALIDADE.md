@@ -67,7 +67,7 @@ ao LightGBM; o resultado não depende de um algoritmo específico.
 No Espírito Santo (2022–2024; 18.631 internações e 1.952 óbitos), o modelo
 transportável apenas com variáveis do paciente manteve AUC de 0,628. A
 calibração bruta foi insuficiente (inclinação de 0,051), mas a recalibração
-local reduziu o Brier de 0,108 para 0,088 e manteve AUC de 0,634. O modelo
+no subconjunto 2023–2024, reduziu o Brier bruto de 0,104 para 0,088 e manteve AUC de 0,634. O modelo
 com variáveis do hospital perdeu discriminação (AUC de 0,582), sugerindo que
 características organizacionais e de codificação são específicas do contexto. A
 validação é retrospectiva e restrita a um estado.
