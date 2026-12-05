@@ -1,0 +1,15 @@
+  n      mae     rmse       r2      mape           modelo
+324 2.951379 3.943307 0.515661 17.592797    naive_sazonal
+324 4.298266 5.365489 0.103301 25.159268 regressao_linear
+324 2.302289 3.131974 0.694463 12.764396             lgbm
+      variavel  mean_abs_shap
+     taxa_ma12       0.233450
+      taxa_ma3       0.085990
+  regiao_saude       0.037980
+       mes_cos       0.037112
+    taxa_lag12       0.025696
+     taxa_lag1       0.023917
+       mes_sin       0.016298
+ log_populacao       0.012235
+hospitais_lag1       0.006906
+      pandemia       0.002201

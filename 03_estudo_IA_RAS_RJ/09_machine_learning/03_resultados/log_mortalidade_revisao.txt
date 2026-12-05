@@ -1,0 +1,24 @@
+Ajuste 97,291 | calibração 16,874 | teste 60,062
+Eventos ajuste 22,257 | calibração 4,050 | teste 11,823
+Melhores parâmetros: {'num_leaves': 15, 'learning_rate': 0.03, 'n_estimators': 400, 'min_child_samples': 100}
+lgbm_paciente calibração: {'brier_cv_platt': 0.17227355278313275, 'brier_cv_isotonic': 0.17224795107175409, 'escolhido': 'isotonic'}
+lgbm_completo calibração: {'brier_cv_platt': 0.17164096913850355, 'brier_cv_isotonic': 0.17158129479319464, 'escolhido': 'isotonic'}
+lgbm_completo_sdh calibração: {'brier_cv_platt': 0.17177263247977712, 'brier_cv_isotonic': 0.17162116357246937, 'escolhido': 'isotonic'}
+                     modelo      auc   pr_auc    brier  log_loss
+                  logistica 0.623220 0.294425 0.153518  0.482247
+    lgbm_paciente_calibrado 0.597779 0.265915 0.157228  0.493327
+    lgbm_completo_calibrado 0.625735 0.287224 0.154232  0.483241
+lgbm_completo_sdh_calibrado 0.631468 0.285402 0.153788  0.481869
+SHAP top:
+           variavel  mean_abs_shap
+         idade_anos       0.277136
+       regiao_saude       0.161686
+               cid4       0.160335
+log_hospital_volume       0.110440
+        complex_lab       0.080638
+        nat_jur_lab       0.066877
+           raca_cor       0.062319
+      log_densidade       0.052931
+    log_renda_media       0.039772
+            car_int       0.029133
+Arquivos salvos em C:\Users\oorie\OneDrive\Documentos\TRABALHOS\DLNM\03_estudo_IA_RAS_RJ\09_machine_learning

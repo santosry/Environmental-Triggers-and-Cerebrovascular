@@ -1,0 +1,38 @@
+Traceback (most recent call last):
+  File "C:\Users\oorie\AppData\Local\Programs\Python\Python314\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 326, in main
+    registry[rtype][name] -= 1
+    ~~~~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\oorie\\AppData\\Local\\Temp\\joblib_memmapping_folder_11304_4f81300344754576a8f42138da700464_86994e4d38a04f76a04187615709623d\\11304-1441215373392-ad9700e167ce49a4b70a54e68beb3ecf.pkl'
+Comparação de modelos:
+           modelo      auc   pr_auc    brier  inclinacao
+     lightgbm_sdh 0.631468 0.285402 0.153788    0.791954
+      xgboost_sdh 0.631769 0.285786 0.154103    0.790228
+random_forest_sdh 0.639643 0.289009 0.152782    0.864245
+          ebm_sdh 0.605631 0.251176 0.158414    0.703369
+
+Sensibilidade clínica:
+     modelo      auc   pr_auc    brier  inclinacao
+    com_uti 0.703914 0.387654 0.145459    0.986814
+com_diagsec 0.685284 0.335127 0.149105    0.874309
+
+Missingness raça:
+raca_ausente     n  obitos  prevalencia  idade_media  volume_medio
+   informada 66411   14282     0.215055    65.285812   1382.419900
+     ausente 30880    7975     0.258258    64.267044   1320.809812
+
+Imputação raça (média):
+auc       0.621617
+pr_auc    0.277372
+brier     0.155485
+
+Custo-consequência:
+ decil     n  prob_media  obitos  custo_medio  custo_total  permanencia_media  share_custo
+     1  6715    0.077659     425  3254.684998  21855209.76          10.446761     0.154065
+     2 10434    0.135104    1411  2001.701125  20885749.54           7.911731     0.147230
+     3  3144    0.160870     469  1842.079078   5791496.62           7.364822     0.040826
+     4  4997    0.181772     613  2258.828173  11287364.38          13.327597     0.079568
+     5  6407    0.196439    1132  1983.004039  12705106.88           7.686281     0.089562
+     6  8136    0.227866    1586  1950.849007  15872107.52           8.397738     0.111888
+     7 13738    0.295047    3140  2189.206673  30075321.28           8.923934     0.212011
+     8  4418    0.336184    1334  2572.799126  11366626.54           9.555229     0.080127
+     9  4611    0.441662    1722  2606.493338  12018540.78           9.518759     0.084723
