@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
-"""Baixa os PDFs (texto completo gratuito) dos 13 artigos da MATRIZ_LITERATURA.md.
+"""Baixa os PDFs históricos da Frente 03.
 
 Estrategia:
   1. Para cada referencia, obtem/confirma o DOI via Crossref (por DOI direto ou
@@ -10,7 +10,7 @@ Estrategia:
   4. Se o Crossref nao trouxer PDF, resolve o DOI e procura `citation_pdf_url`
      na pagina de destino.
 
-Saida: 07_literatura/art01..art13_<slug>.pdf
+Saida: 07_literatura/frente03/art01..art13_<slug>.pdf
 """
 import json
 import os
@@ -20,8 +20,7 @@ import unicodedata
 import urllib.parse
 import urllib.request
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(ROOT, "07_literatura")
+OUT = os.path.dirname(os.path.abspath(__file__))
 os.makedirs(OUT, exist_ok=True)
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/124.0 Safari/537.36")

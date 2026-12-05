@@ -110,17 +110,20 @@ formalmente os padrões de associação com os desfechos cerebrovasculares.
 
 📁 **[`03_estudo_IA_RAS_RJ/`](03_estudo_IA_RAS_RJ/README.md)**
 
-Estudo ecológico de séries temporais (2010–2024) com modelagem logística
-multinível da mortalidade intra-hospitalar cerebrovascular e análise territorial.
+Estudo observacional retrospectivo (2014–2024) com modelagem logística
+multinível da mortalidade intra-hospitalar cerebrovascular, análise territorial e
+modelos de IA explicável.
 
-- **Coorte:** 295.673 internações por DCV (I60–I69 + G45/G46) e 55.827 óbitos
-  intra-hospitalares (18,88%), em 254 hospitais e 9 regiões de saúde.
+- **Coorte:** 222.832 internações por DCV (I60–I69 + G45/G46) e 42.426 óbitos
+  intra-hospitalares (19,04%), em 222 hospitais e 9 regiões de saúde.
 - **GLMM logístico de 3 níveis** (`glmmTMB`, conferido em `lme4`): VPC/ICC
-  hospitalar = **14,95%**; MOR = **2,065**.
-- Correção de múltiplas comparações por **Benjamini-Hochberg (FDR)** — 14 de 19
-  coeficientes significativos — e **18 cenários de robustez**.
-- Índice de **Swaroop-Uemura**, tendências de **Mann-Kendall**, custos
-  deflacionados pelo **IPCA** e concentração assistencial por **CNES**.
+  hospitalar = **14,50%**; MOR = **2,039**.
+- **IA explicável:** LightGBM + SHAP para óbito hospitalar e demanda mensal;
+  AUC 0,678, Brier 0,140, MAE 2,36 e R² 0,673.
+- **Validação de transportabilidade** em ES, MG e SP: AUC 0,628–0,646 no modelo
+  reduzido, com recalibração local.
+- **Análises adicionais:** desfecho em 30 dias, CNES/SIDRA, acesso territorial,
+  dependência espacial e modelos bayesianos hierárquicos (INLA/BYM2).
 
 ### Aprendizado de máquina — Frente 03
 
@@ -133,6 +136,10 @@ calibração, auditoria de equidade e model cards.
 
 - **Óbito hospitalar:** ajuste 2014–2020, calibração 2021, teste 2022–2024.
 - **Demanda de internações:** painel região × mês, treino 2015–2021, teste 2022–2024.
+- **Validação de transportabilidade:** três estados, 2022–2024; modelo reduzido
+  com AUC 0,628–0,646 e necessidade de recalibração local.
+- **Análises adicionais:** óbito em 30 dias, CNES/SIDRA, acesso territorial,
+  modelos espaciais (`geobr`, `spdep`, `spatialreg`) e bayesianos (`INLA`).
 - **Governança:** TRIPOD+AI, PROBAST+AI, FUTURE-AI, prevenção de vazamento,
   model cards, auditoria e manifesto SHA-256.
 
@@ -183,6 +190,8 @@ DLNM/                                    # raiz do monorepo
 │   ├── 05_tabelas/
 │   ├── 06_figuras/
 │   ├── 07_literatura/
+│   │   ├── frente03/                     # PDFs históricos
+│   │   └── kic_2027/                     # referências do IV KIC
 │   ├── 08_manuscrito/
 │   ├── 09_machine_learning/             # IA: óbito e demanda, SHAP, model cards
 │   │   ├── 01_dados/
@@ -190,7 +199,8 @@ DLNM/                                    # raiz do monorepo
 │   │   ├── 03_resultados/
 │   │   ├── 04_tabelas/
 │   │   ├── 05_figuras/
-│   │   └── 06_relatorios/
+│   │   ├── 06_relatorios/
+│   │   └── 07_literatura_externa/
 │   ├── 10_auditoria/
 │   ├── 11_reprodutibilidade/
 │   ├── 12_relatorios/
@@ -257,25 +267,29 @@ O fallback hospitalar de 2025 foi excluído da análise principal e mantido apen
 como sensibilidade separada. Saídas antigas de 2010–2025 permanecem em
 `01_DLNMs_RJ_cerebrovascular/outputs/` para histórico.
 
-### Frente 03 — Vulnerabilidade climática e RAS (2010–2024)
+### Frente 03 — Vulnerabilidade climática e RAS (2014–2024)
 
 | Indicador | Valor |
 |---|---|
-| Internações por DCV (SIH-RD; I60–I69 + G45/G46) | **295.673** |
-| Óbitos intra-hospitalares | **55.827 (18,88%)** |
-| Óbitos por DCV (SIM, causa básica I60–I69) | **147.551** |
-| Estabelecimentos (CNES) | 254 |
-| VPC / ICC hospitalar | **14,95%** (IC95% 12,29–18,06) |
-| MOR | **2,065** (IC95% 1,911–2,253) |
-| AUC condicional | 0,740 |
-| Coeficientes significativos após FDR | **14 de 19** |
-| Índice de Swaroop-Uemura estadual (DCV) | **92,38%** |
-| Concentração nos 10 maiores estabelecimentos | 31,3% |
+| Internações por DCV (SIH-RD; I60–I69 + G45/G46) | **222.832** |
+| Óbitos intra-hospitalares | **42.426 (19,04%)** |
+| Estabelecimentos (CNES) | 222 |
+| Regiões de saúde | 9 |
+| VPC / ICC hospitalar | **14,50%** |
+| MOR | **2,039** |
+| AUC condicional | **0,736** |
+| AUC do modelo de óbito (teste temporal) | **0,678** |
+| Brier do modelo de óbito | **0,140** |
+| MAE da demanda | **2,36** |
+| R² da demanda | **0,673** |
+| Calibração bayesiana por hospital (inclinação) | **0,807** |
 
-**Destaques:** ~15% da variação da letalidade cerebrovascular está **entre
-hospitais**; o modelo multinível é fortemente necessário (ΔAIC ≈ 7.851 vs.
-modelo agrupado); há gradiente regional favorável ao interior (ex.: OR ajustado
-0,467 no Médio Paraíba).
+**Destaques:** ~14,5% da variação da letalidade cerebrovascular está **entre
+hospitais**; o modelo multinível é necessário (ΔAIC ≈ 7.851 vs. modelo agrupado).
+O modelo de demanda superou o naive sazonal e os modelos ETS/ARIMA/ensemble. A
+validação de transportabilidade exigiu recalibração local, e as análises
+bayesianas mostraram calibração heterogênea entre hospitais e dependência
+espacial municipal.
 
 ---
 
@@ -283,14 +297,14 @@ modelo agrupado); há gradiente regional favorável ao interior (ex.: OR ajustad
 
 | Dado | Fonte | Período | Frentes |
 |---|---|---|---|
-| Internações por doenças do aparelho circulatório | **SIH-RD/SUS** (via `microdatasus`) | 2010–2025 | 01, 02 |
-| Óbitos por doenças do aparelho circulatório | **SIM-DO** (via `microdatasus`) | 2010–2024 | 01, 02 |
+| Internações por doenças do aparelho circulatório | **SIH-RD/SUS** (via `microdatasus`) | 2010–2025 (01, 02); 2014–2024 (03) | 01, 02, 03 |
+| Óbitos por doenças do aparelho circulatório | **SIM-DO** (via `microdatasus`) | 2010–2024 (01, 02); 2014–2024 (03) | 01, 02, 03 |
 | População residente | **IBGE/SIDRA** (tab. 6579 + Censo 2022) | 2010–2025 | 01, 02, 03 |
 | Clima (temperatura, umidade) | **INMET** (via `BrazilMet`) | 2010–2025 | 01, 02 |
 | PM2,5 | **MonitorAr/VIGIAR** (via Power BI API) | 2010–2025 | 01 |
 | Malha e centróides municipais | **geobr/IBGE** | — | 01, 02, 03 |
-| Estabelecimentos de saúde | **CNES/DATASUS** | — | 03 |
-| Custos hospitalares | SIH-RD + **IPCA/IBGE** (tab. 1737) | 2010–2024 | 03 |
+| Estabelecimentos de saúde | **CNES/DATASUS** | 2014–2024 | 03 |
+| Custos hospitalares | SIH-RD + **IPCA/IBGE** (tab. 1737) | 2014–2024 | 03 |
 | Literatura científica | **PubMed, Scopus, SciELO** | 2020–2026 | histórico |
 
 > Os arquivos brutos volumosos (`.rds`, `.zip`, `.parquet`) **não** são
@@ -305,7 +319,7 @@ modelo agrupado); há gradiente regional favorável ao interior (ex.: OR ajustad
 |---|---|---|
 | 01 | Modelagem de séries temporais | **DLNM** (clima × DCV cerebrovasculares), 2010–2024, referência no **MMT**, defasagens, FDR, AUC de excesso de RR, IC95%, validação bayesiana hierárquica exploratória |
 | 02 | Modelagem de séries temporais + comparação | **DLNM** (clima × doenças cardiovasculares não cerebrovasculares), mesma especificação da Frente 01; **contrastes P50**, **teste formal de interação** em modelo empilhado com vcov clusterizada por data; FDR; sensibilidade de lag, pandemia, dow e df; **superfícies 3D** |
-| 03 | Estudo ecológico (2010–2024) | **GLMM logístico de 3 níveis** (`glmmTMB`, conferido em `lme4`), VPC/ICC, MOR, **FDR (BH)**, 18 cenários de robustez, **Mann-Kendall**, **Cochran-Armitage**, **Kruskal-Wallis/Dunn**, **Swaroop-Uemura**, deflação por **IPCA**, concentração por CNES |
+| 03 | Estudo observacional (2014–2024) | **GLMM logístico de 3 níveis** (`glmmTMB`, conferido em `lme4`), VPC/ICC, MOR, **FDR (BH)**, robustez, **Mann-Kendall**, **Swaroop-Uemura**, deflação por **IPCA**, concentração por CNES |
 | 03 — IA | Predição e explainability | **LightGBM + SHAP**, validação temporal, GroupKFold por CNES, calibração, auditoria de equidade, model cards, TRIPOD+AI/PROBAST+AI/FUTURE-AI |
 
 **Ética:** dados secundários, agregados/anonimizados e de domínio público
@@ -355,6 +369,16 @@ Rscript 02_scripts/01_baixar_microdatasus.R   # aquisição (~38 min)
 Rscript 02_scripts/02_montar_coorte.R         # coorte
 Rscript 02_scripts/05_glmm_principal.R        # GLMM + FDR (~3 min)
 Rscript 02_scripts/08_glmm_robustez.R         # 18 cenários (~40 min)
+
+# Frente 03 — IA explicável
+cd 09_machine_learning
+python 02_scripts/01_preparar_dados_ml.py
+python 02_scripts/02_treinar_mortalidade.py
+python 02_scripts/03_treinar_internacoes.py
+python 02_scripts/17_analise_cnes_sidra_espacial.py
+python 02_scripts/19_modelo_30d.py
+Rscript 02_scripts/40_bayes_calibracao_inla.R
+Rscript 02_scripts/41_bayes_espacial_inla.R
 ```
 
 > **Nota de ambiente:** carregar `glmmTMB` e `lme4` na mesma sessão R encerra o

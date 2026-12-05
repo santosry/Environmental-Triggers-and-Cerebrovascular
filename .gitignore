@@ -28,3 +28,9 @@ Revista Brasileira de Epidemiologia/
 
 # Artigo em producao para o IV KIC: nao versionar
 IV_KIC_Saude_Brasil_2027/
+
+# Frente 03: bases derivadas grandes (regeneráveis)
+03_estudo_IA_RAS_RJ/01_dados/cnes/cnes_features_ano.csv
+03_estudo_IA_RAS_RJ/01_dados/processados/coorte_30d.csv
+03_estudo_IA_RAS_RJ/09_machine_learning/01_dados/ml_mortalidade_cnes.csv.gz
+03_estudo_IA_RAS_RJ/09_machine_learning/03_resultados/previsoes_*.csv

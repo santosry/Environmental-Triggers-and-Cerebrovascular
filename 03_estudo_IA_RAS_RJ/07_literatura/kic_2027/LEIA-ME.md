@@ -1,6 +1,8 @@
 # Referências do trabalho — IV KIC Saúde Brasil 2027
 
-Todas as referências são artigos publicados entre **2023 e 2026** e estão disponíveis em acesso aberto. Os PDFs foram baixados para `referencias/` para consulta local. Os direitos autorais permanecem com autores e editoras; o uso é restrito à pesquisa e à submissão, conforme a licença de cada publicação.
+Esta pasta reúne os PDFs disponíveis e parte da matriz de referências do IV KIC Saúde Brasil 2027. O manuscrito atual tem 39 referências; nem todas possuem PDF armazenado localmente. Os direitos autorais permanecem com autores e editoras; o uso é restrito à pesquisa e à submissão, conforme a licença de cada publicação.
+
+A lista completa está em [`MATRIZ_LITERATURA.md`](MATRIZ_LITERATURA.md).
 
 | N | Referência | Ano | DOI | Arquivo |
 |---|---|---|---|---|
