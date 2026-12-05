@@ -1,0 +1,11 @@
+modelo_id,macro_regiao,desfecho,exposicao,categoria,rr_min,rr_max_lag,razao,n_hac_exclui_1,p_min,flag_lag,razao_pandemia,flag_pandemia
+medio_paraiba_internacoes_i60_i69_temp_med,Medio Paraiba,internacoes_i60_i69,temp_med,significativo_com_cautela,1.1353884918513395,1.9833938736442538,1.746885658855125,0,9.2148511043888e-15,TRUE,1.030399723826076,FALSE
+medio_paraiba_obitos_i60_i64_temp_med,Medio Paraiba,obitos_i60_i64,temp_med,significativo_com_cautela,3.840952287967991,7.974242673105494,2.07611083795164,3,5.151029761372686e-4,TRUE,1.0534125453668866,FALSE
+metropolitana_i_internacoes_i60_i64_temp_med,Metropolitana I,internacoes_i60_i64,temp_med,robusto,1.3334553504839781,1.4271985557450553,1.0703009705027267,3,6.202975781176764e-12,FALSE,0.9401323781969932,FALSE
+metropolitana_i_obitos_i60_i64_temp_med,Metropolitana I,obitos_i60_i64,temp_med,robusto,1.2982880657023061,1.4883267972855807,1.1463763987389606,3,1.4186339509283216e-8,FALSE,1.0422757452515934,FALSE
+metropolitana_i_obitos_i60_i69_temp_med,Metropolitana I,obitos_i60_i69,temp_med,robusto,1.4658370050994063,1.6237721481259648,1.1077440005110581,3,6.407587246166007e-13,FALSE,0.97286169643558,FALSE
+metropolitana_ii_internacoes_i60_i69_ur_med,Metropolitana II,internacoes_i60_i69,ur_med,robusto,1.7328848772427856,3.185213589559124,1.8380987862431786,3,0.001615954084450664,TRUE,1.3536642968425865,FALSE
+noroeste_internacoes_i60_i69_temp_med,Noroeste,internacoes_i60_i69,temp_med,robusto,1.4580293266829405,3.403389110992951,2.3342391327174203,3,1.35334318543101e-5,TRUE,1.201945499322674,FALSE
+norte_internacoes_i60_i69_ur_med,Norte,internacoes_i60_i69,ur_med,significativo_com_cautela,1.3677785887545495,1.4307212805404717,1.0460181876682508,0,2.677404846784259e-10,TRUE,1.2851247816969287,FALSE
+serrana_internacoes_i60_i69_temp_med,Serrana,internacoes_i60_i69,temp_med,robusto,1.519991653672145,14.535575397501725,9.562931061091852,3,0,TRUE,0.9775834518901815,FALSE
+serrana_internacoes_i60_i69_ur_med,Serrana,internacoes_i60_i69,ur_med,significativo_com_cautela,1.3297658714915657,2.7868712072784665,2.0957608155129606,0,0,TRUE,1.5487560863313694,TRUE
