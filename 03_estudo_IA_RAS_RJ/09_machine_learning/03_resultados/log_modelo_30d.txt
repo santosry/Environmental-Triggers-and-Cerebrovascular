@@ -1,0 +1,3 @@
+linhas ml 222832 merge 222832 sem 30d 0
+    n  eventos  prevalencia      auc   pr_auc    brier  log_loss  intercepto  intercepto_lo  intercepto_hi  inclinacao  inclinacao_lo  inclinacao_hi   modelo calibrador   auc_lo   auc_hi  brier_lo  brier_hi  pr_auc_lo  pr_auc_hi
+71623    12144     0.169554 0.672374 0.292397 0.133992   0.43258     0.22867       0.224714       0.232627    0.034472       0.032795       0.036149 lgbm_30d   isotonic 0.646117 0.701183  0.119832  0.146177   0.250227   0.344263

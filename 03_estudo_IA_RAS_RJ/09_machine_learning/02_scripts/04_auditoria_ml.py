@@ -43,7 +43,7 @@ def main() -> None:
     linhas.append(f"- Hospitais no ajuste: {len(h_fit)}")
     linhas.append(f"- Hospitais no teste: {len(h_test)}")
     linhas.append(f"- Hospitais do teste não vistos no ajuste: {len(novos)}")
-    linhas.append("- O modelo não usa CNES como variável; usa volume e características do hospital, permitindo escore de hospitais novos.")
+    linhas.append("- O modelo principal não usa CNES como variável; usa volume e características do hospital, permitindo escore de hospitais novos. CNES foi testado apenas em análise adicional de sensibilidade.")
 
     linhas.append("\n## 3. Variáveis proibidas")
     proibidas = ["DIAS_PERM", "VAL_TOT", "uti", "N_AIH", "CNES", "ano"]
@@ -86,7 +86,27 @@ def main() -> None:
     for _, r in d.iterrows():
         linhas.append(f"  - `{r['modelo']}`: MAE={r['mae']:.3f}; RMSE={r['rmse']:.3f}; R²={r['r2']:.3f}; MAPE={r['mape']:.2f}%.")
 
-    linhas.append("\n## 9. Integridade")
+    linhas.append("\n## 9. Desfecho em 30 dias")
+    m30 = pd.read_csv(TAB / "ml_30d_metricas.csv")
+    r30 = m30.iloc[0]
+    linhas.append(f"- AUC = {r30['auc']:.4f} (bootstrap por hospital: {r30['auc_lo']:.4f}-{r30['auc_hi']:.4f}); Brier = {r30['brier']:.4f}; prevalência = {100*r30['prevalencia']:.1f}%.")
+    linhas.append("- O desfecho primário é óbito hospitalar em até 30 dias (MORTE=1 e DIAS_PERM<=30).")
+    linhas.append("- A vinculação SIH-SIM foi usada para validação e sensibilidade; o pareamento pós-alta sem identificador único foi ambíguo e não foi adotado como desfecho principal.")
+
+    linhas.append("\n## 10. Análises adicionais")
+    linhas.append("- CNES e SIDRA foram testados como sensibilidade; não melhoraram a demanda (MAE 2,55 vs 2,36) nem o óbito (AUC 0,675 vs 0,678).")
+    linhas.append("- Trombólise e trombectomia não foram identificáveis no procedimento principal do SIH (zero registros).")
+    linhas.append("- Análise espacial: I de Moran 0,34 para mortalidade e 0,39 para internação; modelos espaciais reduziram o AIC.")
+    linhas.append("- Relatório: `06_relatorios/RELATORIO_CNES_SIDRA_ESPACIAL.md`.")
+
+    linhas.append("\n## 11. Análise bayesiana")
+    bf = pd.read_csv(TAB / "ml_bayes_calibracao_fixef.csv")
+    bs = pd.read_csv(TAB / "ml_bayes_espacial_fixef.csv")
+    linhas.append("- Calibração hierárquica: intercepto " + f"{bf.loc[bf.parametro=='(Intercept)','mean'].iloc[0]:.3f}" + " e inclinação " + f"{bf.loc[bf.parametro=='logit_mean','mean'].iloc[0]:.3f}" + " (IC95% creível).")
+    linhas.append("- Modelo espacial BYM2 municipal com DIC/WAIC e risco posterior suavizado.")
+    linhas.append("- INLA usado como motor bayesiano; brms/rstan não foram usados no resultado final por falha de compilação no ambiente.")
+
+    linhas.append("\n## 12. Integridade")
     arquivos = [
         ML / "01_dados" / "ml_mortalidade.csv.gz",
         ML / "01_dados" / "ml_internacoes_mensais.csv",
@@ -108,6 +128,33 @@ def main() -> None:
         REL / "ml_internacoes_config.json",
         REL / "MODEL_CARD_MORTALIDADE.md",
         REL / "MODEL_CARD_INTERNACOES.md",
+        REL / "RELATORIO_CNES_SIDRA_ESPACIAL.md",
+        TAB / "ml_cnes_demanda_metricas.csv",
+        TAB / "ml_cnes_mortalidade_metricas.csv",
+        TAB / "ml_cnes_dca.csv",
+        TAB / "ml_cnes_equidade.csv",
+        TAB / "ml_sigtap_reperfusao.csv",
+        TAB / "ml_espacial_moran.csv",
+        TAB / "ml_espacial_modelos.csv",
+        FIG / "suplementares" / "fig_ml_lisa_mortalidade.png",
+        ML / "01_dados" / "ml_mortalidade_30d.csv.gz",
+        RES / "previsoes_30d.csv",
+        TAB / "ml_linkage_sih_sim_validacao.csv",
+        TAB / "ml_30d_metricas.csv",
+        TAB / "ml_30d_dca_dcurves.csv",
+        TAB / "ml_forecast_demanda_metricas.csv",
+        TAB / "ml_gam_demanda_metricas.csv",
+        TAB / "ml_gam_mortalidade_metricas.csv",
+        TAB / "ml_fixest_painel_coef.csv",
+        TAB / "ml_conformal_demanda.csv",
+        TAB / "ml_conformal_mortalidade.csv",
+        TAB / "ml_bayes_calibracao_fixef.csv",
+        TAB / "ml_bayes_calibracao_hospital.csv",
+        TAB / "ml_bayes_calibracao_diagnostico.csv",
+        TAB / "ml_bayes_espacial_fixef.csv",
+        TAB / "ml_bayes_espacial_area.csv",
+        TAB / "ml_bayes_espacial_diagnostico.csv",
+        FIG / "suplementares" / "fig_bayes_risco_30d_2024.png",
     ]
     manifest = []
     for p in arquivos:

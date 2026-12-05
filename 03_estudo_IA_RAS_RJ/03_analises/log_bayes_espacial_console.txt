@@ -1,0 +1,32 @@
+ℹ Using year/date 2022
+duckdb is storing downloaded extensions and secrets under ~/.duckdb:
+ℹ C:\Users\oorie/.duckdb
+This persists across sessions and is shared with the DuckDB CLI and other clients.
+ℹ Run duckdb(shared_home = FALSE) to use a temporary directory instead.
+ℹ See ?duckdb_storage for details and alternatives.
+municipios: 92 sem vizinhos: 0 
+INLA ok
+              mean    sd 0.025quant 0.5quant 0.975quant   mode kld
+(Intercept) -1.184 1.212     -3.571   -1.183      1.197 -1.183   0
+pct_60mais  -0.010 0.013     -0.035   -0.010      0.016 -0.010   0
+log_renda   -0.123 0.183     -0.484   -0.123      0.236 -0.123   0
+log_dens     0.100 0.036      0.029    0.100      0.170  0.100   0
+dist_uti_km  0.003 0.003     -0.002    0.003      0.009  0.003   0
+OK
+     parametro         mean         sd   0.025quant     0.5quant  0.975quant
+        <char>        <num>      <num>        <num>        <num>       <num>
+1: (Intercept) -1.183884378 1.21239640 -3.571084130 -1.182868687 1.197445217
+2:  pct_60mais -0.009823532 0.01279368 -0.034737341 -0.009906728 0.015561044
+3:   log_renda -0.123153049 0.18293468 -0.483726398 -0.122870512 0.235838075
+4:    log_dens  0.099705207 0.03581320  0.028561218  0.099951377 0.169514559
+5: dist_uti_km  0.003458560 0.00275296 -0.001935729  0.003453065 0.008884551
+           mode          kld
+          <num>        <num>
+1: -1.182896927 1.464571e-08
+2: -0.009907261 1.952432e-08
+3: -0.122864456 1.574824e-08
+4:  0.099965793 2.881385e-08
+5:  0.003453191 9.268814e-09
+       n municipios      dic     waic      cpo    tempo
+   <int>      <int>    <num>    <num>    <num>    <num>
+1:  1012         92 6028.362 6152.601 0.108697 11.84068

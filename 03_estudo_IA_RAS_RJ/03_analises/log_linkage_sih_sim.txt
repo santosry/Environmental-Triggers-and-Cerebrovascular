@@ -1,0 +1,18 @@
+        n obitos_hosp obitos_hosp_30d link_hosp pct_link_hosp pos_alta_cons
+    <int>       <int>           <int>     <int>         <num>         <int>
+1: 222832       42426           39837     35372       83.3734          6736
+   obitos_30d_sim ambiguos
+            <int>    <int>
+1:          48391    16537
+   
+         0      1
+  0 180406      0
+  1   2589  39837
+   
+         0      1
+  0 174441   8554
+  1      0  39837
+
+          hospitalar pos_alta_conservador                 <NA> 
+               35372                 6736               180724 
+Salvo: C:\Users\oorie\OneDrive\Documentos\TRABALHOS\DLNM\03_estudo_IA_RAS_RJ/01_dados/processados/coorte_30d.csv linhas 222832 

@@ -1,0 +1,14 @@
+linhas: 661 hospitais: 171 
+OK
+Índice: <parametro>
+     parametro       mean         sd 0.025quant   0.5quant 0.975quant
+        <char>      <num>      <num>      <num>      <num>      <num>
+1: (Intercept) -0.5599936 0.06274539 -0.6829723 -0.5599936 -0.4370149
+2:  logit_mean  0.8066957 0.03225926  0.7434687  0.8066957  0.8699227
+         mode   kld
+        <num> <num>
+1: -0.5599936     0
+2:  0.8066957     0
+       n n_bins n_hospitais      dic     waic       cpo    tempo
+   <int>  <int>       <int>    <num>    <num>     <num>    <num>
+1: 71322    661         171 3143.154 3183.702 0.1359537 1.378401

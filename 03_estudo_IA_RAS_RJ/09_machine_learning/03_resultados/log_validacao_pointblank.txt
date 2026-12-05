@@ -1,0 +1,9 @@
+# A tibble: 5 × 14
+      i type       columns values precon active eval   units n_pass f_pass W    
+  <int> <chr>      <chr>   <chr>  <chr>  <lgl>  <chr>  <dbl>  <dbl>  <dbl> <lgl>
+1     1 col_vals_… idade_… 0, 120 <NA>   TRUE   OK    222832 222832      1 NA   
+2     2 col_vals_… obito_… 0, 1   <NA>   TRUE   OK    222832 222832      1 NA   
+3     3 col_vals_… CNES    <NA>   <NA>   TRUE   OK    222832 222832      1 NA   
+4     4 col_vals_… ano     2014,… <NA>   TRUE   OK    222832 222832      1 NA   
+5     5 col_vals_… sexo    M, F,… <NA>   TRUE   OK    222832 222832      1 NA   
+# ℹ 3 more variables: S <lgl>, N <lgl>, extract <int>

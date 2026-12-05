@@ -1,0 +1,24 @@
+ℹ Using year/date 2022
+duckdb is storing downloaded extensions and secrets under ~/.duckdb:
+ℹ C:\Users\oorie/.duckdb
+This persists across sessions and is shared with the DuckDB CLI and other clients.
+ℹ Run duckdb(shared_home = FALSE) to use a temporary directory instead.
+ℹ See ?duckdb_storage for details and alternatives.
+Municipios completos: 87 de 92 
+Moran:
+                    variavel     moran_i    esperado          sd            p
+                      <char>       <num>       <num>       <num>        <num>
+1:        Taxa de internação  0.38686950 -0.01162791 0.004843382 5.141391e-09
+2:       Taxa de mortalidade  0.33829543 -0.01162791 0.005170057 5.676853e-07
+3:     Letalidade hospitalar  0.50563496 -0.01162791 0.005217683 4.005128e-13
+4: Leitos de UTI por 100 mil -0.08671656 -0.01162791 0.004913540 8.579638e-01
+5: Leitos totais por 100 mil  0.16285806 -0.01162791 0.004556197 4.869059e-03
+Modelos:
+                modelo       AIC       rho    lambda
+                <char>     <num>     <num>     <num>
+1:  log_mortalidade_lm  78.01800        NA        NA
+2: log_mortalidade_lag  68.95814 0.4164428        NA
+3: log_mortalidade_err  67.91828        NA 0.4603209
+4:   log_internacao_lm 116.48912        NA        NA
+5:  log_internacao_lag 110.31314 0.3466743        NA
+6:  log_internacao_err 114.30756        NA 0.3101072

@@ -1,0 +1,81 @@
+Mensagens de aviso:
+1: pacote 'dcurves' foi compilado no R versão 4.6.2 
+2: pacote 'rms' foi compilado no R versão 4.6.2 
+3: pacote 'CalibrationCurves' foi compilado no R versão 4.6.2 
+4: pacote 'fairmodels' foi compilado no R versão 4.6.2 
+=== dcurves ===
+Assuming '1' is [Event] and '0' is [non-Event]
+# A tibble: 30 × 9
+   variable label         n threshold pos_rate tp_rate fp_rate  harm net_benefit
+   <chr>    <fct>     <int>     <dbl>    <dbl>   <dbl>   <dbl> <dbl>       <dbl>
+ 1 all      Treat All 71623      0.05    0.170   0.170   0.830     0      0.126 
+ 2 all      Treat All 71623      0.1     0.170   0.170   0.830     0      0.0773
+ 3 all      Treat All 71623      0.15    0.170   0.170   0.830     0      0.0230
+ 4 all      Treat All 71623      0.2     0.170   0.170   0.830     0     -0.0381
+ 5 all      Treat All 71623      0.25    0.170   0.170   0.830     0     -0.107 
+ 6 all      Treat All 71623      0.3     0.170   0.170   0.830     0     -0.186 
+ 7 all      Treat All 71623      0.35    0.170   0.170   0.830     0     -0.278 
+ 8 all      Treat All 71623      0.4     0.170   0.170   0.830     0     -0.384 
+ 9 all      Treat All 71623      0.45    0.170   0.170   0.830     0     -0.510 
+10 all      Treat All 71623      0.5     0.170   0.170   0.830     0     -0.661 
+# ℹ 20 more rows
+
+=== pROC ===
+
+Call:
+roc.default(response = p$obito_30d_hosp, predictor = p$p_30d,     quiet = TRUE)
+
+Data: p$p_30d in 59479 controls (p$obito_30d_hosp 0) < 12144 cases (p$obito_30d_hosp 1).
+Area under the curve: 0.6724
+95% CI: 0.6672-0.6775 (DeLong)
+
+=== rms::val.prob ===
+          Dxy       C (ROC)            R2             D      D:Chi-sq 
+ 3.447478e-01  6.723739e-01  7.548763e-02  4.614821e-02  3.306274e+03 
+          D:p             U      U:Chi-sq           U:p             Q 
+ 0.000000e+00  7.590498e-03  5.456542e+02  0.000000e+00  3.855772e-02 
+        Brier     Intercept         Slope          Emax           E90 
+ 1.339917e-01 -4.301957e-01  8.163081e-01  1.503914e-01  5.258595e-02 
+         Eavg           S:z           S:p 
+ 2.859577e-02 -1.360259e+01  3.864961e-42 
+
+=== CalibrationCurves (amostra 5000) ===
+Mensagens de aviso:
+1: In plot.window(...) : "Logistic.cal" não é um parâmetro gráfico
+2: In plot.xy(xy, type, ...) : "Logistic.cal" não é um parâmetro gráfico
+3: In axis(side = side, at = at, labels = labels, ...) :
+  "Logistic.cal" não é um parâmetro gráfico
+4: In axis(side = side, at = at, labels = labels, ...) :
+  "Logistic.cal" não é um parâmetro gráfico
+5: In box(...) : "Logistic.cal" não é um parâmetro gráfico
+6: In title(...) : "Logistic.cal" não é um parâmetro gráfico
+          Dxy       C (ROC)            R2             D      D:Chi-sq 
+ 3.154483e-01  6.577242e-01  7.396101e-02  4.483245e-02  2.251622e+02 
+          D:p             U      U:Chi-sq           U:p             Q 
+ 0.000000e+00  1.142703e-02  5.913516e+01  1.442180e-13  3.340542e-02 
+        Brier     Intercept         Slope          Emax  Brier scaled 
+ 1.349091e-01 -2.258571e-01  7.274928e-01  1.921051e-01  3.390096e-02 
+         Eavg           ECI 
+ 3.331313e-02  1.922595e-01 
+
+=== fairmodels (modelo logistico substituto) ===
+--- sexo ---
+
+Fairness check for models: lgbm_30d 
+
+[31mlgbm_30d passes 2/5 metrics
+[39mTotal loss :  1.213852 
+
+NULL
+--- raca_cor ---
+
+Fairness check for models: lgbm_30d 
+
+[31mlgbm_30d passes 0/5 metrics
+[39mTotal loss :  10.77392 
+
+NULL
+Mensagen de aviso:
+In print.fairness_object(fo) : Omiting NA for models: lgbm_30d
+Information about passed metrics may be inaccurate due to NA present, it is advisable to check metric_scores plot.
+

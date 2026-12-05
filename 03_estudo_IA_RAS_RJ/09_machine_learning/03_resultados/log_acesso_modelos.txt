@@ -1,0 +1,8 @@
+Demanda acesso
+   n      mae     rmse       r2      mape      modelo
+324 2.362087 3.238022 0.673422 12.957308        base
+324 2.397924 3.282780 0.664331 13.061979 base_acesso
+Mortalidade 30d acesso
+      modelo     n  eventos      auc   pr_auc    brier
+       base 71623    12144 0.672374 0.292397 0.133992
+base_acesso 71623    12144 0.673279 0.292601 0.133733

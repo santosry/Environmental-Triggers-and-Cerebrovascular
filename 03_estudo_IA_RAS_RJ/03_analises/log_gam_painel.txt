@@ -1,0 +1,38 @@
+Mensagen de aviso:
+pacote 'fixest' foi compilado no R versão 4.6.2 
+GAM demanda:
+                modelo     n      mae     rmse     mape        r2       aic
+                <char> <int>    <num>    <num>    <num>     <num>     <num>
+1: gam_espaco_temporal   324 3.714507 4.580829 22.28872 0.3463938 -176.4386
+ℹ Using year/date 2022
+duckdb is storing downloaded extensions and secrets under ~/.duckdb:
+ℹ C:\Users\oorie/.duckdb
+This persists across sessions and is shared with the DuckDB CLI and other clients.
+ℹ Run duckdb(shared_home = FALSE) to use a temporary directory instead.
+ℹ See ?duckdb_storage for details and alternatives.
+Mensagen de aviso:
+st_centroid assumes attributes are constant over geometries 
+GAM mortalidade:
+                   modelo     n      aic deviance  pearson
+                   <char> <int>    <num>    <num>    <num>
+1: gam_espacial_municipal  1012 6896.295 2785.396 2773.499
+             edf    Ref.df   Chi.sq p-value
+s(x,y) 17.972265 18.879256 923.2280       0
+s(ano)  4.857838  4.989557 129.4702       0
+Fixest:
+            termo     Estimate  Std. Error     t value   Pr(>|t|)
+           <char>        <num>       <num>       <num>      <num>
+1:   uti_por_100k -0.004477702 0.001463286 -3.06003255 0.01558183
+2: dist_uti_media -0.004073797 0.103838818 -0.03923193 0.96966686
+3:   pct_pop_50km  0.006676728 0.071411170  0.09349697 0.92780794
+4:   uti_por_100k -0.019404691 0.026146540 -0.74215142 0.47921592
+5: dist_uti_media  0.044987086 0.987855656  0.04554014 0.96479303
+6:   pct_pop_50km  0.093749434 0.651379923  0.14392435 0.88911967
+            modelo
+            <char>
+1:  letalidade_30d
+2:  letalidade_30d
+3:  letalidade_30d
+4: log_internacoes
+5: log_internacoes
+6: log_internacoes

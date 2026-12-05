@@ -1,0 +1,24 @@
+CNES anual RJ | inicio 2026-12-04 20:35:02
+CNES-ST 2014: 18565 linhas, 201 colunas
+CNES-LT 2014: 4457 linhas, 28 colunas
+CNES-ST 2015: 19592 linhas, 201 colunas
+CNES-LT 2015: 3978 linhas, 28 colunas
+CNES-ST 2016: 20993 linhas, 201 colunas
+CNES-LT 2016: 3923 linhas, 28 colunas
+CNES-ST 2017: 23280 linhas, 201 colunas
+CNES-LT 2017: 3806 linhas, 28 colunas
+CNES-ST 2018: 25661 linhas, 201 colunas
+CNES-LT 2018: 3770 linhas, 28 colunas
+CNES-ST 2019: 27501 linhas, 208 colunas
+CNES-LT 2019: 3635 linhas, 28 colunas
+CNES-ST 2020: 21317 linhas, 208 colunas
+CNES-LT 2020: 3914 linhas, 28 colunas
+CNES-ST 2021: 25162 linhas, 208 colunas
+CNES-LT 2021: 3939 linhas, 28 colunas
+CNES-ST 2022: 28247 linhas, 208 colunas
+CNES-LT 2022: 3864 linhas, 28 colunas
+CNES-ST 2023: 30072 linhas, 208 colunas
+CNES-LT 2023: 3987 linhas, 28 colunas
+CNES-ST 2024: 36064 linhas, 208 colunas
+CNES-LT 2024: 3984 linhas, 28 colunas
+fim 2026-12-04 20:36:25

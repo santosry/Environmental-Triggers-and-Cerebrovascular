@@ -32,6 +32,19 @@ python 02_scripts/09_recalibracao_protocolo.py
 python 02_scripts/10_avaliacao_economica.py
 python 02_scripts/11_figura_comparacao_modelos.py
 python 02_scripts/12_benchmark_literatura.py
+python 02_scripts/17_analise_cnes_sidra_espacial.py
+python 02_scripts/18_ablacoes_avaliacao.py
+python 02_scripts/19_modelo_30d.py
+python 02_scripts/20_acesso_modelos.py
+python 02_scripts/21_conformal.py
+Rscript 02_scripts/34_linkage_sih_sim.R
+Rscript 02_scripts/35_acesso_uti.R
+Rscript 02_scripts/36_forecast_demanda.R
+Rscript 02_scripts/37_gam_painel.R
+Rscript 02_scripts/38_avaliacao_pacotes.R
+Rscript 02_scripts/39_validacao_pointblank.R
+Rscript 02_scripts/40_bayes_calibracao_inla.R
+Rscript 02_scripts/41_bayes_espacial_inla.R
 ```
 
 ## Desenhos
@@ -63,10 +76,25 @@ python 02_scripts/12_benchmark_literatura.py
 - Explicabilidade: SHAP.
 - Métricas: MAE, RMSE, R² e MAPE.
 
+## Análises adicionais
+
+- CNES: leitos totais, UTI adulto/pediátrica/neonatal, leitos complementares e estabelecimentos com UTI, por hospital, município e região, 2014–2024.
+- SIDRA: população por idade e sexo e indicadores municipais do Censo 2022.
+- SIGTAP/SIH: busca de trombólise e trombectomia no procedimento principal; não foram identificáveis.
+- Espacial: `geobr`, `spdep` e `spatialreg`; I de Moran, LISA e modelos de defasagem/erro espacial.
+- Avaliação: bootstrap agrupado por hospital, curva de decisão, calibração e métricas por subgrupo.
+- Desfecho em 30 dias: óbito hospitalar em até 30 dias no SIH; vinculação SIH-SIM usada para validação/sensibilidade, não como desfecho principal.
+- Acesso territorial: distância do centroide municipal ao município com UTI mais próximo.
+- Avaliação: `dcurves`, `pROC`, `rms`, `CalibrationCurves`, `fairmodels`, conformal prediction.
+- Modelagem: `forecast` (ETS/ARIMA/ensemble), `mgcv` (GAM) e `fixest` (painel).
+- Validação: `pointblank`.
+- Bayesiano: `INLA` para calibração hierárquica por hospital e BYM2 espacial municipal.
+- Relatório: `06_relatorios/RELATORIO_CNES_SIDRA_ESPACIAL.md`.
+
 ## Regras de integridade
 
 - Não usar `DIAS_PERM`, `VAL_TOT` ou `uti` no modelo principal.
-- Não usar CNES como variável.
+- Não usar CNES no modelo principal; a capacidade hospitalar foi testada apenas em análise adicional de sensibilidade.
 - Não usar o ano como feature no modelo de mortalidade.
 - Usar apenas defasagens anteriores no modelo de demanda.
 - Não usar o teste para calibrar ou escolher hiperparâmetros.

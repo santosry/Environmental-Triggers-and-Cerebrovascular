@@ -1,0 +1,11 @@
+  n      mae     rmse       r2      mape          modelo
+324 2.362087 3.238022 0.673422 12.957308            base
+324 2.425247 3.375896 0.645018 13.174517       base_cnes
+324 2.514741 3.388185 0.642429 13.816276      base_sidra
+324 2.546767 3.490565 0.620493 13.732189 base_cnes_sidra
+DCA ok
+Equidade ok
+procedimento codigo_sigtap      n       pct                                                   anos
+  trombolise    0303040300      0  0.000000                                                       
+trombectomia    0403070171      0  0.000000                                                       
+   avc_geral    0303040149 166816 74.861779 2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024

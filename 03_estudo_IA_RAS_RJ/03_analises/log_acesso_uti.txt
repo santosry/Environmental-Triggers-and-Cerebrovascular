@@ -1,0 +1,25 @@
+ℹ Using year/date 2022
+duckdb is storing downloaded extensions and secrets under ~/.duckdb:
+ℹ C:\Users\oorie/.duckdb
+This persists across sessions and is shared with the DuckDB CLI and other clients.
+ℹ Run duckdb(shared_home = FALSE) to use a temporary directory instead.
+ℹ See ?duckdb_storage for details and alternatives.
+Mensagen de aviso:
+st_centroid assumes attributes are constant over geometries 
+OK acesso
+          macro_regiao   ano dist_uti_media dist_uti_min pct_pop_50km
+                <char> <int>          <num>        <num>        <num>
+1: Baia da Ilha Grande  2024      14.844921            0    17.611463
+2:            Noroeste  2024       8.784118            0     0.000000
+3:          Centro-Sul  2024       7.795969            0     0.000000
+4:               Norte  2024       5.770640            0     4.885102
+5:             Serrana  2024       5.662447            0     0.000000
+6:       Medio Paraiba  2024       2.056513            0     0.000000
+   pct_pop_100km populacao
+           <num>     <num>
+1:             0    270358
+2:             0    353408
+3:             0    336061
+4:             0    969642
+5:             0    962730
+6:             0    918430

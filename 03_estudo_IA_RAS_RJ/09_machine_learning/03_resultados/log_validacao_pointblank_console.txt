@@ -1,0 +1,3 @@
+Mensagen de aviso:
+pacote 'pointblank' foi compilado no R versão 4.6.2 
+Validacao pointblank salva
