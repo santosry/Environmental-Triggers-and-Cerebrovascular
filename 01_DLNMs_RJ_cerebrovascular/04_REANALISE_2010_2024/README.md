@@ -21,6 +21,7 @@ Rscript scripts/09_sensibilidade_mmt_2010_2024.R
 Rscript scripts/10_painel_d_pm25.R
 python scripts/11_compor_painel.py
 Rscript scripts/05_tabelas_figuras_2010_2024.R
+scripts/05b_figuras_rbepid_2024.R
 Rscript scripts/06_auditoria_territorial_raca_vinculacao.R
 ```
 
@@ -93,6 +94,8 @@ O achado de umidade na Serrana para internações tem RR máximo 2,79 (IC95% 1,2
 - `outputs/figures/figura1_exposicao_resposta.png`
 - `outputs/figures/figura2_forest.png`
 - `outputs/figures/figura3_subtipos.png`
+- `outputs/figures/figura2_mapa_rr.png` (figura final do RBEPID)
+- `outputs/figures/figura3_grupos_cid.png` (figura final do RBEPID)
 - `outputs/figures/figura4_extremos.png`
 - `outputs/figures/figuraS1_mapa_rr_macrorregioes.png`
 
