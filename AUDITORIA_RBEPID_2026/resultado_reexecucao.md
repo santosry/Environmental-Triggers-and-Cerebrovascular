@@ -154,6 +154,36 @@ defasagem (Serrana, Noroeste, Metropolitana II) ou por HAC/pandemia.
 Esta classificação separa significância, estabilidade analítica e robustez, sem
 tratar a categoria como validação independente.
 
+## 6.2 Sensibilidade avançada dos 3 achados robustos
+
+`04_sensibilidade_avancada.R` testou os 3 achados robustos sob: df exposição 3/4/5,
+df lag 3/4, df tendência 6/7/8 por ano, remoção da exposição complementar, família
+binomial negativa forçada e leave-one-year-out (15 cenários). Resultado:
+
+| Modelo | variação do RR máx. | HAC exclui 1 em todos os cenários? | MMT (intervalo) |
+|---|---|---:|---|
+| Óbitos totais (temp) | 1,40–1,54 | **sim** | P62,5–P72,2 |
+| Óbitos I60–I64 (temp) | 1,26–1,40 | **sim** | P60,6–P71,9 |
+| Internações I60–I64 (temp) | 1,30–1,48 | **sim** | P88,6–P89,9 |
+
+Os três achados são **estáveis** em todas as especificações testadas; nenhum cenário
+inverte a direção nem faz o IC HAC incluir 1.
+
+## 6.3 Leave-one-station-out (Metropolitana I)
+
+`05_leave_one_station_out.R` recalculou a média regional excluindo cada uma das 6
+estações INMET (A601, A602, A603, A621, A636, A652) e reajustou. Variação do RR
+máximo em relação à referência:
+
+| Modelo | variação do RR (%) |
+|---|---:|
+| Óbitos totais (temp) | −3,1% a +2,4% |
+| Óbitos I60–I64 (temp) | −2,8% a +2,9% |
+| Internações I60–I64 (temp) | −0,9% a +0,4% |
+
+**Conclusão (pergunta decisiva 2):** os achados robustos **não dependem de nenhuma
+estação individual** nem da imputação por vizinho — a variação máxima é < 3,1%.
+
 ## 7. Conclusões da reexecução
 
 1. **A Tabela 1 do manuscrito está correta** e foi reproduzida exatamente com a
