@@ -79,6 +79,8 @@ grad_log_rr_cum_numeric <- function(cb, model, x0, cen, pred_at, eps = 1e-6) {
 fit_dlnm_corrigido <- function(dat, outcome, exposure,
                                df_exp = 4, df_lag = 3, lag_max = 14,
                                time_df_per_year = 7, complementar_df = 3,
+                               include_complementar = TRUE,
+                               force_family = NULL,
                                cen_ref = c("mmt_p10_p90", "mmt_irrestrito", "p50"),
                                nw_hac = TRUE, nw_lags = 21,
                                min_events = 50, min_nonzero = 30,
@@ -104,9 +106,11 @@ fit_dlnm_corrigido <- function(dat, outcome, exposure,
   n_anos <- length(unique(dat$ano))
   covars <- paste0(
     "splines::ns(tempo, df = ", time_df_per_year * n_anos, ")",
-    " + dow + feriado + pandemia",
-    " + splines::ns(", complementary, ", df = ", complementar_df, ")"
+    " + dow + feriado + pandemia"
   )
+  if (isTRUE(include_complementar)) {
+    covars <- paste0(covars, " + splines::ns(", complementary, ", df = ", complementar_df, ")")
+  }
   form <- stats::as.formula(
     paste(outcome, "~ cb +", covars, "+ offset(offset_log_populacao)")
   )
@@ -135,7 +139,7 @@ fit_dlnm_corrigido <- function(dat, outcome, exposure,
   model <- m_qp
   family_used <- "quasipoisson"
 
-  if (is.finite(dispersion) && dispersion > 3) {
+  if (is.null(force_family) && is.finite(dispersion) && dispersion > 3) {
     m_nb <- tryCatch(
       capture_warnings(MASS::glm.nb(form, data = dat,
                                     na.action = stats::na.exclude)),
@@ -147,6 +151,14 @@ fit_dlnm_corrigido <- function(dat, outcome, exposure,
     if (!nb_unstable) {
       model <- m_nb
       family_used <- "negative_binomial"
+    }
+  } else if (!is.null(force_family) && force_family == "negative_binomial") {
+    m_nb <- tryCatch(
+      capture_warnings(MASS::glm.nb(form, data = dat, na.action = stats::na.exclude)),
+      error = function(e) NULL
+    )
+    if (!is.null(m_nb) && isTRUE(m_nb$converged)) {
+      model <- m_nb; family_used <- "negative_binomial"
     }
   }
 
