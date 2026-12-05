@@ -45,6 +45,7 @@ Rscript 02_scripts/38_avaliacao_pacotes.R
 Rscript 02_scripts/39_validacao_pointblank.R
 Rscript 02_scripts/40_bayes_calibracao_inla.R
 Rscript 02_scripts/41_bayes_espacial_inla.R
+Rscript 02_scripts/42_figura_bayes_painel.R
 ```
 
 ## Desenhos

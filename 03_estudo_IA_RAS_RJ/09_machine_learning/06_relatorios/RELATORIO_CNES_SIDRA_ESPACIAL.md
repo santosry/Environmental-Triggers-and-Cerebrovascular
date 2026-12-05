@@ -544,3 +544,4 @@ Não resolve:
 - `04_tabelas/ml_bayes_espacial_area.csv`
 - `04_tabelas/ml_bayes_espacial_diagnostico.csv`
 - `05_figuras/suplementares/fig_bayes_risco_30d_2024.png`
+- `05_figuras/suplementares/fig_bayes_painel_calibracao_espacial.png`
