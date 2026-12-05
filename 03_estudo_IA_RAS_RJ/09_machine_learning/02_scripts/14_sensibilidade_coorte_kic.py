@@ -22,6 +22,7 @@ cenarios = {
     "sem_G45_G46": df[~df["cid4"].astype(str).str.startswith(("G45", "G46"))],
     "sem_I64": df[~df["cid4"].astype(str).str.startswith("I64")],
     "sem_G45_G46_e_I64": df[~df["cid4"].astype(str).str.startswith(("G45", "G46", "I64"))],
+    "apenas_I60_I64": df[df["cid4"].astype(str).str.startswith(("I60", "I61", "I62", "I63", "I64"))],
 }
 linhas = []
 for nome, d in cenarios.items():
