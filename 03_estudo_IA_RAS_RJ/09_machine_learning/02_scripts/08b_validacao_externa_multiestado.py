@@ -32,8 +32,8 @@ CAT_HOSP = CAT_BASE + ["nat_jur_lab", "complex_lab"]
 def logit(p):
     p = np.clip(p, 1e-6, 1-1e-6); return np.log(p/(1-p))
 def calib(y,p):
-    o = sm.OLS(y, sm.add_constant(logit(p))).fit()
-    return float(o.params[0]), float(o.params[1])
+    fit = sm.GLM(y, sm.add_constant(logit(p)), family=sm.families.Binomial()).fit()
+    return float(fit.params[0]), float(fit.params[1])
 def met(y,p):
     return {"n": int(len(y)), "eventos": int(np.sum(y)), "prevalencia": float(np.mean(y)),
             "auc": float(roc_auc_score(y,p)), "pr_auc": float(average_precision_score(y,p)),
@@ -62,9 +62,17 @@ def prep_cats(frames, cols):
 
 def main():
     rj=pd.read_csv(RJ,low_memory=False); rj["raca_cor"]=rj["raca_cor"].fillna("Sem informacao")
+    rj=rj[rj["cid3"].isin(["I60","I61","I62","I63","I64"])].copy()
     frames=[rj]
     for uf,path in ESTADOS.items():
         d=pd.read_csv(path,low_memory=False); d["raca_cor"]=d["raca_cor"].fillna("Sem informacao")
+        d=d[d["cid4"].astype(str).str.startswith(("I60","I61","I62","I63","I64"))].copy()
+        d["DT_INTER_d"]=pd.to_datetime(d["DT_INTER_d"],errors="coerce")
+        d=d.sort_values(["CNES","DT_INTER_d","N_AIH"]).copy()
+        d["hospital_volume"]=d.groupby("CNES").cumcount()
+        med=float(d.loc[d["hospital_volume"]>0,"hospital_volume"].median())
+        d["hospital_volume"]=d["hospital_volume"].fillna(med)
+        d["log_hospital_volume"]=np.log1p(d["hospital_volume"])
         d["estado"]=uf; frames.append(d)
     frames=prep_cats(frames, sorted(set(CAT_HOSP)))
     rj=frames[0]; estados={f["estado"].iloc[0]:f for f in frames[1:]}

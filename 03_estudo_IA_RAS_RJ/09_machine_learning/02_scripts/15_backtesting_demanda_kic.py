@@ -32,7 +32,9 @@ for ano_teste in (2022,2023,2024):
                         min_child_samples=30,subsample=0.8,colsample_bytree=0.8,reg_lambda=1.0,
                         random_state=RANDOM_STATE,n_jobs=-1,verbosity=-1)
     model.fit(treino[FEATURES],treino["log_taxa"].values,categorical_feature=CAT)
-    p=np.expm1(model.predict(teste[FEATURES]))
+    resid=treino["log_taxa"].values-model.predict(treino[FEATURES])
+    smear=float(np.mean(np.exp(resid)))
+    p=np.expm1(model.predict(teste[FEATURES])+np.log(smear))
     for nome, pred in [("lgbm",p),("naive_sazonal",teste["taxa_naive"].values)]:
         mask=~np.isnan(pred)
         m=metricas(teste["taxa_internacao"].values[mask],pred[mask])

@@ -3,7 +3,7 @@
 ## Mortalidade
 
 Arquivo: `ml_mortalidade.csv.gz`  
-Linhas: 222,832  
+Linhas: 174,227  
 Desfecho: `obito_hospitalar` (0/1).  
 Features de admissão: `idade_anos`, `sexo`, `raca_cor`, `subtipo`, `car_int`, `fluxo_inter`, `pandemia`.  
 Features de hospital/território: `regiao_saude`, `nat_jur_lab`, `complex_lab`, `hospital_volume_train`, `log_hospital_volume`.  
@@ -27,5 +27,5 @@ Todas as defasagens usam apenas meses anteriores.
 
 ## Proveniência
 
-Coorte: `01_dados/processados/coorte_glmm_2014_2024.csv`  
+Coorte: `01_dados/processados/coorte_glmm_2014_2024.csv`, restrita a I60–I64 para mortalidade  
 População: `09_machine_learning/01_dados/populacao_sidra_municipio_rj_2010_2025.csv` (IBGE/SIDRA).

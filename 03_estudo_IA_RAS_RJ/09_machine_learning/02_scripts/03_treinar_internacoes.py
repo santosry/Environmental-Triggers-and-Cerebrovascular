@@ -97,8 +97,13 @@ def main() -> None:
         verbosity=-1,
     )
     model.fit(treino[FEATURES], y_treino, categorical_feature=CAT)
-    p_lgbm = np.expm1(model.predict(teste[FEATURES]))
+    # Correção de retransformação de Duan (smearing) estimada no treino.
+    resid_treino = y_treino - model.predict(treino[FEATURES])
+    smearing = float(np.mean(np.exp(resid_treino)))
+    p_lgbm = np.expm1(model.predict(teste[FEATURES]) + np.log(smearing))
     model.booster_.save_model(str(RES / "modelo_internacoes_lgbm.txt"))
+    (REL / "ml_internacoes_smearing.json").write_text(
+        json.dumps({"smearing_factor": smearing}, ensure_ascii=False, indent=2), encoding="utf-8")
 
     preds = {
         "naive_sazonal": teste["taxa_naive"].values,
@@ -165,7 +170,7 @@ def main() -> None:
         "categoricas": CAT,
         "treino": "2015-2021",
         "teste": "2022-2024",
-        "alvo": "log1p(taxa_internacao por 100 mil)",
+        "alvo": "log1p(taxa_internacao por 100 mil); predição com correção de Duan",
         "versoes": {
             "python": sys.version,
             "plataforma": platform.platform(),

@@ -33,17 +33,19 @@ def preparar_mortalidade() -> pd.DataFrame:
         "regiao_saude", "fluxo_inter", "nat_jur_lab", "complex_lab", "uti", "n_diag_sec",
     ]
     df = pd.read_csv(COORTE, usecols=cols, low_memory=False)
+    # Coorte principal de mortalidade: AVC agudo (I60-I64).
+    df = df[df["cid3"].isin(["I60", "I61", "I62", "I63", "I64"])].copy()
     df["DT_INTER_d"] = pd.to_datetime(df["DT_INTER_d"], errors="coerce")
     df["mes"] = df["DT_INTER_d"].dt.month
     df["raca_ausente"] = df["raca_cor"].isna().astype(int)
     df["raca_cor"] = df["raca_cor"].fillna("Sem informacao")
     df["pandemia"] = df["ano"].isin([2020, 2021]).astype(int)
 
-    # Volume hospitalar calculado apenas no período de treino (2014-2021).
-    treino = df["ano"] <= 2021
-    volume_treino = df.loc[treino].groupby("CNES").size().rename("hospital_volume_train")
-    df = df.merge(volume_treino, on="CNES", how="left")
-    mediana_volume = float(volume_treino.median())
+    # Volume hospitalar estritamente passado: número de internações anteriores
+    # do mesmo CNES, sem usar o registro atual nem anos futuros.
+    df = df.sort_values(["CNES", "DT_INTER_d", "N_AIH"]).copy()
+    df["hospital_volume_train"] = df.groupby("CNES").cumcount()
+    mediana_volume = float(df.loc[df["hospital_volume_train"] > 0, "hospital_volume_train"].median())
     df["hospital_volume_train"] = df["hospital_volume_train"].fillna(mediana_volume)
     df["log_hospital_volume"] = np.log1p(df["hospital_volume_train"])
 
@@ -175,7 +177,7 @@ Todas as defasagens usam apenas meses anteriores.
 
 ## Proveniência
 
-Coorte: `01_dados/processados/coorte_glmm_2014_2024.csv`  
+Coorte: `01_dados/processados/coorte_glmm_2014_2024.csv`, restrita a I60–I64 para mortalidade  
 População: `09_machine_learning/01_dados/populacao_sidra_municipio_rj_2010_2025.csv` (IBGE/SIDRA).
 """
     OUT_DIC.write_text(dic, encoding="utf-8")

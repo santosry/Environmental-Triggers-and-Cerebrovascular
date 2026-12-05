@@ -77,8 +77,16 @@ def metricas(y, p):
 
 
 def calibracao(y, p):
-    ols = sm.OLS(y, sm.add_constant(logit(p))).fit()
-    return {"intercepto": float(ols.params[0]), "inclinacao": float(ols.params[1])}
+    fit = sm.GLM(y, sm.add_constant(logit(p)), family=sm.families.Binomial()).fit()
+    ci = fit.conf_int()
+    return {
+        "intercepto": float(fit.params[0]),
+        "inclinacao": float(fit.params[1]),
+        "intercepto_ep": float(fit.bse[0]),
+        "inclinacao_ep": float(fit.bse[1]),
+        "intercepto_ic95": [float(ci[0,0]), float(ci[0,1])],
+        "inclinacao_ic95": [float(ci[1,0]), float(ci[1,1])],
+    }
 
 
 def fit_platt(p, y):
@@ -199,6 +207,12 @@ def main():
 
     tab_comp = pd.DataFrame(resultados)
     tab_comp.to_csv(TAB / "ml_comparacao_modelos.csv", index=False)
+    prev = test[["N_AIH", "obito_hospitalar"]].copy()
+    prev["p_LightGBM + SDH"] = preds["lightgbm_sdh"]
+    prev["p_XGBoost + SDH"] = preds["xgboost_sdh"]
+    prev["p_Random Forest + SDH"] = preds["random_forest_sdh"]
+    prev["p_EBM + SDH"] = preds["ebm_sdh"]
+    prev.to_csv(RES / "previsoes_teste_comparacao_modelos.csv", index=False)
 
     # 3. Sensibilidade clínica
     sens = []
@@ -299,6 +313,24 @@ def main():
         imp_metrics.append(mm)
     tab_imp = pd.DataFrame(imp_metrics)
     tab_imp.to_csv(TAB / "ml_imputacao_raca_metricas.csv", index=False)
+
+    # Rubin rules for calibration coefficients across the 5 imputations.
+    from scipy import stats
+    rubin = []
+    for coef, ep in [("intercepto", "intercepto_ep"), ("inclinacao", "inclinacao_ep")]:
+        q = tab_imp[coef].to_numpy(float)
+        u = tab_imp[ep].to_numpy(float) ** 2
+        m = len(q)
+        qbar = float(np.mean(q))
+        ubar = float(np.mean(u))
+        b = float(np.var(q, ddof=1))
+        total = ubar + (1 + 1/m) * b
+        df = (m - 1) * (1 + ubar / ((1 + 1/m) * b)) ** 2 if b > 0 else np.inf
+        half = float(stats.t.ppf(0.975, df) * np.sqrt(total))
+        rubin.append({"parametro": coef, "estimativa": qbar, "ep_total": float(np.sqrt(total)),
+                      "ic95_inf": qbar - half, "ic95_sup": qbar + half,
+                      "var_entre": b, "var_dentro": ubar})
+    pd.DataFrame(rubin).to_csv(TAB / "ml_imputacao_raca_rubin.csv", index=False)
 
     print("Comparação de modelos:")
     print(tab_comp[["modelo", "auc", "pr_auc", "brier", "inclinacao"]].to_string(index=False))

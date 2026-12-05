@@ -69,18 +69,18 @@
       "metodo": "nenhum"
     },
     "lgbm_paciente_calibrado": {
-      "brier_cv_platt": 0.15839951046492728,
-      "brier_cv_isotonic": 0.15840709774119105,
-      "escolhido": "platt"
+      "brier_cv_platt": 0.17227355278313275,
+      "brier_cv_isotonic": 0.17224795107175409,
+      "escolhido": "isotonic"
     },
     "lgbm_completo_calibrado": {
-      "brier_cv_platt": 0.1538071159292787,
-      "brier_cv_isotonic": 0.1536870745504682,
+      "brier_cv_platt": 0.17164096913850355,
+      "brier_cv_isotonic": 0.17158129479319464,
       "escolhido": "isotonic"
     },
     "lgbm_completo_sdh_calibrado": {
-      "brier_cv_platt": 0.15401917733632464,
-      "brier_cv_isotonic": 0.15377182971329417,
+      "brier_cv_platt": 0.17177263247977712,
+      "brier_cv_isotonic": 0.17162116357246937,
       "escolhido": "isotonic"
     }
   },

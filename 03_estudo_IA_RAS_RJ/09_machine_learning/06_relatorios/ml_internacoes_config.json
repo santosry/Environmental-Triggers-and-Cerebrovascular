@@ -17,7 +17,7 @@
   ],
   "treino": "2015-2021",
   "teste": "2022-2024",
-  "alvo": "log1p(taxa_internacao por 100 mil)",
+  "alvo": "log1p(taxa_internacao por 100 mil); predição com correção de Duan",
   "versoes": {
     "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
     "plataforma": "Windows-11-10.0.26340-SP0",
