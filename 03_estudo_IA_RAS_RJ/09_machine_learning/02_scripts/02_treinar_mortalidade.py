@@ -98,12 +98,13 @@ def bootstrap_ci(y: np.ndarray, p: np.ndarray, n_boot: int = N_BOOT) -> dict:
 def calibracao(y: np.ndarray, p: np.ndarray) -> dict:
     p = np.clip(p, 1e-6, 1 - 1e-6)
     logit = np.log(p / (1 - p))
-    ols = sm.OLS(y, sm.add_constant(logit)).fit()
+    fit = sm.GLM(y, sm.add_constant(logit), family=sm.families.Binomial()).fit()
+    ci = fit.conf_int()
     return {
-        "intercepto": float(ols.params[0]),
-        "inclinacao": float(ols.params[1]),
-        "intercepto_ic95": [float(x) for x in ols.conf_int()[0]],
-        "inclinacao_ic95": [float(x) for x in ols.conf_int()[1]],
+        "intercepto": float(fit.params[0]),
+        "inclinacao": float(fit.params[1]),
+        "intercepto_ic95": [float(ci[0, 0]), float(ci[0, 1])],
+        "inclinacao_ic95": [float(ci[1, 0]), float(ci[1, 1])],
     }
 
 

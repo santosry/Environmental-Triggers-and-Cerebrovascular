@@ -68,7 +68,7 @@ for i,(a,b) in enumerate(zip(patient.auc, hospital.auc)):
     ax.text(i+w/2, b+0.006, f"{b:.3f}", ha="center", fontsize=8)
 ax.set_xticks(x); ax.set_xticklabels(["ES","MG","SP"])
 ax.set_ylim(0.55, 0.70); ax.set_ylabel("AUC")
-ax.set_title("D. Validação externa por estado")
+ax.set_title("D. Transportabilidade por estado")
 ax.legend(frameon=False); ax.grid(axis="y", alpha=0.2)
 
 ax = axes[2, 0]
@@ -79,18 +79,22 @@ for i,(a,b) in enumerate(zip(patient.brier, recal.brier)):
     ax.text(i-w/2, a+0.002, f"{a:.3f}", ha="center", fontsize=8)
     ax.text(i+w/2, b+0.002, f"{b:.3f}", ha="center", fontsize=8)
 ax.set_xticks(x); ax.set_xticklabels(["ES","MG","SP"])
-ax.set_ylabel("Brier"); ax.set_title("E. Calibração externa")
+ax.set_ylabel("Brier"); ax.set_title("E. Calibração na transportabilidade")
 ax.legend(frameon=False); ax.grid(axis="y", alpha=0.2)
 
 dem = pd.read_csv(RES / "previsoes_internacoes_mensais.csv")
 dem["ano_mes"] = pd.to_datetime(dem["ano_mes"])
-dem["pred_adm"] = dem["p_lgbm"] * dem["populacao"] / 100000
-g = dem.groupby("ano_mes").agg(obs=("internacoes","sum"), pred=("pred_adm","sum")).reset_index()
-g = g[g.ano_mes >= "2022-01-01"]
+dem = dem[dem.ano_mes >= "2022-01-01"].copy()
+def _wavg(g, col):
+    return np.average(g[col], weights=g["populacao"])
+g = dem.groupby("ano_mes").apply(
+    lambda d: pd.Series({"obs": _wavg(d, "taxa_internacao"), "pred": _wavg(d, "p_lgbm")}),
+    include_groups=False
+).reset_index()
 axes[2,1].plot(g.ano_mes, g.obs, color=colors[1], lw=1.8, label="Observado")
 axes[2,1].plot(g.ano_mes, g.pred, color=colors[0], lw=1.8, ls="--", label="Previsto")
 axes[2,1].set_title("F. Demanda mensal no teste")
-axes[2,1].set_xlabel("Mês"); axes[2,1].set_ylabel("Internações/mês")
+axes[2,1].set_xlabel("Mês"); axes[2,1].set_ylabel("Taxa por 100 mil (média ponderada)")
 axes[2,1].legend(frameon=False); axes[2,1].grid(alpha=0.2)
 axes[2,1].tick_params(axis="x", rotation=45)
 
